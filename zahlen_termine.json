@@ -1,13 +1,17 @@
 {
- "gebaut_am": "2026-12-01 00:10 Wien",
+ "gebaut_am": "2026-12-02 00:10 Wien",
  "ohne_termin": [
   "ANL",
   "BNR",
   "BUUU",
+  "CRDO",
   "GIBO",
+  "GTLB",
   "KRSA",
   "MAAS",
-  "RBRK",
+  "MRVL",
+  "NTAP",
+  "OKTA",
   "SAIH",
   "SDEV",
   "SVRN",
@@ -15,13 +19,17 @@
  ],
  "nur_nasdaq": [
   "BNR",
-  "RBRK"
+  "CRDO",
+  "GTLB",
+  "MRVL",
+  "NTAP",
+  "OKTA"
  ],
  "uneinig": [],
  "aktien": {
   "ABSI": {
    "datum": "2027-03-23",
-   "uhrzeit": "09:00",
+   "uhrzeit": "08:00",
    "lage": "vorboerslich",
    "quellen": [
     "yahoo"
@@ -125,7 +133,7 @@
   },
   "ANDG": {
    "datum": "2027-03-16",
-   "uhrzeit": "17:00",
+   "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
     "yahoo"
@@ -182,7 +190,7 @@
   },
   "ARX": {
    "datum": "2027-03-17",
-   "uhrzeit": "09:00",
+   "uhrzeit": "08:00",
    "lage": "vorboerslich",
    "quellen": [
     "yahoo"
@@ -190,7 +198,7 @@
   },
   "ASST": {
    "datum": "2027-03-18",
-   "uhrzeit": "09:00",
+   "uhrzeit": "08:00",
    "lage": "vorboerslich",
    "quellen": [
     "yahoo"
@@ -246,8 +254,8 @@
   },
   "BB": {
    "datum": "2026-12-17",
-   "uhrzeit": "16:00",
-   "lage": "nachboerslich",
+   "uhrzeit": "05:00",
+   "lage": "vorboerslich",
    "quellen": [
     "yahoo"
    ]
@@ -384,10 +392,9 @@
   },
   "CRDO": {
    "datum": "2026-12-01",
-   "uhrzeit": "16:00",
+   "uhrzeit": "",
    "lage": "nachboerslich",
    "quellen": [
-    "yahoo",
     "nasdaq"
    ]
   },
@@ -489,7 +496,7 @@
   },
   "ETON": {
    "datum": "2027-03-25",
-   "uhrzeit": "17:00",
+   "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
     "yahoo"
@@ -610,7 +617,7 @@
   },
   "GDS": {
    "datum": "2027-03-23",
-   "uhrzeit": "09:00",
+   "uhrzeit": "08:00",
    "lage": "vorboerslich",
    "quellen": [
     "yahoo"
@@ -634,10 +641,9 @@
   },
   "GTLB": {
    "datum": "2026-12-01",
-   "uhrzeit": "16:00",
+   "uhrzeit": "",
    "lage": "nachboerslich",
    "quellen": [
-    "yahoo",
     "nasdaq"
    ]
   },
@@ -692,7 +698,7 @@
   },
   "HQI": {
    "datum": "2027-03-29",
-   "uhrzeit": "17:00",
+   "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
     "yahoo"
@@ -700,7 +706,7 @@
   },
   "HTFL": {
    "datum": "2027-03-17",
-   "uhrzeit": "17:00",
+   "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
     "yahoo"
@@ -780,7 +786,7 @@
   },
   "KOD": {
    "datum": "2027-03-30",
-   "uhrzeit": "17:00",
+   "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
     "yahoo"
@@ -820,7 +826,7 @@
   },
   "MANE": {
    "datum": "2027-03-29",
-   "uhrzeit": "09:00",
+   "uhrzeit": "08:00",
    "lage": "vorboerslich",
    "quellen": [
     "yahoo"
@@ -884,10 +890,9 @@
   },
   "MRVL": {
    "datum": "2026-12-01",
-   "uhrzeit": "16:00",
+   "uhrzeit": "",
    "lage": "nachboerslich",
    "quellen": [
-    "yahoo",
     "nasdaq"
    ]
   },
@@ -957,10 +962,9 @@
   },
   "NTAP": {
    "datum": "2026-12-01",
-   "uhrzeit": "16:00",
+   "uhrzeit": "",
    "lage": "nachboerslich",
    "quellen": [
-    "yahoo",
     "nasdaq"
    ]
   },
@@ -1015,16 +1019,15 @@
   },
   "OKTA": {
    "datum": "2026-12-01",
-   "uhrzeit": "16:00",
+   "uhrzeit": "",
    "lage": "nachboerslich",
    "quellen": [
-    "yahoo",
     "nasdaq"
    ]
   },
   "OMER": {
    "datum": "2027-03-31",
-   "uhrzeit": "17:00",
+   "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
     "yahoo"
@@ -1080,7 +1083,7 @@
   },
   "PAYS": {
    "datum": "2027-03-23",
-   "uhrzeit": "17:00",
+   "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
     "yahoo"
@@ -1120,7 +1123,7 @@
   },
   "PGEN": {
    "datum": "2027-03-24",
-   "uhrzeit": "17:00",
+   "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
     "yahoo"
@@ -1247,16 +1250,16 @@
    ]
   },
   "RBRK": {
-   "datum": "2026-11-30",
-   "uhrzeit": "",
+   "datum": "2027-03-11",
+   "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
-    "nasdaq"
+    "yahoo"
    ]
   },
   "RCMT": {
    "datum": "2027-03-18",
-   "uhrzeit": "09:00",
+   "uhrzeit": "08:00",
    "lage": "vorboerslich",
    "quellen": [
     "yahoo"
@@ -1418,7 +1421,7 @@
   },
   "SLS": {
    "datum": "2027-03-18",
-   "uhrzeit": "17:00",
+   "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
     "yahoo"
@@ -1426,7 +1429,7 @@
   },
   "SMTC": {
    "datum": "2027-03-15",
-   "uhrzeit": "17:00",
+   "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
     "yahoo"
@@ -1434,7 +1437,7 @@
   },
   "SMTI": {
    "datum": "2027-03-24",
-   "uhrzeit": "17:00",
+   "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
     "yahoo"
