@@ -1,11 +1,11 @@
 {
- "stand": "2026-12-01",
+ "stand": "2026-12-02",
  "liste": 213,
  "aktien": [
   {
    "ticker": "ITGR",
    "firma": "Integer Holdings Corporation",
-   "grund": "juengste Kurszeile vom 16.11.2026, also 15 Tage alt"
+   "grund": "juengste Kurszeile vom 16.11.2026, also 16 Tage alt"
   },
   {
    "ticker": "TJGC",

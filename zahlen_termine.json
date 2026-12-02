@@ -1,31 +1,28 @@
 {
- "gebaut_am": "2026-12-02 00:10 Wien",
+ "gebaut_am": "2026-12-03 00:09 Wien",
  "ohne_termin": [
   "ANL",
+  "AOUT",
   "BNR",
   "BUUU",
-  "CRDO",
   "GIBO",
-  "GTLB",
   "KRSA",
   "MAAS",
-  "MRVL",
-  "NTAP",
-  "OKTA",
+  "NTSK",
   "SAIH",
   "SDEV",
+  "SNOW",
   "SVRN",
   "TJGC"
  ],
  "nur_nasdaq": [
-  "BNR",
-  "CRDO",
-  "GTLB",
-  "MRVL",
-  "NTAP",
-  "OKTA"
+  "AOUT",
+  "NTSK",
+  "SNOW"
  ],
- "uneinig": [],
+ "uneinig": [
+  "FEIM"
+ ],
  "aktien": {
   "ABSI": {
    "datum": "2027-03-23",
@@ -157,10 +154,9 @@
   },
   "AOUT": {
    "datum": "2026-12-02",
-   "uhrzeit": "16:00",
+   "uhrzeit": "",
    "lage": "nachboerslich",
    "quellen": [
-    "yahoo",
     "nasdaq"
    ]
   },
@@ -292,14 +288,6 @@
     "yahoo"
    ]
   },
-  "BNR": {
-   "datum": "2026-12-03",
-   "uhrzeit": "",
-   "lage": "unbekannt",
-   "quellen": [
-    "nasdaq"
-   ]
-  },
   "BRZE": {
    "datum": "2026-12-08",
    "uhrzeit": "16:00",
@@ -391,11 +379,11 @@
    ]
   },
   "CRDO": {
-   "datum": "2026-12-01",
-   "uhrzeit": "",
+   "datum": "2027-03-03",
+   "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
-    "nasdaq"
+    "yahoo"
    ]
   },
   "CRL": {
@@ -511,13 +499,14 @@
    ]
   },
   "FEIM": {
-   "datum": "2026-12-10",
+   "datum": "2026-12-09",
    "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
     "yahoo",
     "nasdaq"
-   ]
+   ],
+   "uneinig": "Quellen uneinig: 2026-12-09 (Yahoo, hier bevorzugt) gegen 2026-12-10 (Nasdaq)"
   },
   "FFIV": {
    "datum": "2027-01-26",
@@ -640,11 +629,11 @@
    ]
   },
   "GTLB": {
-   "datum": "2026-12-01",
-   "uhrzeit": "",
+   "datum": "2027-03-02",
+   "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
-    "nasdaq"
+    "yahoo"
    ]
   },
   "GWRE": {
@@ -889,11 +878,11 @@
    ]
   },
   "MRVL": {
-   "datum": "2026-12-01",
-   "uhrzeit": "",
+   "datum": "2027-03-04",
+   "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
-    "nasdaq"
+    "yahoo"
    ]
   },
   "MTRN": {
@@ -961,11 +950,11 @@
    ]
   },
   "NTAP": {
-   "datum": "2026-12-01",
-   "uhrzeit": "",
+   "datum": "2027-03-04",
+   "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
-    "nasdaq"
+    "yahoo"
    ]
   },
   "NTNX": {
@@ -986,10 +975,9 @@
   },
   "NTSK": {
    "datum": "2026-12-02",
-   "uhrzeit": "16:00",
+   "uhrzeit": "",
    "lage": "nachboerslich",
    "quellen": [
-    "yahoo",
     "nasdaq"
    ]
   },
@@ -1018,11 +1006,11 @@
    ]
   },
   "OKTA": {
-   "datum": "2026-12-01",
-   "uhrzeit": "",
+   "datum": "2027-03-03",
+   "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
-    "nasdaq"
+    "yahoo"
    ]
   },
   "OMER": {
@@ -1461,10 +1449,9 @@
   },
   "SNOW": {
    "datum": "2026-12-02",
-   "uhrzeit": "16:00",
+   "uhrzeit": "",
    "lage": "nachboerslich",
    "quellen": [
-    "yahoo",
     "nasdaq"
    ]
   },
