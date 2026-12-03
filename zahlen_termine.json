@@ -1,24 +1,24 @@
 {
- "gebaut_am": "2026-12-03 00:09 Wien",
+ "gebaut_am": "2026-12-04 00:09 Wien",
  "ohne_termin": [
   "ANL",
-  "AOUT",
   "BNR",
   "BUUU",
   "GIBO",
+  "GWRE",
   "KRSA",
   "MAAS",
-  "NTSK",
+  "S",
   "SAIH",
   "SDEV",
-  "SNOW",
   "SVRN",
-  "TJGC"
+  "TJGC",
+  "VEEV"
  ],
  "nur_nasdaq": [
-  "AOUT",
-  "NTSK",
-  "SNOW"
+  "GWRE",
+  "S",
+  "VEEV"
  ],
  "uneinig": [
   "FEIM"
@@ -153,11 +153,11 @@
    ]
   },
   "AOUT": {
-   "datum": "2026-12-02",
-   "uhrzeit": "",
+   "datum": "2027-03-11",
+   "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
-    "nasdaq"
+    "yahoo"
    ]
   },
   "APOG": {
@@ -250,8 +250,8 @@
   },
   "BB": {
    "datum": "2026-12-17",
-   "uhrzeit": "05:00",
-   "lage": "vorboerslich",
+   "uhrzeit": "16:00",
+   "lage": "nachboerslich",
    "quellen": [
     "yahoo"
    ]
@@ -638,10 +638,9 @@
   },
   "GWRE": {
    "datum": "2026-12-03",
-   "uhrzeit": "16:00",
+   "uhrzeit": "",
    "lage": "nachboerslich",
    "quellen": [
-    "yahoo",
     "nasdaq"
    ]
   },
@@ -974,11 +973,11 @@
    ]
   },
   "NTSK": {
-   "datum": "2026-12-02",
-   "uhrzeit": "",
+   "datum": "2027-03-10",
+   "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
-    "nasdaq"
+    "yahoo"
    ]
   },
   "NUTX": {
@@ -1327,10 +1326,9 @@
   },
   "S": {
    "datum": "2026-12-03",
-   "uhrzeit": "16:00",
+   "uhrzeit": "",
    "lage": "nachboerslich",
    "quellen": [
-    "yahoo",
     "nasdaq"
    ]
   },
@@ -1448,11 +1446,11 @@
    ]
   },
   "SNOW": {
-   "datum": "2026-12-02",
-   "uhrzeit": "",
+   "datum": "2027-02-24",
+   "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
-    "nasdaq"
+    "yahoo"
    ]
   },
   "SNX": {
@@ -1553,10 +1551,9 @@
   },
   "VEEV": {
    "datum": "2026-12-03",
-   "uhrzeit": "16:00",
+   "uhrzeit": "",
    "lage": "nachboerslich",
    "quellen": [
-    "yahoo",
     "nasdaq"
    ]
   },

@@ -1,8 +1,19 @@
 {
  "format": 2,
- "handelstag": "2026-12-02",
- "gebaut_am": "2026-12-02T23:09:50",
+ "handelstag": "2026-12-03",
+ "gebaut_am": "2026-12-03T23:09:37",
  "befunde": [
+  {
+   "typ": "kapitel11",
+   "art": "zurueckgehalten",
+   "titel": "REGEL: Exit-Regelwerk: SAIL|SPRING-2026-12-02",
+   "text": "REGEL: BEOBACHTUNG: SAIL (SailPoint, Inc.); Teilverkauf fällig; Kurs 27.46, +23.2 % seit Einstieg; +23.2 % erreicht, 50 % verkaufen",
+   "symbol": "SAIL|SPRING-2026-12-02",
+   "key": "",
+   "prioritaet": "high",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
   {
    "typ": "zonenwechsel",
    "art": "live",
@@ -17,7 +28,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: AEO",
-   "text": "INFORMATION: AEO; EMA Crossback; Schluss 21.01 unter der 8-Tage-EMA 21.80; reiner Hinweis, kein Ausstiegssignal; seit Trigger +26,6 % gleich 4,5 R",
+   "text": "INFORMATION: AEO; EMA Crossback; Schluss 20.45 unter der 8-Tage-EMA 21.50; reiner Hinweis, kein Ausstiegssignal; seit Trigger +23,2 % gleich 3,9 R",
    "symbol": "AEO",
    "key": "AEO|EMA Crossback",
    "prioritaet": "default",
@@ -28,7 +39,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: AEO",
-   "text": "INFORMATION: AEO; Fallback: 20-Tage-Hoch (Pivot); Schluss 21.01 unter der 8-Tage-EMA 21.80; reiner Hinweis, kein Ausstiegssignal; seit Trigger +15,3 % gleich 1,5 R",
+   "text": "INFORMATION: AEO; Fallback: 20-Tage-Hoch (Pivot); Schluss 20.45 unter der 8-Tage-EMA 21.50; reiner Hinweis, kein Ausstiegssignal; seit Trigger +12,2 % gleich 1,2 R",
    "symbol": "AEO",
    "key": "AEO|Fallback: 20-Tage-Hoch (Pivot)",
    "prioritaet": "default",
@@ -49,7 +60,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: AEO",
-   "text": "INFORMATION: AEO; Rectangle Top; Schluss 21.01 unter der 8-Tage-EMA 21.80; reiner Hinweis, kein Ausstiegssignal; seit Trigger +17,1 % gleich 1,7 R",
+   "text": "INFORMATION: AEO; Rectangle Top; Schluss 20.45 unter der 8-Tage-EMA 21.50; reiner Hinweis, kein Ausstiegssignal; seit Trigger +14,0 % gleich 1,4 R",
    "symbol": "AEO",
    "key": "AEO|Rectangle Top",
    "prioritaet": "default",
@@ -57,32 +68,32 @@
    "grund": "schlusskurs"
   },
   {
-   "typ": "ema8_hinweis",
+   "typ": "klimax_zeichen",
    "art": "zurueckgehalten",
-   "titel": "INFORMATION: 8-EMA-Hinweis: AMC",
-   "text": "INFORMATION: AMC; Shakeout-Spring; Schluss 2.98 unter der 8-Tage-EMA 3.03; reiner Hinweis, kein Ausstiegssignal; seit Trigger +4,6 % gleich 0,7 R",
+   "titel": "INFORMATION: KLIMAX: AMC",
+   "text": "INFORMATION: AMC; Shakeout-Spring; Klimax-Zeichen 2 groesster tagesgewinn (+2,7 %); Verkauf in die Stärke erwägen; seit Trigger +7,4 % gleich 1,0 R",
    "symbol": "AMC",
    "key": "AMC|SPRING-2026-11-25",
-   "prioritaet": "default",
-   "buendeln": true,
+   "prioritaet": "high",
+   "buendeln": false,
+   "zeichen": "2_groesster_tagesgewinn",
    "grund": "schlusskurs"
   },
   {
-   "typ": "ema8_hinweis",
-   "art": "zurueckgehalten",
-   "titel": "INFORMATION: 8-EMA-Hinweis: AMC",
-   "text": "INFORMATION: AMC; Shakeout-Spring; Schluss 2.98 unter der 8-Tage-EMA 3.03; reiner Hinweis, kein Ausstiegssignal; seit Trigger -0,7 % gleich -0,1 R",
+   "typ": "zonenwechsel",
+   "art": "live",
+   "titel": "",
+   "text": "",
    "symbol": "AMC",
-   "key": "AMC|SPRING-2026-12-02",
+   "key": "AMC|SPRING-2026-11-25",
    "prioritaet": "default",
-   "buendeln": true,
-   "grund": "schlusskurs"
+   "buendeln": true
   },
   {
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: AMN",
-   "text": "INFORMATION: AMN; EMA Crossback; Schluss 32.21 unter der 8-Tage-EMA 34.35; reiner Hinweis, kein Ausstiegssignal; seit Trigger -8,5 % gleich -2,5 R",
+   "text": "INFORMATION: AMN; EMA Crossback; Schluss 34.23 unter der 8-Tage-EMA 34.33; reiner Hinweis, kein Ausstiegssignal; seit Trigger -2,8 % gleich -0,8 R",
    "symbol": "AMN",
    "key": "AMN|EMA Crossback",
    "prioritaet": "default",
@@ -93,7 +104,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: AMN",
-   "text": "INFORMATION: AMN; Rectangle Top; Schluss 32.21 unter der 8-Tage-EMA 34.35; reiner Hinweis, kein Ausstiegssignal; seit Trigger -9,4 % gleich -1,0 R",
+   "text": "INFORMATION: AMN; Rectangle Top; Schluss 34.23 unter der 8-Tage-EMA 34.33; reiner Hinweis, kein Ausstiegssignal; seit Trigger -3,8 % gleich -0,4 R",
    "symbol": "AMN",
    "key": "AMN|Rectangle Top",
    "prioritaet": "default",
@@ -101,15 +112,14 @@
    "grund": "schlusskurs"
   },
   {
-   "typ": "klimax_zeichen",
+   "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
-   "titel": "INFORMATION: KLIMAX: AMRX",
-   "text": "INFORMATION: AMRX; Rectangle Top; Klimax-Zeichen 2 groesster tagesgewinn (+6,5 %); Verkauf in die Stärke erwägen; seit Trigger +24,8 % gleich 2,5 R",
-   "symbol": "AMRX",
-   "key": "AMRX|Rectangle Top",
-   "prioritaet": "high",
-   "buendeln": false,
-   "zeichen": "2_groesster_tagesgewinn",
+   "titel": "INFORMATION: 8-EMA-Hinweis: AMPH",
+   "text": "INFORMATION: AMPH; Cup & Handle (Wochenbasis); Schluss 29.50 unter der 8-Tage-EMA 29.69; reiner Hinweis, kein Ausstiegssignal; seit Trigger +10,7 % gleich 1,1 R",
+   "symbol": "AMPH",
+   "key": "AMPH|Cup & Handle (Wochenbasis)",
+   "prioritaet": "default",
+   "buendeln": true,
    "grund": "schlusskurs"
   },
   {
@@ -126,11 +136,23 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: AMT",
-   "text": "INFORMATION: AMT; Rectangle Top; Schluss 182.89 unter der 8-Tage-EMA 183.67; reiner Hinweis, kein Ausstiegssignal; seit Trigger +1,7 % gleich 0,2 R",
+   "text": "INFORMATION: AMT; Rectangle Top; Schluss 181.78 unter der 8-Tage-EMA 183.25; reiner Hinweis, kein Ausstiegssignal; seit Trigger +1,1 % gleich 0,1 R",
    "symbol": "AMT",
    "key": "AMT|Rectangle Top",
    "prioritaet": "default",
    "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "klimax_zeichen",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: KLIMAX: AOUT",
+   "text": "INFORMATION: AOUT; Inside Day; Klimax-Zeichen 2 groesster tagesgewinn (+13,5 %); Verkauf in die Stärke erwägen; seit Trigger +24,7 % gleich 11,0 R",
+   "symbol": "AOUT",
+   "key": "AOUT|Inside Day",
+   "prioritaet": "high",
+   "buendeln": false,
+   "zeichen": "2_groesster_tagesgewinn",
    "grund": "schlusskurs"
   },
   {
@@ -142,27 +164,6 @@
    "key": "AOUT|Inside Day",
    "prioritaet": "default",
    "buendeln": true
-  },
-  {
-   "typ": "zahlen_hinweis",
-   "art": "live",
-   "titel": "",
-   "text": "",
-   "symbol": "AOUT",
-   "key": "AOUT|Inside Day",
-   "prioritaet": "high",
-   "buendeln": false
-  },
-  {
-   "typ": "ema8_hinweis",
-   "art": "zurueckgehalten",
-   "titel": "INFORMATION: 8-EMA-Hinweis: AOUT",
-   "text": "INFORMATION: AOUT; Inside Day; Schluss 18.14 unter der 8-Tage-EMA 18.20; reiner Hinweis, kein Ausstiegssignal; seit Trigger +9,9 % gleich 4,4 R",
-   "symbol": "AOUT",
-   "key": "AOUT|Inside Day",
-   "prioritaet": "default",
-   "buendeln": true,
-   "grund": "schlusskurs"
   },
   {
    "typ": "klimax_zeichen",
@@ -184,30 +185,6 @@
    "key": "APPN|EMA Crossback",
    "prioritaet": "default",
    "buendeln": true
-  },
-  {
-   "typ": "klimax_zeichen",
-   "art": "zurueckgehalten",
-   "titel": "INFORMATION: KLIMAX: ARGX",
-   "text": "INFORMATION: ARGX; Fallback: MA50-Pullback; Klimax-Zeichen 2 groesster tagesgewinn (+16,1 %); Verkauf in die Stärke erwägen; seit Trigger +20,9 % gleich 3,8 R",
-   "symbol": "ARGX",
-   "key": "ARGX|Fallback: MA50-Pullback",
-   "prioritaet": "high",
-   "buendeln": false,
-   "zeichen": "2_groesster_tagesgewinn",
-   "grund": "schlusskurs"
-  },
-  {
-   "typ": "klimax_zeichen",
-   "art": "zurueckgehalten",
-   "titel": "INFORMATION: KLIMAX: ARGX",
-   "text": "INFORMATION: ARGX; Fallback: MA50-Pullback; Klimax-Zeichen 3 erschoepfungsluecke (+12,1 %); Verkauf in die Stärke erwägen; seit Trigger +20,9 % gleich 3,8 R",
-   "symbol": "ARGX",
-   "key": "ARGX|Fallback: MA50-Pullback",
-   "prioritaet": "high",
-   "buendeln": false,
-   "zeichen": "3_erschoepfungsluecke",
-   "grund": "schlusskurs"
   },
   {
    "typ": "klimax_zeichen",
@@ -241,15 +218,14 @@
    "buendeln": true
   },
   {
-   "typ": "klimax_zeichen",
+   "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
-   "titel": "INFORMATION: KLIMAX: BB",
-   "text": "INFORMATION: BB; Shakeout-Spring; Klimax-Zeichen 2 groesster tagesgewinn (+5,9 %); Verkauf in die Stärke erwägen; seit Trigger +20,4 % gleich 5,8 R",
-   "symbol": "BB",
-   "key": "BB|SPRING-2026-11-29",
-   "prioritaet": "high",
-   "buendeln": false,
-   "zeichen": "2_groesster_tagesgewinn",
+   "titel": "INFORMATION: 8-EMA-Hinweis: BBD",
+   "text": "INFORMATION: BBD; Insider-Kauf; Schluss 2.55 unter der 8-Tage-EMA 2.60; reiner Hinweis, kein Ausstiegssignal; seit Trigger -27,7 % gleich -2,8 R",
+   "symbol": "BBD",
+   "key": "BBD|INS-2026-10-02",
+   "prioritaet": "default",
+   "buendeln": true,
    "grund": "schlusskurs"
   },
   {
@@ -266,12 +242,58 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: BFH",
-   "text": "INFORMATION: BFH; Rectangle Top; Schluss 89.95 unter der 8-Tage-EMA 92.10; reiner Hinweis, kein Ausstiegssignal; seit Trigger -18,6 % gleich -2,1 R",
+   "text": "INFORMATION: BFH; Rectangle Top; Schluss 86.16 unter der 8-Tage-EMA 90.78; reiner Hinweis, kein Ausstiegssignal; seit Trigger -22,0 % gleich -2,5 R",
    "symbol": "BFH",
    "key": "BFH|Rectangle Top",
    "prioritaet": "default",
    "buendeln": true,
    "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: BHVN",
+   "text": "INFORMATION: BHVN; EMA Crossback; Schluss 14.44 unter der 8-Tage-EMA 14.66; reiner Hinweis, kein Ausstiegssignal; seit Trigger -10,0 % gleich -1,4 R",
+   "symbol": "BHVN",
+   "key": "BHVN|1",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "klimax_zeichen",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: KLIMAX: BIIB",
+   "text": "INFORMATION: BIIB; Rectangle Top; Klimax-Zeichen 2 groesster tagesgewinn (+18,7 %); Verkauf in die Stärke erwägen; seit Trigger +41,9 % gleich 4,8 R",
+   "symbol": "BIIB",
+   "key": "BIIB|2",
+   "prioritaet": "high",
+   "buendeln": false,
+   "zeichen": "2_groesster_tagesgewinn",
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "klimax_zeichen",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: KLIMAX: BIIB",
+   "text": "INFORMATION: BIIB; Rectangle Top; Klimax-Zeichen 3 erschoepfungsluecke (+3,5 %); Verkauf in die Stärke erwägen; seit Trigger +41,9 % gleich 4,8 R",
+   "symbol": "BIIB",
+   "key": "BIIB|2",
+   "prioritaet": "high",
+   "buendeln": false,
+   "zeichen": "3_erschoepfungsluecke",
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "klimax_zeichen",
+   "art": "live",
+   "titel": "",
+   "text": "",
+   "symbol": "BIIB",
+   "key": "BIIB|2",
+   "prioritaet": "high",
+   "buendeln": false,
+   "zeichen": "5_kanaluebershooting"
   },
   {
    "typ": "zonenwechsel",
@@ -308,7 +330,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: BRC",
-   "text": "INFORMATION: BRC; Rectangle Top; Schluss 75.13 unter der 8-Tage-EMA 76.16; reiner Hinweis, kein Ausstiegssignal; seit Trigger -21,7 % gleich -2,8 R",
+   "text": "INFORMATION: BRC; Rectangle Top; Schluss 74.93 unter der 8-Tage-EMA 75.89; reiner Hinweis, kein Ausstiegssignal; seit Trigger -21,9 % gleich -2,8 R",
    "symbol": "BRC",
    "key": "BRC|2",
    "prioritaet": "default",
@@ -319,7 +341,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: CAKE",
-   "text": "INFORMATION: CAKE; EMA Crossback; Schluss 107.79 unter der 8-Tage-EMA 110.07; reiner Hinweis, kein Ausstiegssignal; seit Trigger +0,6 % gleich 0,1 R",
+   "text": "INFORMATION: CAKE; EMA Crossback; Schluss 106.89 unter der 8-Tage-EMA 109.36; reiner Hinweis, kein Ausstiegssignal; seit Trigger -0,3 % gleich -0,1 R",
    "symbol": "CAKE",
    "key": "CAKE|EMA Crossback",
    "prioritaet": "default",
@@ -329,8 +351,30 @@
   {
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: CBRL",
+   "text": "INFORMATION: CBRL; Cup & Handle (Wochenbasis); Schluss 72.26 unter der 8-Tage-EMA 74.30; reiner Hinweis, kein Ausstiegssignal; seit Trigger +32,4 % gleich 5,9 R",
+   "symbol": "CBRL",
+   "key": "CBRL|Cup & Handle (Wochenbasis)",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: CBRL",
+   "text": "INFORMATION: CBRL; Fallback: MA50-Rückeroberung; Schluss 72.26 unter der 8-Tage-EMA 74.30; reiner Hinweis, kein Ausstiegssignal; seit Trigger +33,7 % gleich 5,2 R",
+   "symbol": "CBRL",
+   "key": "CBRL|Fallback: MA50-Rückeroberung",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: CCI",
-   "text": "INFORMATION: CCI; Pocket Pivot; Schluss 83.68 unter der 8-Tage-EMA 84.06; reiner Hinweis, kein Ausstiegssignal; seit Trigger +4,9 % gleich 0,6 R",
+   "text": "INFORMATION: CCI; Pocket Pivot; Schluss 82.80 unter der 8-Tage-EMA 83.78; reiner Hinweis, kein Ausstiegssignal; seit Trigger +3,8 % gleich 0,5 R",
    "symbol": "CCI",
    "key": "CCI|Pocket Pivot",
    "prioritaet": "default",
@@ -340,10 +384,65 @@
   {
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: CNO",
+   "text": "INFORMATION: CNO; Rectangle Top; Schluss 55.71 unter der 8-Tage-EMA 56.18; reiner Hinweis, kein Ausstiegssignal; seit Trigger +0,2 % gleich 0,0 R",
+   "symbol": "CNO",
+   "key": "CNO|Rectangle Top",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: COIN",
-   "text": "INFORMATION: COIN; Fallback: 20-Tage-Hoch (Pivot); Schluss 108.10 unter der 8-Tage-EMA 108.48; reiner Hinweis, kein Ausstiegssignal; seit Trigger -44,9 % gleich -4,5 R",
+   "text": "INFORMATION: COIN; Fallback: 20-Tage-Hoch (Pivot); Schluss 97.38 unter der 8-Tage-EMA 106.02; reiner Hinweis, kein Ausstiegssignal; seit Trigger -50,4 % gleich -5,0 R",
    "symbol": "COIN",
    "key": "COIN|Fallback: 20-Tage-Hoch (Pivot)",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: CON",
+   "text": "INFORMATION: CON; Fallback: 20-Tage-Hoch (Pivot); Schluss 42.88 unter der 8-Tage-EMA 42.92; reiner Hinweis, kein Ausstiegssignal; seit Trigger +12,3 % gleich 1,2 R",
+   "symbol": "CON",
+   "key": "CON|Fallback: 20-Tage-Hoch (Pivot)",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: CON",
+   "text": "INFORMATION: CON; Fallback: 52W-Hoch-Breakout; Schluss 42.88 unter der 8-Tage-EMA 42.92; reiner Hinweis, kein Ausstiegssignal; seit Trigger +9,2 % gleich 1,3 R",
+   "symbol": "CON",
+   "key": "CON|Fallback: 52W-Hoch-Breakout",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: CRBG",
+   "text": "INFORMATION: CRBG; Insider-Kauf; Schluss 35.03 unter der 8-Tage-EMA 35.11; reiner Hinweis, kein Ausstiegssignal; seit Trigger +5,8 % gleich 0,6 R",
+   "symbol": "CRBG",
+   "key": "CRBG|INS-2026-10-01",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: CRBG",
+   "text": "INFORMATION: CRBG; Insider-Kauf; Schluss 35.03 unter der 8-Tage-EMA 35.11; reiner Hinweis, kein Ausstiegssignal; seit Trigger +3,2 % gleich 0,3 R",
+   "symbol": "CRBG",
+   "key": "CRBG|INS-2026-10-02",
    "prioritaet": "default",
    "buendeln": true,
    "grund": "schlusskurs"
@@ -362,7 +461,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: CRM",
-   "text": "INFORMATION: CRM; Cup & Handle (Wochenbasis); Schluss 192.37 unter der 8-Tage-EMA 194.53; reiner Hinweis, kein Ausstiegssignal; seit Trigger -27,3 % gleich -2,7 R",
+   "text": "INFORMATION: CRM; Cup & Handle (Wochenbasis); Schluss 182.88 unter der 8-Tage-EMA 191.94; reiner Hinweis, kein Ausstiegssignal; seit Trigger -30,9 % gleich -3,1 R",
    "symbol": "CRM",
    "key": "CRM|1",
    "prioritaet": "default",
@@ -373,7 +472,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: CVI",
-   "text": "INFORMATION: CVI; Cup & Handle (Wochenbasis); Schluss 31.94 unter der 8-Tage-EMA 32.36; reiner Hinweis, kein Ausstiegssignal; seit Trigger -39,2 % gleich -3,9 R",
+   "text": "INFORMATION: CVI; Cup & Handle (Wochenbasis); Schluss 31.78 unter der 8-Tage-EMA 32.23; reiner Hinweis, kein Ausstiegssignal; seit Trigger -39,5 % gleich -4,0 R",
    "symbol": "CVI",
    "key": "CVI|Cup & Handle (Wochenbasis)",
    "prioritaet": "default",
@@ -381,14 +480,15 @@
    "grund": "schlusskurs"
   },
   {
-   "typ": "ema8_hinweis",
+   "typ": "klimax_zeichen",
    "art": "zurueckgehalten",
-   "titel": "INFORMATION: 8-EMA-Hinweis: DUOL",
-   "text": "INFORMATION: DUOL; Rectangle Top; Schluss 151.66 unter der 8-Tage-EMA 153.40; reiner Hinweis, kein Ausstiegssignal; seit Trigger +4,3 % gleich 0,4 R",
-   "symbol": "DUOL",
-   "key": "DUOL|Rectangle Top",
-   "prioritaet": "default",
-   "buendeln": true,
+   "titel": "INFORMATION: KLIMAX: CVLT",
+   "text": "INFORMATION: CVLT; Cup & Handle (Wochenbasis); Klimax-Zeichen 2 groesster tagesgewinn (+7,5 %); Verkauf in die Stärke erwägen; seit Trigger +16,5 % gleich 2,3 R",
+   "symbol": "CVLT",
+   "key": "CVLT|Cup & Handle (Wochenbasis)",
+   "prioritaet": "high",
+   "buendeln": false,
+   "zeichen": "2_groesster_tagesgewinn",
    "grund": "schlusskurs"
   },
   {
@@ -396,10 +496,54 @@
    "art": "live",
    "titel": "",
    "text": "",
+   "symbol": "CVLT",
+   "key": "CVLT|Cup & Handle (Wochenbasis)",
+   "prioritaet": "default",
+   "buendeln": true
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: DAVE",
+   "text": "INFORMATION: DAVE; Cup & Handle (Wochenbasis); Schluss 241.78 unter der 8-Tage-EMA 246.15; reiner Hinweis, kein Ausstiegssignal; seit Trigger -24,1 % gleich -2,4 R",
+   "symbol": "DAVE",
+   "key": "DAVE|Cup & Handle (Wochenbasis)",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: ECO",
+   "text": "INFORMATION: ECO; Cup & Handle (Wochenbasis); Schluss 79.99 unter der 8-Tage-EMA 82.45; reiner Hinweis, kein Ausstiegssignal; seit Trigger +15,7 % gleich 1,6 R",
    "symbol": "ECO",
    "key": "ECO|1",
    "prioritaet": "default",
-   "buendeln": true
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: ECO",
+   "text": "INFORMATION: ECO; Fallback: 20-Tage-Hoch (Pivot); Schluss 79.99 unter der 8-Tage-EMA 82.45; reiner Hinweis, kein Ausstiegssignal; seit Trigger +4,9 % gleich 0,5 R",
+   "symbol": "ECO",
+   "key": "ECO|Fallback: 20-Tage-Hoch (Pivot)",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: ECO",
+   "text": "INFORMATION: ECO; Fallback: 52W-Hoch-Breakout; Schluss 79.99 unter der 8-Tage-EMA 82.45; reiner Hinweis, kein Ausstiegssignal; seit Trigger +4,8 % gleich 0,7 R",
+   "symbol": "ECO",
+   "key": "ECO|Fallback: 52W-Hoch-Breakout",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
   },
   {
    "typ": "zonenwechsel",
@@ -415,7 +559,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: ECPG",
-   "text": "INFORMATION: ECPG; Rectangle Top; Schluss 103.05 unter der 8-Tage-EMA 103.09; reiner Hinweis, kein Ausstiegssignal; seit Trigger +9,4 % gleich 1,5 R",
+   "text": "INFORMATION: ECPG; Rectangle Top; Schluss 100.56 unter der 8-Tage-EMA 102.53; reiner Hinweis, kein Ausstiegssignal; seit Trigger +6,7 % gleich 1,1 R",
    "symbol": "ECPG",
    "key": "ECPG|1",
    "prioritaet": "default",
@@ -426,7 +570,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: EC",
-   "text": "INFORMATION: EC; EMA Crossback; Schluss 13.67 unter der 8-Tage-EMA 13.72; reiner Hinweis, kein Ausstiegssignal; seit Trigger -23,4 % gleich -4,6 R",
+   "text": "INFORMATION: EC; EMA Crossback; Schluss 12.94 unter der 8-Tage-EMA 13.55; reiner Hinweis, kein Ausstiegssignal; seit Trigger -27,5 % gleich -5,4 R",
    "symbol": "EC",
    "key": "EC|2",
    "prioritaet": "default",
@@ -436,8 +580,41 @@
   {
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: EOG",
+   "text": "INFORMATION: EOG; Rectangle Top; Schluss 149.75 unter der 8-Tage-EMA 150.72; reiner Hinweis, kein Ausstiegssignal; seit Trigger +2,9 % gleich 0,3 R",
+   "symbol": "EOG",
+   "key": "EOG|1",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: EOG",
+   "text": "INFORMATION: EOG; Rectangle Top; Schluss 149.75 unter der 8-Tage-EMA 150.72; reiner Hinweis, kein Ausstiegssignal; seit Trigger +1,0 % gleich 0,1 R",
+   "symbol": "EOG",
+   "key": "EOG|2",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: EQNR",
+   "text": "INFORMATION: EQNR; Cup & Handle (Wochenbasis); Schluss 39.80 unter der 8-Tage-EMA 39.88; reiner Hinweis, kein Ausstiegssignal; seit Trigger -10,2 % gleich -1,0 R",
+   "symbol": "EQNR",
+   "key": "EQNR|1",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: EZPW",
-   "text": "INFORMATION: EZPW; Rectangle Top; Schluss 24.13 unter der 8-Tage-EMA 24.49; reiner Hinweis, kein Ausstiegssignal; seit Trigger -27,1 % gleich -3,0 R",
+   "text": "INFORMATION: EZPW; Rectangle Top; Schluss 23.95 unter der 8-Tage-EMA 24.37; reiner Hinweis, kein Ausstiegssignal; seit Trigger -27,6 % gleich -3,1 R",
    "symbol": "EZPW",
    "key": "EZPW|1",
    "prioritaet": "default",
@@ -448,7 +625,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: FIVE",
-   "text": "INFORMATION: FIVE; Rectangle Top; Schluss 207.26 unter der 8-Tage-EMA 217.45; reiner Hinweis, kein Ausstiegssignal; seit Trigger -15,2 % gleich -1,5 R",
+   "text": "INFORMATION: FIVE; Rectangle Top; Schluss 213.97 unter der 8-Tage-EMA 216.67; reiner Hinweis, kein Ausstiegssignal; seit Trigger -12,5 % gleich -1,3 R",
    "symbol": "FIVE",
    "key": "FIVE|2",
    "prioritaet": "default",
@@ -469,23 +646,11 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: GAP",
-   "text": "INFORMATION: GAP; Rectangle Top; Schluss 22.48 unter der 8-Tage-EMA 22.53; reiner Hinweis, kein Ausstiegssignal; seit Trigger +3,8 % gleich 0,4 R",
+   "text": "INFORMATION: GAP; Rectangle Top; Schluss 21.76 unter der 8-Tage-EMA 22.36; reiner Hinweis, kein Ausstiegssignal; seit Trigger +0,5 % gleich 0,1 R",
    "symbol": "GAP",
    "key": "GAP|1",
    "prioritaet": "default",
    "buendeln": true,
-   "grund": "schlusskurs"
-  },
-  {
-   "typ": "klimax_zeichen",
-   "art": "zurueckgehalten",
-   "titel": "INFORMATION: KLIMAX: GEO",
-   "text": "INFORMATION: GEO; Shakeout-Spring; Klimax-Zeichen 2 groesster tagesgewinn (+4,2 %); Verkauf in die Stärke erwägen; seit Trigger +11,2 % gleich 2,0 R",
-   "symbol": "GEO",
-   "key": "GEO|SPRING-2026-11-20",
-   "prioritaet": "high",
-   "buendeln": false,
-   "zeichen": "2_groesster_tagesgewinn",
    "grund": "schlusskurs"
   },
   {
@@ -497,18 +662,6 @@
    "key": "GEO|SPRING-2026-11-20",
    "prioritaet": "default",
    "buendeln": true
-  },
-  {
-   "typ": "klimax_zeichen",
-   "art": "zurueckgehalten",
-   "titel": "INFORMATION: KLIMAX: GEO",
-   "text": "INFORMATION: GEO; Shakeout-Spring; Klimax-Zeichen 2 groesster tagesgewinn (+4,2 %); Verkauf in die Stärke erwägen; seit Trigger +14,4 % gleich 7,9 R",
-   "symbol": "GEO",
-   "key": "GEO|SPRING-2026-11-25",
-   "prioritaet": "high",
-   "buendeln": false,
-   "zeichen": "2_groesster_tagesgewinn",
-   "grund": "schlusskurs"
   },
   {
    "typ": "zonenwechsel",
@@ -524,7 +677,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: GME",
-   "text": "INFORMATION: GME; Insider-Kauf; Schluss 25.69 unter der 8-Tage-EMA 26.09; reiner Hinweis, kein Ausstiegssignal; seit Trigger +8,1 % gleich 0,8 R",
+   "text": "INFORMATION: GME; Insider-Kauf; Schluss 25.43 unter der 8-Tage-EMA 25.95; reiner Hinweis, kein Ausstiegssignal; seit Trigger +7,1 % gleich 0,7 R",
    "symbol": "GME",
    "key": "GME|INS-2026-09-22",
    "prioritaet": "default",
@@ -535,7 +688,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: GME",
-   "text": "INFORMATION: GME; Insider-Kauf; Schluss 25.69 unter der 8-Tage-EMA 26.09; reiner Hinweis, kein Ausstiegssignal; seit Trigger +5,9 % gleich 0,6 R",
+   "text": "INFORMATION: GME; Insider-Kauf; Schluss 25.43 unter der 8-Tage-EMA 25.95; reiner Hinweis, kein Ausstiegssignal; seit Trigger +4,8 % gleich 0,5 R",
    "symbol": "GME",
    "key": "GME|INS-2026-10-02",
    "prioritaet": "default",
@@ -546,7 +699,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: GME",
-   "text": "INFORMATION: GME; Insider-Kauf; Schluss 25.69 unter der 8-Tage-EMA 26.09; reiner Hinweis, kein Ausstiegssignal; seit Trigger -5,0 % gleich -0,5 R",
+   "text": "INFORMATION: GME; Insider-Kauf; Schluss 25.43 unter der 8-Tage-EMA 25.95; reiner Hinweis, kein Ausstiegssignal; seit Trigger -6,0 % gleich -0,6 R",
    "symbol": "GME",
    "key": "GME|INS-2026-10-16",
    "prioritaet": "default",
@@ -557,7 +710,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: GNK",
-   "text": "INFORMATION: GNK; EMA Crossback; Schluss 23.52 unter der 8-Tage-EMA 23.52; reiner Hinweis, kein Ausstiegssignal; seit Trigger -12,8 % gleich -7,7 R",
+   "text": "INFORMATION: GNK; EMA Crossback; Schluss 23.37 unter der 8-Tage-EMA 23.49; reiner Hinweis, kein Ausstiegssignal; seit Trigger -13,4 % gleich -8,0 R",
    "symbol": "GNK",
    "key": "GNK|EMA Crossback",
    "prioritaet": "default",
@@ -568,7 +721,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: GNK",
-   "text": "INFORMATION: GNK; Fallback: 20-Tage-Hoch (Pivot); Schluss 23.52 unter der 8-Tage-EMA 23.52; reiner Hinweis, kein Ausstiegssignal; seit Trigger -16,7 % gleich -1,7 R",
+   "text": "INFORMATION: GNK; Fallback: 20-Tage-Hoch (Pivot); Schluss 23.37 unter der 8-Tage-EMA 23.49; reiner Hinweis, kein Ausstiegssignal; seit Trigger -17,2 % gleich -1,7 R",
    "symbol": "GNK",
    "key": "GNK|Fallback: 20-Tage-Hoch (Pivot)",
    "prioritaet": "default",
@@ -579,7 +732,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: GNK",
-   "text": "INFORMATION: GNK; Fallback: 52W-Hoch-Breakout; Schluss 23.52 unter der 8-Tage-EMA 23.52; reiner Hinweis, kein Ausstiegssignal; seit Trigger -15,5 % gleich -2,2 R",
+   "text": "INFORMATION: GNK; Fallback: 52W-Hoch-Breakout; Schluss 23.37 unter der 8-Tage-EMA 23.49; reiner Hinweis, kein Ausstiegssignal; seit Trigger -16,1 % gleich -2,3 R",
    "symbol": "GNK",
    "key": "GNK|Fallback: 52W-Hoch-Breakout",
    "prioritaet": "default",
@@ -590,23 +743,12 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: GNK",
-   "text": "INFORMATION: GNK; Rectangle Top; Schluss 23.52 unter der 8-Tage-EMA 23.52; reiner Hinweis, kein Ausstiegssignal; seit Trigger -11,7 % gleich -1,2 R",
+   "text": "INFORMATION: GNK; Rectangle Top; Schluss 23.37 unter der 8-Tage-EMA 23.49; reiner Hinweis, kein Ausstiegssignal; seit Trigger -12,3 % gleich -1,2 R",
    "symbol": "GNK",
    "key": "GNK|Rectangle Top",
    "prioritaet": "default",
    "buendeln": true,
    "grund": "schlusskurs"
-  },
-  {
-   "typ": "klimax_zeichen",
-   "art": "live",
-   "titel": "",
-   "text": "",
-   "symbol": "GNRC",
-   "key": "GNRC|EMA Crossback",
-   "prioritaet": "high",
-   "buendeln": false,
-   "zeichen": "1_klimaxlauf"
   },
   {
    "typ": "zonenwechsel",
@@ -622,7 +764,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: GPI",
-   "text": "INFORMATION: GPI; Insider-Kauf; Schluss 250.30 unter der 8-Tage-EMA 259.00; reiner Hinweis, kein Ausstiegssignal; seit Trigger -4,3 % gleich -0,4 R",
+   "text": "INFORMATION: GPI; Insider-Kauf; Schluss 246.16 unter der 8-Tage-EMA 256.14; reiner Hinweis, kein Ausstiegssignal; seit Trigger -5,9 % gleich -0,6 R",
    "symbol": "GPI",
    "key": "GPI|INS-2026-10-02",
    "prioritaet": "default",
@@ -633,7 +775,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: GRAB",
-   "text": "INFORMATION: GRAB; Insider-Kauf; Schluss 2.86 unter der 8-Tage-EMA 2.88; reiner Hinweis, kein Ausstiegssignal; seit Trigger -9,4 % gleich -0,9 R",
+   "text": "INFORMATION: GRAB; Insider-Kauf; Schluss 2.83 unter der 8-Tage-EMA 2.87; reiner Hinweis, kein Ausstiegssignal; seit Trigger -10,3 % gleich -1,0 R",
    "symbol": "GRAB",
    "key": "GRAB|INS-2026-09-22",
    "prioritaet": "default",
@@ -644,9 +786,42 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: GRAB",
-   "text": "INFORMATION: GRAB; Insider-Kauf; Schluss 2.86 unter der 8-Tage-EMA 2.88; reiner Hinweis, kein Ausstiegssignal; seit Trigger -9,6 % gleich -1,0 R",
+   "text": "INFORMATION: GRAB; Insider-Kauf; Schluss 2.83 unter der 8-Tage-EMA 2.87; reiner Hinweis, kein Ausstiegssignal; seit Trigger -10,6 % gleich -1,1 R",
    "symbol": "GRAB",
    "key": "GRAB|INS-2026-10-02",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: GSAT",
+   "text": "INFORMATION: GSAT; Fallback: MA50-Pullback; Schluss 86.49 unter der 8-Tage-EMA 86.54; reiner Hinweis, kein Ausstiegssignal; seit Trigger +5,6 % gleich 1,0 R",
+   "symbol": "GSAT",
+   "key": "GSAT|Fallback: MA50-Pullback",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: GSAT",
+   "text": "INFORMATION: GSAT; Insider-Kauf; Schluss 86.49 unter der 8-Tage-EMA 86.54; reiner Hinweis, kein Ausstiegssignal; seit Trigger +5,0 % gleich 0,5 R",
+   "symbol": "GSAT",
+   "key": "GSAT|INS-2026-09-22",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: GSAT",
+   "text": "INFORMATION: GSAT; Insider-Kauf; Schluss 86.49 unter der 8-Tage-EMA 86.54; reiner Hinweis, kein Ausstiegssignal; seit Trigger +4,0 % gleich 0,4 R",
+   "symbol": "GSAT",
+   "key": "GSAT|INS-2026-10-02",
    "prioritaet": "default",
    "buendeln": true,
    "grund": "schlusskurs"
@@ -664,10 +839,32 @@
   {
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: GSAT",
+   "text": "INFORMATION: GSAT; Rectangle Top; Schluss 86.49 unter der 8-Tage-EMA 86.54; reiner Hinweis, kein Ausstiegssignal; seit Trigger +4,9 % gleich 1,5 R",
+   "symbol": "GSAT",
+   "key": "GSAT|Rectangle Top",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: GSHD",
-   "text": "INFORMATION: GSHD; Insider-Kauf; Schluss 42.13 unter der 8-Tage-EMA 44.23; reiner Hinweis, kein Ausstiegssignal; seit Trigger -10,3 % gleich -1,0 R",
+   "text": "INFORMATION: GSHD; Insider-Kauf; Schluss 43.52 unter der 8-Tage-EMA 44.07; reiner Hinweis, kein Ausstiegssignal; seit Trigger -7,3 % gleich -0,7 R",
    "symbol": "GSHD",
    "key": "GSHD|INS-2026-10-02",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: HHH",
+   "text": "INFORMATION: HHH; Cup & Handle (Wochenbasis); Schluss 78.86 unter der 8-Tage-EMA 79.14; reiner Hinweis, kein Ausstiegssignal; seit Trigger +6,0 % gleich 0,7 R",
+   "symbol": "HHH",
+   "key": "HHH|Cup & Handle (Wochenbasis)",
    "prioritaet": "default",
    "buendeln": true,
    "grund": "schlusskurs"
@@ -685,13 +882,34 @@
   {
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: HHH",
+   "text": "INFORMATION: HHH; Rectangle Top; Schluss 78.86 unter der 8-Tage-EMA 79.14; reiner Hinweis, kein Ausstiegssignal; seit Trigger +14,0 % gleich 2,5 R",
+   "symbol": "HHH",
+   "key": "HHH|Rectangle Top",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: HOPE",
-   "text": "INFORMATION: HOPE; Fallback: MA50-Pullback; Schluss 11.87 unter der 8-Tage-EMA 12.20; reiner Hinweis, kein Ausstiegssignal; seit Trigger -14,9 % gleich -2,7 R",
+   "text": "INFORMATION: HOPE; Fallback: MA50-Pullback; Schluss 11.64 unter der 8-Tage-EMA 12.08; reiner Hinweis, kein Ausstiegssignal; seit Trigger -16,6 % gleich -3,0 R",
    "symbol": "HOPE",
    "key": "HOPE|Fallback: MA50-Pullback",
    "prioritaet": "default",
    "buendeln": true,
    "grund": "schlusskurs"
+  },
+  {
+   "typ": "zonenwechsel",
+   "art": "live",
+   "titel": "",
+   "text": "",
+   "symbol": "HPE",
+   "key": "HPE|SPRING-2026-12-02",
+   "prioritaet": "default",
+   "buendeln": true
   },
   {
    "typ": "zonenwechsel",
@@ -707,7 +925,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: INCY",
-   "text": "INFORMATION: INCY; Cup & Handle (Wochenbasis); Schluss 116.41 unter der 8-Tage-EMA 119.09; reiner Hinweis, kein Ausstiegssignal; seit Trigger -2,7 % gleich -0,3 R",
+   "text": "INFORMATION: INCY; Cup & Handle (Wochenbasis); Schluss 117.36 unter der 8-Tage-EMA 118.70; reiner Hinweis, kein Ausstiegssignal; seit Trigger -1,9 % gleich -0,2 R",
    "symbol": "INCY",
    "key": "INCY|1",
    "prioritaet": "default",
@@ -728,7 +946,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: JOE",
-   "text": "INFORMATION: JOE; Rectangle Top; Schluss 64.30 unter der 8-Tage-EMA 65.79; reiner Hinweis, kein Ausstiegssignal; seit Trigger -2,8 % gleich -0,5 R",
+   "text": "INFORMATION: JOE; Rectangle Top; Schluss 64.42 unter der 8-Tage-EMA 65.49; reiner Hinweis, kein Ausstiegssignal; seit Trigger -2,6 % gleich -0,5 R",
    "symbol": "JOE",
    "key": "JOE|Rectangle Top",
    "prioritaet": "default",
@@ -782,7 +1000,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: LEN",
-   "text": "INFORMATION: LEN; Insider-Kauf; Schluss 79.51 unter der 8-Tage-EMA 82.33; reiner Hinweis, kein Ausstiegssignal; seit Trigger -3,1 % gleich -0,3 R",
+   "text": "INFORMATION: LEN; Insider-Kauf; Schluss 78.92 unter der 8-Tage-EMA 81.57; reiner Hinweis, kein Ausstiegssignal; seit Trigger -3,8 % gleich -0,4 R",
    "symbol": "LEN",
    "key": "LEN|INS-2026-09-29",
    "prioritaet": "default",
@@ -793,23 +1011,11 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: LEN",
-   "text": "INFORMATION: LEN; Insider-Kauf; Schluss 79.51 unter der 8-Tage-EMA 82.33; reiner Hinweis, kein Ausstiegssignal; seit Trigger -5,6 % gleich -0,6 R",
+   "text": "INFORMATION: LEN; Insider-Kauf; Schluss 78.92 unter der 8-Tage-EMA 81.57; reiner Hinweis, kein Ausstiegssignal; seit Trigger -6,3 % gleich -0,6 R",
    "symbol": "LEN",
    "key": "LEN|INS-2026-10-02",
    "prioritaet": "default",
    "buendeln": true,
-   "grund": "schlusskurs"
-  },
-  {
-   "typ": "klimax_zeichen",
-   "art": "zurueckgehalten",
-   "titel": "INFORMATION: KLIMAX: LGND",
-   "text": "INFORMATION: LGND; EMA Crossback; Klimax-Zeichen 2 groesster tagesgewinn (+4,9 %); Verkauf in die Stärke erwägen; seit Trigger +7,9 % gleich 2,9 R",
-   "symbol": "LGND",
-   "key": "LGND|EMA Crossback",
-   "prioritaet": "high",
-   "buendeln": false,
-   "zeichen": "2_groesster_tagesgewinn",
    "grund": "schlusskurs"
   },
   {
@@ -819,6 +1025,61 @@
    "text": "",
    "symbol": "LGND",
    "key": "LGND|EMA Crossback",
+   "prioritaet": "default",
+   "buendeln": true
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: LPG",
+   "text": "INFORMATION: LPG; Cup & Handle (Wochenbasis); Schluss 46.20 unter der 8-Tage-EMA 46.25; reiner Hinweis, kein Ausstiegssignal; seit Trigger -11,8 % gleich -1,2 R",
+   "symbol": "LPG",
+   "key": "LPG|1",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: LPG",
+   "text": "INFORMATION: LPG; Fallback: 52W-Hoch-Breakout; Schluss 46.20 unter der 8-Tage-EMA 46.25; reiner Hinweis, kein Ausstiegssignal; seit Trigger -16,8 % gleich -2,4 R",
+   "symbol": "LPG",
+   "key": "LPG|Fallback: 52W-Hoch-Breakout",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "klimax_zeichen",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: KLIMAX: LSCC",
+   "text": "INFORMATION: LSCC; Fallback: 20-Tage-Hoch (Pivot); Klimax-Zeichen 3 erschoepfungsluecke (+11,6 %); Verkauf in die Stärke erwägen; seit Trigger +10,6 % gleich 1,1 R",
+   "symbol": "LSCC",
+   "key": "LSCC|Fallback: 20-Tage-Hoch (Pivot)",
+   "prioritaet": "high",
+   "buendeln": false,
+   "zeichen": "3_erschoepfungsluecke",
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "klimax_zeichen",
+   "art": "live",
+   "titel": "",
+   "text": "",
+   "symbol": "LSCC",
+   "key": "LSCC|Fallback: 20-Tage-Hoch (Pivot)",
+   "prioritaet": "high",
+   "buendeln": false,
+   "zeichen": "5_kanaluebershooting"
+  },
+  {
+   "typ": "zonenwechsel",
+   "art": "live",
+   "titel": "",
+   "text": "",
+   "symbol": "LSCC",
+   "key": "LSCC|Fallback: 20-Tage-Hoch (Pivot)",
    "prioritaet": "default",
    "buendeln": true
   },
@@ -836,7 +1097,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: MDB",
-   "text": "INFORMATION: MDB; Inside Day; Schluss 270.88 unter der 8-Tage-EMA 309.33; reiner Hinweis, kein Ausstiegssignal; seit Trigger -23,8 % gleich -6,2 R",
+   "text": "INFORMATION: MDB; Inside Day; Schluss 260.02 unter der 8-Tage-EMA 298.37; reiner Hinweis, kein Ausstiegssignal; seit Trigger -26,9 % gleich -7,0 R",
    "symbol": "MDB",
    "key": "MDB|Inside Day",
    "prioritaet": "default",
@@ -857,7 +1118,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: MD",
-   "text": "INFORMATION: MD; EMA Crossback; Schluss 29.81 unter der 8-Tage-EMA 30.10; reiner Hinweis, kein Ausstiegssignal; seit Trigger +9,8 % gleich 2,8 R",
+   "text": "INFORMATION: MD; EMA Crossback; Schluss 29.94 unter der 8-Tage-EMA 30.06; reiner Hinweis, kein Ausstiegssignal; seit Trigger +10,3 % gleich 2,9 R",
    "symbol": "MD",
    "key": "MD|1",
    "prioritaet": "default",
@@ -867,12 +1128,46 @@
   {
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: MLYS",
+   "text": "INFORMATION: MLYS; Rectangle Top; Schluss 14.94 unter der 8-Tage-EMA 15.17; reiner Hinweis, kein Ausstiegssignal; seit Trigger -46,8 % gleich -4,7 R",
+   "symbol": "MLYS",
+   "key": "MLYS|1",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: MSTR",
-   "text": "INFORMATION: MSTR; Cup & Handle (Wochenbasis); Schluss 83.97 unter der 8-Tage-EMA 85.01; reiner Hinweis, kein Ausstiegssignal; seit Trigger -50,5 % gleich -5,0 R",
+   "text": "INFORMATION: MSTR; Cup & Handle (Wochenbasis); Schluss 70.96 unter der 8-Tage-EMA 81.89; reiner Hinweis, kein Ausstiegssignal; seit Trigger -58,1 % gleich -5,8 R",
    "symbol": "MSTR",
    "key": "MSTR|Cup & Handle (Wochenbasis)",
    "prioritaet": "default",
    "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: MTDR",
+   "text": "INFORMATION: MTDR; Rectangle Top; Schluss 48.49 unter der 8-Tage-EMA 49.31; reiner Hinweis, kein Ausstiegssignal; seit Trigger -13,6 % gleich -1,4 R",
+   "symbol": "MTDR",
+   "key": "MTDR|1",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "klimax_zeichen",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: KLIMAX: MTW",
+   "text": "INFORMATION: MTW; Shakeout-Spring; Klimax-Zeichen 2 groesster tagesgewinn (+3,5 %); Verkauf in die Stärke erwägen; seit Trigger +14,3 % gleich 5,9 R",
+   "symbol": "MTW",
+   "key": "MTW|SPRING-2026-11-25",
+   "prioritaet": "high",
+   "buendeln": false,
+   "zeichen": "2_groesster_tagesgewinn",
    "grund": "schlusskurs"
   },
   {
@@ -886,6 +1181,17 @@
    "buendeln": true
   },
   {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: MUR",
+   "text": "INFORMATION: MUR; Rectangle Top; Schluss 31.14 unter der 8-Tage-EMA 32.73; reiner Hinweis, kein Ausstiegssignal; seit Trigger -19,5 % gleich -2,0 R",
+   "symbol": "MUR",
+   "key": "MUR|1",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
    "typ": "zonenwechsel",
    "art": "live",
    "titel": "",
@@ -896,6 +1202,28 @@
    "buendeln": true
   },
   {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: NVGS",
+   "text": "INFORMATION: NVGS; Cup & Handle (Wochenbasis); Schluss 19.93 unter der 8-Tage-EMA 20.08; reiner Hinweis, kein Ausstiegssignal; seit Trigger -15,2 % gleich -1,6 R",
+   "symbol": "NVGS",
+   "key": "NVGS|Cup & Handle (Wochenbasis)",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: NVGS",
+   "text": "INFORMATION: NVGS; Fallback: 52W-Hoch-Breakout; Schluss 19.93 unter der 8-Tage-EMA 20.08; reiner Hinweis, kein Ausstiegssignal; seit Trigger -18,3 % gleich -2,6 R",
+   "symbol": "NVGS",
+   "key": "NVGS|Fallback: 52W-Hoch-Breakout",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
    "typ": "zonenwechsel",
    "art": "live",
    "titel": "",
@@ -904,6 +1232,17 @@
    "key": "ONC|EMA Crossback",
    "prioritaet": "default",
    "buendeln": true
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: OXY",
+   "text": "INFORMATION: OXY; Rectangle Top; Schluss 55.00 unter der 8-Tage-EMA 55.10; reiner Hinweis, kein Ausstiegssignal; seit Trigger -7,2 % gleich -0,8 R",
+   "symbol": "OXY",
+   "key": "OXY|2",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
   },
   {
    "typ": "zonenwechsel",
@@ -926,17 +1265,6 @@
    "buendeln": true
   },
   {
-   "typ": "ema8_hinweis",
-   "art": "zurueckgehalten",
-   "titel": "INFORMATION: 8-EMA-Hinweis: PRE",
-   "text": "INFORMATION: PRE; Rectangle Top; Schluss 10.58 unter der 8-Tage-EMA 10.63; reiner Hinweis, kein Ausstiegssignal; seit Trigger -53,3 % gleich -5,3 R",
-   "symbol": "PRE",
-   "key": "PRE|Rectangle Top",
-   "prioritaet": "default",
-   "buendeln": true,
-   "grund": "schlusskurs"
-  },
-  {
    "typ": "zonenwechsel",
    "art": "live",
    "titel": "",
@@ -950,7 +1278,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: RSG",
-   "text": "INFORMATION: RSG; Insider-Kauf; Schluss 248.78 unter der 8-Tage-EMA 250.00; reiner Hinweis, kein Ausstiegssignal; seit Trigger +11,1 % gleich 1,1 R",
+   "text": "INFORMATION: RSG; Insider-Kauf; Schluss 247.20 unter der 8-Tage-EMA 249.37; reiner Hinweis, kein Ausstiegssignal; seit Trigger +10,4 % gleich 1,0 R",
    "symbol": "RSG",
    "key": "RSG|INS-2026-09-16",
    "prioritaet": "default",
@@ -958,10 +1286,41 @@
    "grund": "schlusskurs"
   },
   {
+   "typ": "klimax_zeichen",
+   "art": "live",
+   "titel": "",
+   "text": "",
+   "symbol": "SAIL",
+   "key": "SAIL|SPRING-2026-12-02",
+   "prioritaet": "high",
+   "buendeln": false,
+   "zeichen": "5_kanaluebershooting"
+  },
+  {
+   "typ": "zonenwechsel",
+   "art": "live",
+   "titel": "",
+   "text": "",
+   "symbol": "SAIL",
+   "key": "SAIL|SPRING-2026-12-02",
+   "prioritaet": "default",
+   "buendeln": true
+  },
+  {
+   "typ": "zahlen_hinweis",
+   "art": "live",
+   "titel": "",
+   "text": "",
+   "symbol": "SAIL",
+   "key": "SAIL|SPRING-2026-12-02",
+   "prioritaet": "high",
+   "buendeln": false
+  },
+  {
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: SEB",
-   "text": "INFORMATION: SEB; EMA Crossback; Schluss 3652.82 unter der 8-Tage-EMA 3670.83; reiner Hinweis, kein Ausstiegssignal; seit Trigger -16,0 % gleich -5,6 R",
+   "text": "INFORMATION: SEB; EMA Crossback; Schluss 3633.64 unter der 8-Tage-EMA 3662.57; reiner Hinweis, kein Ausstiegssignal; seit Trigger -16,4 % gleich -5,8 R",
    "symbol": "SEB",
    "key": "SEB|1",
    "prioritaet": "default",
@@ -979,6 +1338,17 @@
    "buendeln": true
   },
   {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: SLBT",
+   "text": "INFORMATION: SLBT; Insider-Kauf; Schluss 0.46 unter der 8-Tage-EMA 0.51; reiner Hinweis, kein Ausstiegssignal; seit Trigger -70,6 % gleich -7,4 R",
+   "symbol": "SLBT",
+   "key": "SLBT|INS-2026-10-02",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
    "typ": "klimax_zeichen",
    "art": "live",
    "titel": "",
@@ -988,6 +1358,17 @@
    "prioritaet": "high",
    "buendeln": false,
    "zeichen": "4_ma200_abstand"
+  },
+  {
+   "typ": "klimax_zeichen",
+   "art": "live",
+   "titel": "",
+   "text": "",
+   "symbol": "SLS",
+   "key": "SLS|SPRING-2026-11-27",
+   "prioritaet": "high",
+   "buendeln": false,
+   "zeichen": "5_kanaluebershooting"
   },
   {
    "typ": "zonenwechsel",
@@ -1043,6 +1424,28 @@
    "buendeln": true
   },
   {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: SNPS",
+   "text": "INFORMATION: SNPS; EMA Crossback; Schluss 425.95 unter der 8-Tage-EMA 426.34; reiner Hinweis, kein Ausstiegssignal; seit Trigger +1,9 % gleich 0,5 R",
+   "symbol": "SNPS",
+   "key": "SNPS|EMA Crossback",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: SNPS",
+   "text": "INFORMATION: SNPS; Fallback: 20-Tage-Hoch (Pivot); Schluss 425.95 unter der 8-Tage-EMA 426.34; reiner Hinweis, kein Ausstiegssignal; seit Trigger -14,8 % gleich -1,5 R",
+   "symbol": "SNPS",
+   "key": "SNPS|Fallback: 20-Tage-Hoch (Pivot)",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
    "typ": "zonenwechsel",
    "art": "live",
    "titel": "",
@@ -1056,7 +1459,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: STNG",
-   "text": "INFORMATION: STNG; Rectangle Top; Schluss 80.11 unter der 8-Tage-EMA 80.24; reiner Hinweis, kein Ausstiegssignal; seit Trigger -1,4 % gleich -0,2 R",
+   "text": "INFORMATION: STNG; Rectangle Top; Schluss 77.02 unter der 8-Tage-EMA 79.52; reiner Hinweis, kein Ausstiegssignal; seit Trigger -5,2 % gleich -0,6 R",
    "symbol": "STNG",
    "key": "STNG|Rectangle Top",
    "prioritaet": "default",
@@ -1066,21 +1469,10 @@
   {
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
-   "titel": "INFORMATION: 8-EMA-Hinweis: SWKS",
-   "text": "INFORMATION: SWKS; EMA Crossback; Schluss 77.30 unter der 8-Tage-EMA 81.92; reiner Hinweis, kein Ausstiegssignal; seit Trigger +3,3 % gleich 0,3 R",
-   "symbol": "SWKS",
-   "key": "SWKS|1",
-   "prioritaet": "default",
-   "buendeln": true,
-   "grund": "schlusskurs"
-  },
-  {
-   "typ": "ema8_hinweis",
-   "art": "zurueckgehalten",
-   "titel": "INFORMATION: 8-EMA-Hinweis: SWKS",
-   "text": "INFORMATION: SWKS; Cup & Handle (Wochenbasis); Schluss 77.30 unter der 8-Tage-EMA 81.92; reiner Hinweis, kein Ausstiegssignal; seit Trigger -10,0 % gleich -1,0 R",
-   "symbol": "SWKS",
-   "key": "SWKS|Cup & Handle (Wochenbasis)",
+   "titel": "INFORMATION: 8-EMA-Hinweis: TALO",
+   "text": "INFORMATION: TALO; Fallback: MA50-Pullback; Schluss 14.93 unter der 8-Tage-EMA 15.21; reiner Hinweis, kein Ausstiegssignal; seit Trigger -8,2 % gleich -1,5 R",
+   "symbol": "TALO",
+   "key": "TALO|Fallback: MA50-Pullback",
    "prioritaet": "default",
    "buendeln": true,
    "grund": "schlusskurs"
@@ -1099,7 +1491,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: TEVA",
-   "text": "INFORMATION: TEVA; Cup & Handle (Wochenbasis), EMA Crossback; Schluss 40.05 unter der 8-Tage-EMA 40.11; reiner Hinweis, kein Ausstiegssignal; seit Trigger +2,1 % gleich 0,4 R",
+   "text": "INFORMATION: TEVA; Cup & Handle (Wochenbasis), EMA Crossback; Schluss 39.72 unter der 8-Tage-EMA 40.02; reiner Hinweis, kein Ausstiegssignal; seit Trigger +1,3 % gleich 0,2 R",
    "symbol": "TEVA",
    "key": "TEVA|Cup & Handle (Wochenbasis) + EMA Crossback",
    "prioritaet": "default",
@@ -1110,7 +1502,7 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: TEVA",
-   "text": "INFORMATION: TEVA; Fallback: 52W-Hoch-Breakout; Schluss 40.05 unter der 8-Tage-EMA 40.11; reiner Hinweis, kein Ausstiegssignal; seit Trigger +1,2 % gleich 0,2 R",
+   "text": "INFORMATION: TEVA; Fallback: 52W-Hoch-Breakout; Schluss 39.72 unter der 8-Tage-EMA 40.02; reiner Hinweis, kein Ausstiegssignal; seit Trigger +0,4 % gleich 0,1 R",
    "symbol": "TEVA",
    "key": "TEVA|Fallback: 52W-Hoch-Breakout",
    "prioritaet": "default",
@@ -1118,15 +1510,37 @@
    "grund": "schlusskurs"
   },
   {
-   "typ": "klimax_zeichen",
-   "art": "live",
-   "titel": "",
-   "text": "",
-   "symbol": "VCYT",
-   "key": "VCYT|Fallback: MA50-Rückeroberung",
-   "prioritaet": "high",
-   "buendeln": false,
-   "zeichen": "1_klimaxlauf"
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: TNK",
+   "text": "INFORMATION: TNK; Cup & Handle (Wochenbasis); Schluss 87.82 unter der 8-Tage-EMA 88.38; reiner Hinweis, kein Ausstiegssignal; seit Trigger -10,7 % gleich -1,1 R",
+   "symbol": "TNK",
+   "key": "TNK|Cup & Handle (Wochenbasis)",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: TNK",
+   "text": "INFORMATION: TNK; Fallback: 20-Tage-Hoch (Pivot); Schluss 87.82 unter der 8-Tage-EMA 88.38; reiner Hinweis, kein Ausstiegssignal; seit Trigger -13,0 % gleich -1,3 R",
+   "symbol": "TNK",
+   "key": "TNK|Fallback: 20-Tage-Hoch (Pivot)",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: TNK",
+   "text": "INFORMATION: TNK; Fallback: 52W-Hoch-Breakout; Schluss 87.82 unter der 8-Tage-EMA 88.38; reiner Hinweis, kein Ausstiegssignal; seit Trigger -13,1 % gleich -1,8 R",
+   "symbol": "TNK",
+   "key": "TNK|Fallback: 52W-Hoch-Breakout",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
   },
   {
    "typ": "klimax_zeichen",
@@ -1152,10 +1566,10 @@
   {
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
-   "titel": "INFORMATION: 8-EMA-Hinweis: VRNS",
-   "text": "INFORMATION: VRNS; Pocket Pivot; Schluss 49.19 unter der 8-Tage-EMA 49.38; reiner Hinweis, kein Ausstiegssignal; seit Trigger +3,5 % gleich 0,9 R",
-   "symbol": "VRNS",
-   "key": "VRNS|Pocket Pivot",
+   "titel": "INFORMATION: 8-EMA-Hinweis: VIST",
+   "text": "INFORMATION: VIST; Rectangle Top; Schluss 50.95 unter der 8-Tage-EMA 51.96; reiner Hinweis, kein Ausstiegssignal; seit Trigger -29,6 % gleich -3,0 R",
+   "symbol": "VIST",
+   "key": "VIST|1",
    "prioritaet": "default",
    "buendeln": true,
    "grund": "schlusskurs"
@@ -1163,19 +1577,39 @@
   {
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
-   "titel": "INFORMATION: 8-EMA-Hinweis: VRNS",
-   "text": "INFORMATION: VRNS; Rectangle Top; Schluss 49.19 unter der 8-Tage-EMA 49.38; reiner Hinweis, kein Ausstiegssignal; seit Trigger +2,0 % gleich 0,2 R",
-   "symbol": "VRNS",
-   "key": "VRNS|Rectangle Top",
+   "titel": "INFORMATION: 8-EMA-Hinweis: VOYA",
+   "text": "INFORMATION: VOYA; Rectangle Top; Schluss 99.36 unter der 8-Tage-EMA 99.83; reiner Hinweis, kein Ausstiegssignal; seit Trigger -3,3 % gleich -0,5 R",
+   "symbol": "VOYA",
+   "key": "VOYA|2",
    "prioritaet": "default",
    "buendeln": true,
    "grund": "schlusskurs"
+  },
+  {
+   "typ": "zonenwechsel",
+   "art": "live",
+   "titel": "",
+   "text": "",
+   "symbol": "VRNS",
+   "key": "VRNS|Pocket Pivot",
+   "prioritaet": "default",
+   "buendeln": true
+  },
+  {
+   "typ": "zonenwechsel",
+   "art": "live",
+   "titel": "",
+   "text": "",
+   "symbol": "VRNS",
+   "key": "VRNS|Rectangle Top",
+   "prioritaet": "default",
+   "buendeln": true
   },
   {
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: WSFS",
-   "text": "INFORMATION: WSFS; Cup & Handle (Wochenbasis); Schluss 75.01 unter der 8-Tage-EMA 76.54; reiner Hinweis, kein Ausstiegssignal; seit Trigger -4,3 % gleich -0,4 R",
+   "text": "INFORMATION: WSFS; Cup & Handle (Wochenbasis); Schluss 73.18 unter der 8-Tage-EMA 75.79; reiner Hinweis, kein Ausstiegssignal; seit Trigger -6,7 % gleich -0,7 R",
    "symbol": "WSFS",
    "key": "WSFS|1",
    "prioritaet": "default",
@@ -1186,9 +1620,20 @@
    "typ": "ema8_hinweis",
    "art": "zurueckgehalten",
    "titel": "INFORMATION: 8-EMA-Hinweis: WSFS",
-   "text": "INFORMATION: WSFS; Rectangle Top; Schluss 75.01 unter der 8-Tage-EMA 76.54; reiner Hinweis, kein Ausstiegssignal; seit Trigger -6,7 % gleich -1,5 R",
+   "text": "INFORMATION: WSFS; Rectangle Top; Schluss 73.18 unter der 8-Tage-EMA 75.79; reiner Hinweis, kein Ausstiegssignal; seit Trigger -8,9 % gleich -2,0 R",
    "symbol": "WSFS",
    "key": "WSFS|Rectangle Top",
+   "prioritaet": "default",
+   "buendeln": true,
+   "grund": "schlusskurs"
+  },
+  {
+   "typ": "ema8_hinweis",
+   "art": "zurueckgehalten",
+   "titel": "INFORMATION: 8-EMA-Hinweis: YPF",
+   "text": "INFORMATION: YPF; Rectangle Top; Schluss 32.48 unter der 8-Tage-EMA 33.38; reiner Hinweis, kein Ausstiegssignal; seit Trigger -39,3 % gleich -4,5 R",
+   "symbol": "YPF",
+   "key": "YPF|1",
    "prioritaet": "default",
    "buendeln": true,
    "grund": "schlusskurs"
@@ -1196,14 +1641,8 @@
  ],
  "verlaeufe": {
   "AAMI|EMA Crossback": {
-   "tage": 47,
+   "tage": 48,
    "daten": [
-    [
-     "2025-11-19",
-     42.18,
-     42.67,
-     41.56
-    ],
     [
      "2025-11-20",
      43.04,
@@ -2755,20 +3194,20 @@
     [
      "2026-12-02",
      88.14,
-     89.9999,
+     90.0,
      87.895
+    ],
+    [
+     "2026-12-03",
+     89.75,
+     90.18,
+     86.13
     ]
    ]
   },
   "AAMI|Fallback: MA50-Rückeroberung": {
-   "tage": 54,
+   "tage": 55,
    "daten": [
-    [
-     "2025-11-19",
-     42.18,
-     42.67,
-     41.56
-    ],
     [
      "2025-11-20",
      43.04,
@@ -4320,20 +4759,20 @@
     [
      "2026-12-02",
      88.14,
-     89.9999,
+     90.0,
      87.895
+    ],
+    [
+     "2026-12-03",
+     89.75,
+     90.18,
+     86.13
     ]
    ]
   },
   "AAMI|Rectangle Top": {
-   "tage": 47,
+   "tage": 48,
    "daten": [
-    [
-     "2025-11-19",
-     42.18,
-     42.67,
-     41.56
-    ],
     [
      "2025-11-20",
      43.04,
@@ -5885,20 +6324,20 @@
     [
      "2026-12-02",
      88.14,
-     89.9999,
+     90.0,
      87.895
+    ],
+    [
+     "2026-12-03",
+     89.75,
+     90.18,
+     86.13
     ]
    ]
   },
   "AAOI|Fallback: MA50-Rückeroberung": {
-   "tage": 37,
+   "tage": 38,
    "daten": [
-    [
-     "2025-11-19",
-     20.87,
-     21.44,
-     20.54
-    ],
     [
      "2025-11-20",
      19.49,
@@ -7450,20 +7889,20 @@
     [
      "2026-12-02",
      43.0,
-     43.6646,
+     43.665,
      40.81
+    ],
+    [
+     "2026-12-03",
+     43.73,
+     45.96,
+     42.36
     ]
    ]
   },
   "AAON|EMA Crossback": {
-   "tage": 46,
+   "tage": 47,
    "daten": [
-    [
-     "2025-11-19",
-     91.88,
-     94.28,
-     90.2
-    ],
     [
      "2025-11-20",
      89.16,
@@ -9015,20 +9454,20 @@
     [
      "2026-12-02",
      83.12,
-     83.66,
+     83.67,
      80.31
+    ],
+    [
+     "2026-12-03",
+     84.53,
+     86.43,
+     82.74
     ]
    ]
   },
   "AAON|Fallback: MA50-Pullback": {
-   "tage": 45,
+   "tage": 46,
    "daten": [
-    [
-     "2025-11-19",
-     91.88,
-     94.28,
-     90.2
-    ],
     [
      "2025-11-20",
      89.16,
@@ -10580,20 +11019,20 @@
     [
      "2026-12-02",
      83.12,
-     83.66,
+     83.67,
      80.31
+    ],
+    [
+     "2026-12-03",
+     84.53,
+     86.43,
+     82.74
     ]
    ]
   },
   "ACLS|EMA Crossback": {
-   "tage": 46,
+   "tage": 47,
    "daten": [
-    [
-     "2025-11-19",
-     77.85,
-     79.42,
-     77.64
-    ],
     [
      "2025-11-20",
      74.12,
@@ -12146,12 +12585,18 @@
      "2026-12-02",
      105.13,
      108.6,
-     104.2401
+     104.24
+    ],
+    [
+     "2026-12-03",
+     110.75,
+     112.095,
+     105.13
     ]
    ]
   },
   "ADRX|INS-2026-10-02": {
-   "tage": 42,
+   "tage": 43,
    "daten": [
     [
      "2026-09-25",
@@ -12439,19 +12884,19 @@
      "2026-12-02",
      14.77,
      14.99,
-     13.855
+     13.86
+    ],
+    [
+     "2026-12-03",
+     15.8,
+     16.305,
+     14.18
     ]
    ]
   },
   "AEO|EMA Crossback": {
-   "tage": 46,
+   "tage": 47,
    "daten": [
-    [
-     "2025-11-19",
-     17.49,
-     17.94,
-     17.36
-    ],
     [
      "2025-11-20",
      17.54,
@@ -14003,20 +14448,20 @@
     [
      "2026-12-02",
      21.01,
-     22.175,
-     20.8
+     22.18,
+     20.79
+    ],
+    [
+     "2026-12-03",
+     20.45,
+     20.855,
+     19.33
     ]
    ]
   },
   "AEO|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 44,
+   "tage": 45,
    "daten": [
-    [
-     "2025-11-19",
-     17.49,
-     17.94,
-     17.36
-    ],
     [
      "2025-11-20",
      17.54,
@@ -15568,20 +16013,20 @@
     [
      "2026-12-02",
      21.01,
-     22.175,
-     20.8
+     22.18,
+     20.79
+    ],
+    [
+     "2026-12-03",
+     20.45,
+     20.855,
+     19.33
     ]
    ]
   },
   "AEO|Rectangle Top": {
-   "tage": 45,
+   "tage": 46,
    "daten": [
-    [
-     "2025-11-19",
-     17.49,
-     17.94,
-     17.36
-    ],
     [
      "2025-11-20",
      17.54,
@@ -17133,13 +17578,19 @@
     [
      "2026-12-02",
      21.01,
-     22.175,
-     20.8
+     22.18,
+     20.79
+    ],
+    [
+     "2026-12-03",
+     20.45,
+     20.855,
+     19.33
     ]
    ]
   },
   "ALMR|EMA Crossback": {
-   "tage": 47,
+   "tage": 48,
    "daten": [
     [
      "2026-04-17",
@@ -18093,19 +18544,19 @@
      "2026-12-02",
      33.17,
      33.78,
-     30.2
+     30.19
+    ],
+    [
+     "2026-12-03",
+     31.7,
+     32.5,
+     31.38
     ]
    ]
   },
   "ALSN|Rectangle Top": {
-   "tage": 57,
+   "tage": 58,
    "daten": [
-    [
-     "2025-11-19",
-     81.29,
-     81.49,
-     79.66
-    ],
     [
      "2025-11-20",
      81.25,
@@ -19658,19 +20109,19 @@
      "2026-12-02",
      126.59,
      130.66,
-     126.57
+     126.53
+    ],
+    [
+     "2026-12-03",
+     132.19,
+     132.425,
+     125.795
     ]
    ]
   },
   "AMC|SPRING-2026-11-25": {
-   "tage": 4,
+   "tage": 5,
    "daten": [
-    [
-     "2025-11-19",
-     2.13,
-     2.21,
-     2.11
-    ],
     [
      "2025-11-20",
      2.07,
@@ -21224,18 +21675,18 @@
      2.98,
      3.11,
      2.96
+    ],
+    [
+     "2026-12-03",
+     3.06,
+     3.08,
+     2.93
     ]
    ]
   },
   "AMC|SPRING-2026-12-02": {
-   "tage": 0,
+   "tage": 1,
    "daten": [
-    [
-     "2025-11-19",
-     2.13,
-     2.21,
-     2.11
-    ],
     [
      "2025-11-20",
      2.07,
@@ -22789,18 +23240,18 @@
      2.98,
      3.11,
      2.96
+    ],
+    [
+     "2026-12-03",
+     3.06,
+     3.08,
+     2.93
     ]
    ]
   },
   "AMN|EMA Crossback": {
-   "tage": 44,
+   "tage": 45,
    "daten": [
-    [
-     "2025-11-19",
-     15.78,
-     16.08,
-     15.36
-    ],
     [
      "2025-11-20",
      15.34,
@@ -24352,20 +24803,20 @@
     [
      "2026-12-02",
      32.21,
-     32.735,
-     31.1
+     32.74,
+     31.07
+    ],
+    [
+     "2026-12-03",
+     34.23,
+     34.35,
+     31.825
     ]
    ]
   },
   "AMN|Rectangle Top": {
-   "tage": 44,
+   "tage": 45,
    "daten": [
-    [
-     "2025-11-19",
-     15.78,
-     16.08,
-     15.36
-    ],
     [
      "2025-11-20",
      15.34,
@@ -25917,20 +26368,20 @@
     [
      "2026-12-02",
      32.21,
-     32.735,
-     31.1
+     32.74,
+     31.07
+    ],
+    [
+     "2026-12-03",
+     34.23,
+     34.35,
+     31.825
     ]
    ]
   },
   "AMPH|Cup & Handle (Wochenbasis)": {
-   "tage": 46,
+   "tage": 47,
    "daten": [
-    [
-     "2025-11-19",
-     25.37,
-     26.28,
-     25.13
-    ],
     [
      "2025-11-20",
      25.36,
@@ -27484,18 +27935,18 @@
      30.44,
      30.7,
      29.33
+    ],
+    [
+     "2026-12-03",
+     29.5,
+     30.37,
+     29.09
     ]
    ]
   },
   "AMRX|Rectangle Top": {
-   "tage": 51,
+   "tage": 52,
    "daten": [
-    [
-     "2025-11-19",
-     11.52,
-     11.62,
-     11.455
-    ],
     [
      "2025-11-20",
      11.515,
@@ -29047,20 +29498,20 @@
     [
      "2026-12-02",
      23.18,
-     23.185,
+     23.19,
      21.67
+    ],
+    [
+     "2026-12-03",
+     23.46,
+     23.59,
+     23.05
     ]
    ]
   },
   "AMT|Rectangle Top": {
-   "tage": 32,
+   "tage": 33,
    "daten": [
-    [
-     "2025-11-19",
-     180.5,
-     182.36,
-     178.92
-    ],
     [
      "2025-11-20",
      179.12,
@@ -30613,19 +31064,19 @@
      "2026-12-02",
      182.89,
      183.75,
-     182.118
+     182.12
+    ],
+    [
+     "2026-12-03",
+     181.78,
+     182.7199,
+     181.0
     ]
    ]
   },
   "AOSL|EMA Crossback": {
-   "tage": 42,
+   "tage": 43,
    "daten": [
-    [
-     "2025-11-19",
-     18.54,
-     19.03,
-     17.84
-    ],
     [
      "2025-11-20",
      18.17,
@@ -32178,19 +32629,19 @@
      "2026-12-02",
      27.41,
      28.89,
-     27.38
+     27.37
+    ],
+    [
+     "2026-12-03",
+     28.03,
+     28.3,
+     27.37
     ]
    ]
   },
   "AOUT|Inside Day": {
-   "tage": 35,
+   "tage": 36,
    "daten": [
-    [
-     "2025-11-19",
-     6.43,
-     6.5,
-     6.385
-    ],
     [
      "2025-11-20",
      6.47,
@@ -33742,20 +34193,20 @@
     [
      "2026-12-02",
      18.14,
-     18.3481,
-     17.63
+     18.348,
+     17.55
+    ],
+    [
+     "2026-12-03",
+     20.58,
+     21.08,
+     18.78
     ]
    ]
   },
   "APPN|EMA Crossback": {
-   "tage": 36,
+   "tage": 37,
    "daten": [
-    [
-     "2025-11-19",
-     41.18,
-     42.32,
-     41.022
-    ],
     [
      "2025-11-20",
      40.08,
@@ -35308,19 +35759,19 @@
      "2026-12-02",
      57.69,
      57.9,
-     54.8633
+     54.863
+    ],
+    [
+     "2026-12-03",
+     56.31,
+     57.29,
+     53.111
     ]
    ]
   },
   "ARCT|2": {
-   "tage": 64,
+   "tage": 65,
    "daten": [
-    [
-     "2025-11-19",
-     6.04,
-     6.69,
-     6.02
-    ],
     [
      "2025-11-20",
      5.9,
@@ -36874,18 +37325,18 @@
      9.86,
      9.99,
      9.29
+    ],
+    [
+     "2026-12-03",
+     9.51,
+     9.88,
+     9.4
     ]
    ]
   },
   "ARGX|Fallback: MA50-Pullback": {
-   "tage": 48,
+   "tage": 49,
    "daten": [
-    [
-     "2025-11-19",
-     914.59,
-     928.12,
-     912.57
-    ],
     [
      "2025-11-20",
      918.5,
@@ -38437,20 +38888,20 @@
     [
      "2026-12-02",
      1145.67,
-     1173.63,
+     1173.635,
      1121.6899
+    ],
+    [
+     "2026-12-03",
+     1195.23,
+     1195.33,
+     1153.86
     ]
    ]
   },
   "ASH|1": {
-   "tage": 59,
+   "tage": 60,
    "daten": [
-    [
-     "2025-11-19",
-     49.01,
-     50.04,
-     48.66
-    ],
     [
      "2025-11-20",
      48.18,
@@ -40002,20 +40453,20 @@
     [
      "2026-12-02",
      72.06,
-     72.475,
+     72.48,
      71.49
+    ],
+    [
+     "2026-12-03",
+     72.16,
+     72.24,
+     71.73
     ]
    ]
   },
   "ATAT|1": {
-   "tage": 65,
+   "tage": 66,
    "daten": [
-    [
-     "2025-11-19",
-     37.28,
-     38.24,
-     36.89
-    ],
     [
      "2025-11-20",
      35.37,
@@ -41568,7 +42019,13 @@
      "2026-12-02",
      40.75,
      41.06,
-     40.1947
+     40.195
+    ],
+    [
+     "2026-12-03",
+     39.95,
+     40.8,
+     39.9
     ]
    ]
   },
@@ -41584,14 +42041,8 @@
    ]
   },
   "AUGO|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 53,
+   "tage": 54,
    "daten": [
-    [
-     "2025-11-19",
-     36.47,
-     36.86,
-     35.08
-    ],
     [
      "2025-11-20",
      34.91,
@@ -43145,18 +43596,18 @@
      69.035,
      69.66,
      66.12
+    ],
+    [
+     "2026-12-03",
+     71.44,
+     74.24,
+     71.08
     ]
    ]
   },
   "BBD|INS-2026-10-02": {
-   "tage": 42,
+   "tage": 43,
    "daten": [
-    [
-     "2025-11-19",
-     3.54,
-     3.61,
-     3.53
-    ],
     [
      "2025-11-20",
      3.48,
@@ -44710,18 +45161,18 @@
      2.64,
      2.7,
      2.64
+    ],
+    [
+     "2026-12-03",
+     2.55,
+     2.63,
+     2.52
     ]
    ]
   },
   "BB|SPRING-2026-11-29": {
-   "tage": 3,
+   "tage": 4,
    "daten": [
-    [
-     "2025-11-19",
-     4.22,
-     4.33,
-     4.19
-    ],
     [
      "2025-11-20",
      4.13,
@@ -46275,18 +46726,18 @@
      10.63,
      10.75,
      9.89
+    ],
+    [
+     "2026-12-03",
+     10.83,
+     11.47,
+     10.68
     ]
    ]
   },
   "BFH|Rectangle Top": {
-   "tage": 57,
+   "tage": 58,
    "daten": [
-    [
-     "2025-11-19",
-     62.35,
-     62.38,
-     60.51
-    ],
     [
      "2025-11-20",
      61.67,
@@ -47838,20 +48289,20 @@
     [
      "2026-12-02",
      89.95,
-     91.315,
-     88.0101
+     91.35,
+     88.01
+    ],
+    [
+     "2026-12-03",
+     86.16,
+     89.59,
+     86.08
     ]
    ]
   },
   "BHE|EMA Crossback": {
-   "tage": 50,
+   "tage": 51,
    "daten": [
-    [
-     "2025-11-19",
-     42.92,
-     43.61,
-     42.44
-    ],
     [
      "2025-11-20",
      42.15,
@@ -49403,20 +49854,20 @@
     [
      "2026-12-02",
      60.7,
-     62.635,
+     62.64,
      60.65
+    ],
+    [
+     "2026-12-03",
+     61.87,
+     63.03,
+     61.5
     ]
    ]
   },
   "BHE|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 47,
+   "tage": 48,
    "daten": [
-    [
-     "2025-11-19",
-     42.92,
-     43.61,
-     42.44
-    ],
     [
      "2025-11-20",
      42.15,
@@ -50968,20 +51419,20 @@
     [
      "2026-12-02",
      60.7,
-     62.635,
+     62.64,
      60.65
+    ],
+    [
+     "2026-12-03",
+     61.87,
+     63.03,
+     61.5
     ]
    ]
   },
   "BHVN|1": {
-   "tage": 63,
+   "tage": 64,
    "daten": [
-    [
-     "2025-11-19",
-     9.46,
-     9.495,
-     8.95
-    ],
     [
      "2025-11-20",
      9.63,
@@ -52533,20 +52984,20 @@
     [
      "2026-12-02",
      15.49,
-     15.8199,
+     15.82,
      15.21
+    ],
+    [
+     "2026-12-03",
+     14.44,
+     15.8,
+     14.413
     ]
    ]
   },
   "BIIB|2": {
-   "tage": 60,
+   "tage": 61,
    "daten": [
-    [
-     "2025-11-19",
-     167.93,
-     168.9,
-     165.79
-    ],
     [
      "2025-11-20",
      168.18,
@@ -54098,8 +54549,14 @@
     [
      "2026-12-02",
      259.67,
-     261.815,
-     255.5502
+     261.85,
+     255.55
+    ],
+    [
+     "2026-12-03",
+     308.25,
+     309.13,
+     271.0
     ]
    ]
   },
@@ -54115,14 +54572,8 @@
    ]
   },
   "BLLN|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 54,
+   "tage": 55,
    "daten": [
-    [
-     "2025-11-19",
-     97.39,
-     101.99,
-     92.05
-    ],
     [
      "2025-11-20",
      95.68,
@@ -55676,18 +56127,18 @@
      107.03,
      108.3,
      102.59
+    ],
+    [
+     "2026-12-03",
+     106.42,
+     108.66,
+     103.835
     ]
    ]
   },
   "BLLN|Fallback: MA50-Rückeroberung": {
-   "tage": 50,
+   "tage": 51,
    "daten": [
-    [
-     "2025-11-19",
-     97.39,
-     101.99,
-     92.05
-    ],
     [
      "2025-11-20",
      95.68,
@@ -57241,18 +57692,18 @@
      107.03,
      108.3,
      102.59
+    ],
+    [
+     "2026-12-03",
+     106.42,
+     108.66,
+     103.835
     ]
    ]
   },
   "BORR|INS-2026-10-06": {
-   "tage": 40,
+   "tage": 41,
    "daten": [
-    [
-     "2025-11-19",
-     3.1,
-     3.16,
-     3.05
-    ],
     [
      "2025-11-20",
      2.99,
@@ -58806,18 +59257,18 @@
      4.45,
      4.49,
      4.33
+    ],
+    [
+     "2026-12-03",
+     4.54,
+     4.545,
+     4.3818
     ]
    ]
   },
   "BORR|INS-2026-10-16": {
-   "tage": 32,
+   "tage": 33,
    "daten": [
-    [
-     "2025-11-19",
-     3.1,
-     3.16,
-     3.05
-    ],
     [
      "2025-11-20",
      2.99,
@@ -60371,18 +60822,18 @@
      4.45,
      4.49,
      4.33
+    ],
+    [
+     "2026-12-03",
+     4.54,
+     4.545,
+     4.3818
     ]
    ]
   },
   "BRC|2": {
-   "tage": 62,
+   "tage": 63,
    "daten": [
-    [
-     "2025-11-19",
-     76.65,
-     77.03,
-     74.08
-    ],
     [
      "2025-11-20",
      77.09,
@@ -61936,18 +62387,18 @@
      75.13,
      75.93,
      74.65
+    ],
+    [
+     "2026-12-03",
+     74.93,
+     75.8,
+     74.175
     ]
    ]
   },
   "BRKR|EMA Crossback": {
-   "tage": 47,
+   "tage": 48,
    "daten": [
-    [
-     "2025-11-19",
-     43.39,
-     43.72,
-     42.66
-    ],
     [
      "2025-11-20",
      43.84,
@@ -63499,20 +63950,20 @@
     [
      "2026-12-02",
      61.59,
-     63.185,
-     60.1601
+     63.19,
+     60.16
+    ],
+    [
+     "2026-12-03",
+     61.46,
+     62.175,
+     59.75
     ]
    ]
   },
   "BRKR|Rectangle Top": {
-   "tage": 50,
+   "tage": 51,
    "daten": [
-    [
-     "2025-11-19",
-     43.39,
-     43.72,
-     42.66
-    ],
     [
      "2025-11-20",
      43.84,
@@ -65064,20 +65515,20 @@
     [
      "2026-12-02",
      61.59,
-     63.185,
-     60.1601
+     63.19,
+     60.16
+    ],
+    [
+     "2026-12-03",
+     61.46,
+     62.175,
+     59.75
     ]
    ]
   },
   "BSTZ|2": {
-   "tage": 60,
+   "tage": 61,
    "daten": [
-    [
-     "2025-11-19",
-     21.32,
-     21.44,
-     20.85
-    ],
     [
      "2025-11-20",
      21.03,
@@ -66631,18 +67082,18 @@
      25.84,
      26.18,
      25.56
+    ],
+    [
+     "2026-12-03",
+     26.26,
+     26.74,
+     25.685
     ]
    ]
   },
   "CAKE|EMA Crossback": {
-   "tage": 45,
+   "tage": 46,
    "daten": [
-    [
-     "2025-11-19",
-     44.04,
-     45.41,
-     44.03
-    ],
     [
      "2025-11-20",
      43.14,
@@ -68194,20 +68645,20 @@
     [
      "2026-12-02",
      107.79,
-     110.135,
+     110.14,
      106.69
+    ],
+    [
+     "2026-12-03",
+     106.89,
+     107.19,
+     102.58
     ]
    ]
   },
   "CBLL|Cup & Handle (Wochenbasis) + Darvas Box": {
-   "tage": 54,
+   "tage": 55,
    "daten": [
-    [
-     "2025-11-19",
-     13.65,
-     13.72,
-     13.2
-    ],
     [
      "2025-11-20",
      13.64,
@@ -69759,20 +70210,20 @@
     [
      "2026-12-02",
      29.85,
-     30.0949,
+     30.095,
      29.455
+    ],
+    [
+     "2026-12-03",
+     29.47,
+     29.99,
+     28.76
     ]
    ]
   },
   "CBRL|Cup & Handle (Wochenbasis)": {
-   "tage": 45,
+   "tage": 46,
    "daten": [
-    [
-     "2025-11-19",
-     27.48,
-     27.7,
-     26.46
-    ],
     [
      "2025-11-20",
      25.97,
@@ -71326,18 +71777,18 @@
      75.78,
      77.24,
      72.37
+    ],
+    [
+     "2026-12-03",
+     72.26,
+     76.1,
+     71.98
     ]
    ]
   },
   "CBRL|Fallback: MA50-Rückeroberung": {
-   "tage": 46,
+   "tage": 47,
    "daten": [
-    [
-     "2025-11-19",
-     27.48,
-     27.7,
-     26.46
-    ],
     [
      "2025-11-20",
      25.97,
@@ -72891,18 +73342,18 @@
      75.78,
      77.24,
      72.37
+    ],
+    [
+     "2026-12-03",
+     72.26,
+     76.1,
+     71.98
     ]
    ]
   },
   "CCI|Pocket Pivot": {
-   "tage": 36,
+   "tage": 37,
    "daten": [
-    [
-     "2025-11-19",
-     91.05,
-     91.49,
-     89.47
-    ],
     [
      "2025-11-20",
      90.12,
@@ -74456,18 +74907,18 @@
      83.68,
      84.85,
      83.6
+    ],
+    [
+     "2026-12-03",
+     82.8,
+     83.98,
+     82.43
     ]
    ]
   },
   "CCL|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 40,
+   "tage": 41,
    "daten": [
-    [
-     "2025-11-19",
-     26.08,
-     26.39,
-     25.85
-    ],
     [
      "2025-11-20",
      25.32,
@@ -76020,19 +76471,19 @@
      "2026-12-02",
      29.2,
      29.81,
-     28.945
+     28.95
+    ],
+    [
+     "2026-12-03",
+     29.4,
+     29.51,
+     28.745
     ]
    ]
   },
   "CGAU|EMA Crossback": {
-   "tage": 51,
+   "tage": 52,
    "daten": [
-    [
-     "2025-11-19",
-     12.02,
-     12.35,
-     11.85
-    ],
     [
      "2025-11-20",
      11.47,
@@ -77585,19 +78036,19 @@
      "2026-12-02",
      19.52,
      19.8,
-     19.35
+     19.34
+    ],
+    [
+     "2026-12-03",
+     20.04,
+     20.658,
+     20.03
     ]
    ]
   },
   "CLS|Cup & Handle (Wochenbasis)": {
-   "tage": 49,
+   "tage": 50,
    "daten": [
-    [
-     "2025-11-19",
-     312.48,
-     328.5,
-     301.68
-    ],
     [
      "2025-11-20",
      282.28,
@@ -79149,20 +79600,20 @@
     [
      "2026-12-02",
      229.88,
-     233.525,
-     222.748
+     233.53,
+     222.75
+    ],
+    [
+     "2026-12-03",
+     230.19,
+     240.33,
+     229.49
     ]
    ]
   },
   "CLS|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 53,
+   "tage": 54,
    "daten": [
-    [
-     "2025-11-19",
-     312.48,
-     328.5,
-     301.68
-    ],
     [
      "2025-11-20",
      282.28,
@@ -80714,20 +81165,20 @@
     [
      "2026-12-02",
      229.88,
-     233.525,
-     222.748
+     233.53,
+     222.75
+    ],
+    [
+     "2026-12-03",
+     230.19,
+     240.33,
+     229.49
     ]
    ]
   },
   "CLS|Rectangle Top": {
-   "tage": 47,
+   "tage": 48,
    "daten": [
-    [
-     "2025-11-19",
-     312.48,
-     328.5,
-     301.68
-    ],
     [
      "2025-11-20",
      282.28,
@@ -82279,20 +82730,20 @@
     [
      "2026-12-02",
      229.88,
-     233.525,
-     222.748
+     233.53,
+     222.75
+    ],
+    [
+     "2026-12-03",
+     230.19,
+     240.33,
+     229.49
     ]
    ]
   },
   "CNO|Rectangle Top": {
-   "tage": 57,
+   "tage": 58,
    "daten": [
-    [
-     "2025-11-19",
-     39.67,
-     40.22,
-     39.41
-    ],
     [
      "2025-11-20",
      39.77,
@@ -83846,18 +84297,18 @@
      56.34,
      57.57,
      56.3
+    ],
+    [
+     "2026-12-03",
+     55.71,
+     56.0,
+     54.61
     ]
    ]
   },
   "CNXC|1": {
-   "tage": 64,
+   "tage": 65,
    "daten": [
-    [
-     "2025-11-19",
-     32.91,
-     33.165,
-     31.625
-    ],
     [
      "2025-11-20",
      33.36,
@@ -85409,20 +85860,20 @@
     [
      "2026-12-02",
      33.72,
-     33.9499,
+     33.95,
      32.96
+    ],
+    [
+     "2026-12-03",
+     32.97,
+     33.22,
+     31.99
     ]
    ]
   },
   "COHR|Fallback: MA50-Rückeroberung": {
-   "tage": 53,
+   "tage": 54,
    "daten": [
-    [
-     "2025-11-19",
-     142.94,
-     147.57,
-     137.87
-    ],
     [
      "2025-11-20",
      135.61,
@@ -86974,20 +87425,20 @@
     [
      "2026-12-02",
      260.64,
-     269.795,
+     269.81,
      255.01
+    ],
+    [
+     "2026-12-03",
+     270.04,
+     276.75,
+     260.25
     ]
    ]
   },
   "COIN|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 51,
+   "tage": 52,
    "daten": [
-    [
-     "2025-11-19",
-     257.29,
-     262.82,
-     247.02
-    ],
     [
      "2025-11-20",
      238.16,
@@ -88541,18 +88992,18 @@
      108.1,
      110.99,
      106.82
+    ],
+    [
+     "2026-12-03",
+     97.38,
+     101.6928,
+     95.43
     ]
    ]
   },
   "CON|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 33,
+   "tage": 34,
    "daten": [
-    [
-     "2025-11-19",
-     19.23,
-     19.43,
-     18.96
-    ],
     [
      "2025-11-20",
      19.46,
@@ -90105,19 +90556,19 @@
      "2026-12-02",
      43.37,
      43.785,
+     42.53
+    ],
+    [
+     "2026-12-03",
+     42.88,
+     43.4699,
      42.54
     ]
    ]
   },
   "CON|Fallback: 52W-Hoch-Breakout": {
-   "tage": 32,
+   "tage": 33,
    "daten": [
-    [
-     "2025-11-19",
-     19.23,
-     19.43,
-     18.96
-    ],
     [
      "2025-11-20",
      19.46,
@@ -91670,19 +92121,19 @@
      "2026-12-02",
      43.37,
      43.785,
+     42.53
+    ],
+    [
+     "2026-12-03",
+     42.88,
+     43.4699,
      42.54
     ]
    ]
   },
   "COUR|INS-2026-10-02": {
-   "tage": 42,
+   "tage": 43,
    "daten": [
-    [
-     "2025-11-19",
-     8.1,
-     8.28,
-     8.08
-    ],
     [
      "2025-11-20",
      7.9,
@@ -93236,18 +93687,18 @@
      3.98,
      3.99,
      3.76
+    ],
+    [
+     "2026-12-03",
+     3.98,
+     4.045,
+     3.865
     ]
    ]
   },
   "CRBG|INS-2026-10-01": {
-   "tage": 43,
+   "tage": 44,
    "daten": [
-    [
-     "2025-11-19",
-     27.9,
-     28.34,
-     27.605
-    ],
     [
      "2025-11-20",
      27.76,
@@ -94801,18 +95252,18 @@
      35.51,
      35.93,
      35.395
+    ],
+    [
+     "2026-12-03",
+     35.03,
+     35.19,
+     34.18
     ]
    ]
   },
   "CRBG|INS-2026-10-02": {
-   "tage": 42,
+   "tage": 43,
    "daten": [
-    [
-     "2025-11-19",
-     27.9,
-     28.34,
-     27.605
-    ],
     [
      "2025-11-20",
      27.76,
@@ -96366,18 +96817,18 @@
      35.51,
      35.93,
      35.395
+    ],
+    [
+     "2026-12-03",
+     35.03,
+     35.19,
+     34.18
     ]
    ]
   },
   "CRL|Rectangle Top": {
-   "tage": 34,
+   "tage": 35,
    "daten": [
-    [
-     "2025-11-19",
-     161.64,
-     162.65,
-     156.72
-    ],
     [
      "2025-11-20",
      162.08,
@@ -97929,20 +98380,20 @@
     [
      "2026-12-02",
      362.55,
-     367.195,
-     347.595
+     367.32,
+     346.08
+    ],
+    [
+     "2026-12-03",
+     359.54,
+     368.81,
+     356.2119
     ]
    ]
   },
   "CRM|1": {
-   "tage": 62,
+   "tage": 63,
    "daten": [
-    [
-     "2025-11-19",
-     227.88,
-     232.28,
-     225.06
-    ],
     [
      "2025-11-20",
      225.37,
@@ -99495,7 +99946,13 @@
      "2026-12-02",
      192.37,
      196.57,
-     191.01
+     191.0
+    ],
+    [
+     "2026-12-03",
+     182.88,
+     183.14,
+     167.88
     ]
    ]
   },
@@ -99511,14 +99968,8 @@
    ]
   },
   "CVE|1": {
-   "tage": 60,
+   "tage": 61,
    "daten": [
-    [
-     "2025-11-19",
-     18.25,
-     18.28,
-     17.89
-    ],
     [
      "2025-11-20",
      18.06,
@@ -101071,19 +101522,19 @@
      "2026-12-02",
      28.66,
      29.12,
-     28.635
+     28.63
+    ],
+    [
+     "2026-12-03",
+     28.42,
+     28.94,
+     28.185
     ]
    ]
   },
   "CVI|Cup & Handle (Wochenbasis)": {
-   "tage": 54,
+   "tage": 55,
    "daten": [
-    [
-     "2025-11-19",
-     35.72,
-     36.25,
-     35.1
-    ],
     [
      "2025-11-20",
      34.34,
@@ -102635,20 +103086,20 @@
     [
      "2026-12-02",
      31.94,
-     32.815,
+     32.82,
      31.47
+    ],
+    [
+     "2026-12-03",
+     31.78,
+     32.49,
+     31.42
     ]
    ]
   },
   "CVLT|Cup & Handle (Wochenbasis)": {
-   "tage": 48,
+   "tage": 49,
    "daten": [
-    [
-     "2025-11-19",
-     119.5,
-     122.81,
-     117.81
-    ],
     [
      "2025-11-20",
      117.69,
@@ -104201,19 +104652,19 @@
      "2026-12-02",
      162.29,
      164.29,
-     158.325
+     158.32
+    ],
+    [
+     "2026-12-03",
+     174.48,
+     178.265,
+     165.01
     ]
    ]
   },
   "CXW|2": {
-   "tage": 59,
+   "tage": 60,
    "daten": [
-    [
-     "2025-11-19",
-     16.76,
-     17.58,
-     16.08
-    ],
     [
      "2025-11-20",
      16.71,
@@ -105767,18 +106218,18 @@
      31.67,
      31.73,
      30.75
+    ],
+    [
+     "2026-12-03",
+     32.47,
+     32.48,
+     31.45
     ]
    ]
   },
   "CXW|3": {
-   "tage": 60,
+   "tage": 61,
    "daten": [
-    [
-     "2025-11-19",
-     16.76,
-     17.58,
-     16.08
-    ],
     [
      "2025-11-20",
      16.71,
@@ -107332,18 +107783,18 @@
      31.67,
      31.73,
      30.75
+    ],
+    [
+     "2026-12-03",
+     32.47,
+     32.48,
+     31.45
     ]
    ]
   },
   "CXW|Cup & Handle (Wochenbasis)": {
-   "tage": 46,
+   "tage": 47,
    "daten": [
-    [
-     "2025-11-19",
-     16.76,
-     17.58,
-     16.08
-    ],
     [
      "2025-11-20",
      16.71,
@@ -108897,18 +109348,18 @@
      31.67,
      31.73,
      30.75
+    ],
+    [
+     "2026-12-03",
+     32.47,
+     32.48,
+     31.45
     ]
    ]
   },
   "CX|INS-2026-10-02": {
-   "tage": 42,
+   "tage": 43,
    "daten": [
-    [
-     "2025-11-19",
-     10.33,
-     10.42,
-     10.2
-    ],
     [
      "2025-11-20",
      10.17,
@@ -110460,20 +110911,20 @@
     [
      "2026-12-02",
      10.36,
-     10.645,
-     10.345
+     10.65,
+     10.34
+    ],
+    [
+     "2026-12-03",
+     10.36,
+     10.41,
+     10.21
     ]
    ]
   },
   "DAVE|Cup & Handle (Wochenbasis)": {
-   "tage": 49,
+   "tage": 50,
    "daten": [
-    [
-     "2025-11-19",
-     190.12,
-     197.177,
-     185.0
-    ],
     [
      "2025-11-20",
      182.51,
@@ -112026,19 +112477,19 @@
      "2026-12-02",
      251.84,
      259.2,
-     247.04
+     245.81
+    ],
+    [
+     "2026-12-03",
+     241.78,
+     246.0,
+     237.25
     ]
    ]
   },
   "DIOD|Fallback: MA50-Rückeroberung": {
-   "tage": 53,
+   "tage": 54,
    "daten": [
-    [
-     "2025-11-19",
-     43.13,
-     43.95,
-     42.9
-    ],
     [
      "2025-11-20",
      42.36,
@@ -113590,20 +114041,20 @@
     [
      "2026-12-02",
      84.15,
-     88.94,
+     88.97,
      83.95
+    ],
+    [
+     "2026-12-03",
+     88.57,
+     90.175,
+     86.685
     ]
    ]
   },
   "DUOL|Rectangle Top": {
-   "tage": 53,
+   "tage": 54,
    "daten": [
-    [
-     "2025-11-19",
-     174.48,
-     177.97,
-     168.84
-    ],
     [
      "2025-11-20",
      168.01,
@@ -115157,18 +115608,18 @@
      151.66,
      158.1,
      147.7
+    ],
+    [
+     "2026-12-03",
+     155.98,
+     157.09,
+     145.81
     ]
    ]
   },
   "ECO|1": {
-   "tage": 62,
+   "tage": 63,
    "daten": [
-    [
-     "2025-11-19",
-     37.01,
-     37.06,
-     36.25
-    ],
     [
      "2025-11-20",
      36.78,
@@ -116721,19 +117172,19 @@
      "2026-12-02",
      83.7,
      84.24,
-     82.5883
+     82.588
+    ],
+    [
+     "2026-12-03",
+     79.99,
+     82.91,
+     79.41
     ]
    ]
   },
   "ECO|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 56,
+   "tage": 57,
    "daten": [
-    [
-     "2025-11-19",
-     37.01,
-     37.06,
-     36.25
-    ],
     [
      "2025-11-20",
      36.78,
@@ -118286,19 +118737,19 @@
      "2026-12-02",
      83.7,
      84.24,
-     82.5883
+     82.588
+    ],
+    [
+     "2026-12-03",
+     79.99,
+     82.91,
+     79.41
     ]
    ]
   },
   "ECO|Fallback: 52W-Hoch-Breakout": {
-   "tage": 56,
+   "tage": 57,
    "daten": [
-    [
-     "2025-11-19",
-     37.01,
-     37.06,
-     36.25
-    ],
     [
      "2025-11-20",
      36.78,
@@ -119851,19 +120302,19 @@
      "2026-12-02",
      83.7,
      84.24,
-     82.5883
+     82.588
+    ],
+    [
+     "2026-12-03",
+     79.99,
+     82.91,
+     79.41
     ]
    ]
   },
   "ECPG|1": {
-   "tage": 63,
+   "tage": 64,
    "daten": [
-    [
-     "2025-11-19",
-     47.72,
-     49.52,
-     47.68
-    ],
     [
      "2025-11-20",
      47.72,
@@ -121416,19 +121867,19 @@
      "2026-12-02",
      103.05,
      105.66,
-     102.7
+     102.55
+    ],
+    [
+     "2026-12-03",
+     100.56,
+     102.86,
+     99.96
     ]
    ]
   },
   "EC|2": {
-   "tage": 59,
+   "tage": 60,
    "daten": [
-    [
-     "2025-11-19",
-     10.44,
-     10.54,
-     10.41
-    ],
     [
      "2025-11-20",
      10.12,
@@ -122981,19 +123432,19 @@
      "2026-12-02",
      13.67,
      14.19,
-     13.655
+     13.66
+    ],
+    [
+     "2026-12-03",
+     12.94,
+     13.5,
+     12.915
     ]
    ]
   },
   "ELF|1": {
-   "tage": 64,
+   "tage": 65,
    "daten": [
-    [
-     "2025-11-19",
-     71.24,
-     73.0,
-     70.35
-    ],
     [
      "2025-11-20",
      68.42,
@@ -124545,20 +124996,20 @@
     [
      "2026-12-02",
      119.99,
-     124.785,
+     124.8,
      119.2
+    ],
+    [
+     "2026-12-03",
+     125.23,
+     125.58,
+     118.2075
     ]
    ]
   },
   "EOG|1": {
-   "tage": 65,
+   "tage": 66,
    "daten": [
-    [
-     "2025-11-19",
-     107.09,
-     107.45,
-     106.07
-    ],
     [
      "2025-11-20",
      106.07,
@@ -126110,20 +126561,20 @@
     [
      "2026-12-02",
      153.42,
-     156.43,
-     152.815
+     156.45,
+     152.81
+    ],
+    [
+     "2026-12-03",
+     149.75,
+     153.22,
+     149.7
     ]
    ]
   },
   "EOG|2": {
-   "tage": 62,
+   "tage": 63,
    "daten": [
-    [
-     "2025-11-19",
-     107.09,
-     107.45,
-     106.07
-    ],
     [
      "2025-11-20",
      106.07,
@@ -127675,20 +128126,20 @@
     [
      "2026-12-02",
      153.42,
-     156.43,
-     152.815
+     156.45,
+     152.81
+    ],
+    [
+     "2026-12-03",
+     149.75,
+     153.22,
+     149.7
     ]
    ]
   },
   "EQNR|1": {
-   "tage": 59,
+   "tage": 60,
    "daten": [
-    [
-     "2025-11-19",
-     23.27,
-     23.4,
-     23.11
-    ],
     [
      "2025-11-20",
      23.04,
@@ -129240,20 +129691,20 @@
     [
      "2026-12-02",
      40.72,
-     41.165,
+     41.17,
      40.59
+    ],
+    [
+     "2026-12-03",
+     39.8,
+     40.29,
+     39.62
     ]
    ]
   },
   "EXPD|1": {
-   "tage": 60,
+   "tage": 61,
    "daten": [
-    [
-     "2025-11-19",
-     139.13,
-     140.95,
-     138.92
-    ],
     [
      "2025-11-20",
      138.3,
@@ -130806,19 +131257,19 @@
      "2026-12-02",
      207.4,
      208.79,
-     203.4701
+     203.47
+    ],
+    [
+     "2026-12-03",
+     207.94,
+     209.38,
+     204.61
     ]
    ]
   },
   "EZPW|1": {
-   "tage": 60,
+   "tage": 61,
    "daten": [
-    [
-     "2025-11-19",
-     17.9,
-     18.06,
-     17.73
-    ],
     [
      "2025-11-20",
      17.61,
@@ -132371,19 +132822,19 @@
      "2026-12-02",
      24.13,
      24.17,
-     23.185
+     23.17
+    ],
+    [
+     "2026-12-03",
+     23.95,
+     24.565,
+     23.63
     ]
    ]
   },
   "FCFS|2": {
-   "tage": 58,
+   "tage": 59,
    "daten": [
-    [
-     "2025-11-19",
-     156.59,
-     158.71,
-     155.73
-    ],
     [
      "2025-11-20",
      148.05,
@@ -133936,19 +134387,19 @@
      "2026-12-02",
      176.45,
      176.71,
-     169.245
+     169.25
+    ],
+    [
+     "2026-12-03",
+     179.87,
+     181.91,
+     175.34
     ]
    ]
   },
   "FET|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 47,
+   "tage": 48,
    "daten": [
-    [
-     "2025-11-19",
-     29.81,
-     30.82,
-     29.8
-    ],
     [
      "2025-11-20",
      29.55,
@@ -135500,20 +135951,20 @@
     [
      "2026-12-02",
      77.93,
-     79.9,
-     76.9201
+     80.07,
+     76.92
+    ],
+    [
+     "2026-12-03",
+     76.89,
+     78.39,
+     76.54
     ]
    ]
   },
   "FIVE|2": {
-   "tage": 58,
+   "tage": 59,
    "daten": [
-    [
-     "2025-11-19",
-     148.35,
-     151.33,
-     145.73
-    ],
     [
      "2025-11-20",
      149.19,
@@ -137066,19 +137517,19 @@
      "2026-12-02",
      207.26,
      210.34,
-     203.035
+     203.0
+    ],
+    [
+     "2026-12-03",
+     213.97,
+     226.9899,
+     212.0
     ]
    ]
   },
   "FLYW|Fallback: MA50-Rückeroberung": {
-   "tage": 56,
+   "tage": 57,
    "daten": [
-    [
-     "2025-11-19",
-     13.35,
-     13.842,
-     13.305
-    ],
     [
      "2025-11-20",
      13.1,
@@ -138631,19 +139082,19 @@
      "2026-12-02",
      23.59,
      24.065,
-     23.48
+     23.475
+    ],
+    [
+     "2026-12-03",
+     23.29,
+     23.41,
+     22.97
     ]
    ]
   },
   "FN|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 40,
+   "tage": 41,
    "daten": [
-    [
-     "2025-11-19",
-     416.69,
-     426.75,
-     410.54
-    ],
     [
      "2025-11-20",
      387.22,
@@ -140195,20 +140646,20 @@
     [
      "2026-12-02",
      351.54,
-     359.69,
-     342.2516
+     359.7,
+     342.25
+    ],
+    [
+     "2026-12-03",
+     360.91,
+     374.04,
+     352.34
     ]
    ]
   },
   "FORM|Cup & Handle (Wochenbasis)": {
-   "tage": 45,
+   "tage": 46,
    "daten": [
-    [
-     "2025-11-19",
-     50.42,
-     51.3,
-     49.08
-    ],
     [
      "2025-11-20",
      48.72,
@@ -141761,19 +142212,19 @@
      "2026-12-02",
      81.24,
      82.31,
-     79.45
+     79.34
+    ],
+    [
+     "2026-12-03",
+     86.63,
+     88.565,
+     82.085
     ]
    ]
   },
   "FORM|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 51,
+   "tage": 52,
    "daten": [
-    [
-     "2025-11-19",
-     50.42,
-     51.3,
-     49.08
-    ],
     [
      "2025-11-20",
      48.72,
@@ -143326,19 +143777,19 @@
      "2026-12-02",
      81.24,
      82.31,
-     79.45
+     79.34
+    ],
+    [
+     "2026-12-03",
+     86.63,
+     88.565,
+     82.085
     ]
    ]
   },
   "FORM|Rectangle Top": {
-   "tage": 51,
+   "tage": 52,
    "daten": [
-    [
-     "2025-11-19",
-     50.42,
-     51.3,
-     49.08
-    ],
     [
      "2025-11-20",
      48.72,
@@ -144891,12 +145342,18 @@
      "2026-12-02",
      81.24,
      82.31,
-     79.45
+     79.34
+    ],
+    [
+     "2026-12-03",
+     86.63,
+     88.565,
+     82.085
     ]
    ]
   },
   "FPS|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 51,
+   "tage": 52,
    "daten": [
     [
      "2026-02-05",
@@ -146145,18 +146602,18 @@
      22.83,
      23.25,
      22.33
+    ],
+    [
+     "2026-12-03",
+     24.01,
+     24.63,
+     23.09
     ]
    ]
   },
   "FRPT|Fallback: MA50-Rückeroberung": {
-   "tage": 56,
+   "tage": 57,
    "daten": [
-    [
-     "2025-11-19",
-     53.22,
-     53.92,
-     51.8
-    ],
     [
      "2025-11-20",
      52.8,
@@ -147709,19 +148166,19 @@
      "2026-12-02",
      66.51,
      67.27,
-     64.3
+     64.18
+    ],
+    [
+     "2026-12-03",
+     68.05,
+     68.55,
+     65.42
     ]
    ]
   },
   "FRPT|Rectangle Top": {
-   "tage": 54,
+   "tage": 55,
    "daten": [
-    [
-     "2025-11-19",
-     53.22,
-     53.92,
-     51.8
-    ],
     [
      "2025-11-20",
      52.8,
@@ -149274,19 +149731,19 @@
      "2026-12-02",
      66.51,
      67.27,
-     64.3
+     64.18
+    ],
+    [
+     "2026-12-03",
+     68.05,
+     68.55,
+     65.42
     ]
    ]
   },
   "FTI|2": {
-   "tage": 65,
+   "tage": 66,
    "daten": [
-    [
-     "2025-11-19",
-     43.96,
-     44.12,
-     42.9
-    ],
     [
      "2025-11-20",
      43.49,
@@ -150839,19 +151296,19 @@
      "2026-12-02",
      62.43,
      63.11,
-     61.9498
+     61.95
+    ],
+    [
+     "2026-12-03",
+     62.39,
+     63.01,
+     61.86
     ]
    ]
   },
   "FTK|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 53,
+   "tage": 54,
    "daten": [
-    [
-     "2025-11-19",
-     14.33,
-     14.98,
-     14.18
-    ],
     [
      "2025-11-20",
      13.47,
@@ -152404,19 +152861,19 @@
      "2026-12-02",
      27.46,
      27.54,
-     26.47
+     26.25
+    ],
+    [
+     "2026-12-03",
+     27.04,
+     27.725,
+     26.96
     ]
    ]
   },
   "FTK|Fallback: MA50-Rückeroberung": {
-   "tage": 54,
+   "tage": 55,
    "daten": [
-    [
-     "2025-11-19",
-     14.33,
-     14.98,
-     14.18
-    ],
     [
      "2025-11-20",
      13.47,
@@ -153969,19 +154426,19 @@
      "2026-12-02",
      27.46,
      27.54,
-     26.47
+     26.25
+    ],
+    [
+     "2026-12-03",
+     27.04,
+     27.725,
+     26.96
     ]
    ]
   },
   "FTK|INS-2026-09-16": {
-   "tage": 54,
+   "tage": 55,
    "daten": [
-    [
-     "2025-11-19",
-     14.33,
-     14.98,
-     14.18
-    ],
     [
      "2025-11-20",
      13.47,
@@ -155534,19 +155991,19 @@
      "2026-12-02",
      27.46,
      27.54,
-     26.47
+     26.25
+    ],
+    [
+     "2026-12-03",
+     27.04,
+     27.725,
+     26.96
     ]
    ]
   },
   "GAP|1": {
-   "tage": 63,
+   "tage": 64,
    "daten": [
-    [
-     "2025-11-19",
-     23.48,
-     23.88,
-     23.38
-    ],
     [
      "2025-11-20",
      23.06,
@@ -157100,18 +157557,18 @@
      22.48,
      23.38,
      22.37
+    ],
+    [
+     "2026-12-03",
+     21.76,
+     22.25,
+     21.595
     ]
    ]
   },
   "GEO|SPRING-2026-11-20": {
-   "tage": 7,
+   "tage": 8,
    "daten": [
-    [
-     "2025-11-19",
-     14.9,
-     15.08,
-     14.54
-    ],
     [
      "2025-11-20",
      14.87,
@@ -158664,19 +159121,19 @@
      "2026-12-02",
      33.39,
      33.49,
-     32.12
+     32.05
+    ],
+    [
+     "2026-12-03",
+     34.68,
+     34.76,
+     32.4966
     ]
    ]
   },
   "GEO|SPRING-2026-11-25": {
-   "tage": 4,
+   "tage": 5,
    "daten": [
-    [
-     "2025-11-19",
-     14.9,
-     15.08,
-     14.54
-    ],
     [
      "2025-11-20",
      14.87,
@@ -160229,19 +160686,19 @@
      "2026-12-02",
      33.39,
      33.49,
-     32.12
+     32.05
+    ],
+    [
+     "2026-12-03",
+     34.68,
+     34.76,
+     32.4966
     ]
    ]
   },
   "GLNG|Rectangle Top": {
-   "tage": 56,
+   "tage": 57,
    "daten": [
-    [
-     "2025-11-19",
-     36.73,
-     37.47,
-     36.71
-    ],
     [
      "2025-11-20",
      36.36,
@@ -161795,18 +162252,18 @@
      40.82,
      41.35,
      40.5
+    ],
+    [
+     "2026-12-03",
+     40.65,
+     40.885,
+     40.1
     ]
    ]
   },
   "GME|INS-2026-09-22": {
-   "tage": 50,
+   "tage": 51,
    "daten": [
-    [
-     "2025-11-19",
-     20.42,
-     20.51,
-     20.11
-    ],
     [
      "2025-11-20",
      19.94,
@@ -163360,18 +163817,18 @@
      25.69,
      25.85,
      25.49
+    ],
+    [
+     "2026-12-03",
+     25.43,
+     25.5,
+     24.93
     ]
    ]
   },
   "GME|INS-2026-10-02": {
-   "tage": 42,
+   "tage": 43,
    "daten": [
-    [
-     "2025-11-19",
-     20.42,
-     20.51,
-     20.11
-    ],
     [
      "2025-11-20",
      19.94,
@@ -164925,18 +165382,18 @@
      25.69,
      25.85,
      25.49
+    ],
+    [
+     "2026-12-03",
+     25.43,
+     25.5,
+     24.93
     ]
    ]
   },
   "GME|INS-2026-10-16": {
-   "tage": 32,
+   "tage": 33,
    "daten": [
-    [
-     "2025-11-19",
-     20.42,
-     20.51,
-     20.11
-    ],
     [
      "2025-11-20",
      19.94,
@@ -166490,18 +166947,18 @@
      25.69,
      25.85,
      25.49
+    ],
+    [
+     "2026-12-03",
+     25.43,
+     25.5,
+     24.93
     ]
    ]
   },
   "GNK|EMA Crossback": {
-   "tage": 56,
+   "tage": 57,
    "daten": [
-    [
-     "2025-11-19",
-     17.75,
-     17.815,
-     17.5
-    ],
     [
      "2025-11-20",
      17.41,
@@ -168055,18 +168512,18 @@
      23.52,
      23.97,
      23.21
+    ],
+    [
+     "2026-12-03",
+     23.37,
+     23.865,
+     23.15
     ]
    ]
   },
   "GNK|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 53,
+   "tage": 54,
    "daten": [
-    [
-     "2025-11-19",
-     17.75,
-     17.815,
-     17.5
-    ],
     [
      "2025-11-20",
      17.41,
@@ -169620,18 +170077,18 @@
      23.52,
      23.97,
      23.21
+    ],
+    [
+     "2026-12-03",
+     23.37,
+     23.865,
+     23.15
     ]
    ]
   },
   "GNK|Fallback: 52W-Hoch-Breakout": {
-   "tage": 55,
+   "tage": 56,
    "daten": [
-    [
-     "2025-11-19",
-     17.75,
-     17.815,
-     17.5
-    ],
     [
      "2025-11-20",
      17.41,
@@ -171185,18 +171642,18 @@
      23.52,
      23.97,
      23.21
+    ],
+    [
+     "2026-12-03",
+     23.37,
+     23.865,
+     23.15
     ]
    ]
   },
   "GNK|Rectangle Top": {
-   "tage": 56,
+   "tage": 57,
    "daten": [
-    [
-     "2025-11-19",
-     17.75,
-     17.815,
-     17.5
-    ],
     [
      "2025-11-20",
      17.41,
@@ -172750,18 +173207,18 @@
      23.52,
      23.97,
      23.21
+    ],
+    [
+     "2026-12-03",
+     23.37,
+     23.865,
+     23.15
     ]
    ]
   },
   "GNRC|EMA Crossback": {
-   "tage": 47,
+   "tage": 48,
    "daten": [
-    [
-     "2025-11-19",
-     147.26,
-     148.18,
-     143.23
-    ],
     [
      "2025-11-20",
      140.22,
@@ -174313,20 +174770,20 @@
     [
      "2026-12-02",
      229.94,
-     236.525,
-     227.6978
+     236.53,
+     227.7
+    ],
+    [
+     "2026-12-03",
+     234.77,
+     237.9899,
+     230.0704
     ]
    ]
   },
   "GPI|INS-2026-10-02": {
-   "tage": 42,
+   "tage": 43,
    "daten": [
-    [
-     "2025-11-19",
-     391.91,
-     397.0,
-     390.78
-    ],
     [
      "2025-11-20",
      387.88,
@@ -175878,20 +176335,20 @@
     [
      "2026-12-02",
      250.3,
-     262.48,
-     250.13
+     264.63,
+     250.08
+    ],
+    [
+     "2026-12-03",
+     246.16,
+     247.17,
+     240.02
     ]
    ]
   },
   "GRAB|INS-2026-09-22": {
-   "tage": 50,
+   "tage": 51,
    "daten": [
-    [
-     "2025-11-19",
-     5.31,
-     5.38,
-     5.25
-    ],
     [
      "2025-11-20",
      4.98,
@@ -177444,19 +177901,19 @@
      "2026-12-02",
      2.86,
      2.86,
+     2.79
+    ],
+    [
+     "2026-12-03",
+     2.83,
+     2.87,
      2.79
     ]
    ]
   },
   "GRAB|INS-2026-10-02": {
-   "tage": 42,
+   "tage": 43,
    "daten": [
-    [
-     "2025-11-19",
-     5.31,
-     5.38,
-     5.25
-    ],
     [
      "2025-11-20",
      4.98,
@@ -179010,18 +179467,18 @@
      2.86,
      2.86,
      2.79
+    ],
+    [
+     "2026-12-03",
+     2.83,
+     2.87,
+     2.79
     ]
    ]
   },
   "GRAL|Cup & Handle (Wochenbasis)": {
-   "tage": 45,
+   "tage": 46,
    "daten": [
-    [
-     "2025-11-19",
-     87.97,
-     88.95,
-     80.33
-    ],
     [
      "2025-11-20",
      85.65,
@@ -180573,20 +181030,20 @@
     [
      "2026-12-02",
      108.02,
-     112.695,
+     112.98,
      106.0
+    ],
+    [
+     "2026-12-03",
+     107.79,
+     109.9199,
+     105.018
     ]
    ]
   },
   "GSAT|Fallback: MA50-Pullback": {
-   "tage": 53,
+   "tage": 54,
    "daten": [
-    [
-     "2025-11-19",
-     59.47,
-     63.19,
-     58.57
-    ],
     [
      "2025-11-20",
      56.66,
@@ -182140,18 +182597,18 @@
      86.96,
      87.25,
      86.51
+    ],
+    [
+     "2026-12-03",
+     86.49,
+     86.93,
+     86.48
     ]
    ]
   },
   "GSAT|INS-2026-09-22": {
-   "tage": 50,
+   "tage": 51,
    "daten": [
-    [
-     "2025-11-19",
-     59.47,
-     63.19,
-     58.57
-    ],
     [
      "2025-11-20",
      56.66,
@@ -183705,18 +184162,18 @@
      86.96,
      87.25,
      86.51
+    ],
+    [
+     "2026-12-03",
+     86.49,
+     86.93,
+     86.48
     ]
    ]
   },
   "GSAT|INS-2026-10-02": {
-   "tage": 42,
+   "tage": 43,
    "daten": [
-    [
-     "2025-11-19",
-     59.47,
-     63.19,
-     58.57
-    ],
     [
      "2025-11-20",
      56.66,
@@ -185270,18 +185727,18 @@
      86.96,
      87.25,
      86.51
+    ],
+    [
+     "2026-12-03",
+     86.49,
+     86.93,
+     86.48
     ]
    ]
   },
   "GSAT|Rectangle Top": {
-   "tage": 57,
+   "tage": 58,
    "daten": [
-    [
-     "2025-11-19",
-     59.47,
-     63.19,
-     58.57
-    ],
     [
      "2025-11-20",
      56.66,
@@ -186835,18 +187292,18 @@
      86.96,
      87.25,
      86.51
+    ],
+    [
+     "2026-12-03",
+     86.49,
+     86.93,
+     86.48
     ]
    ]
   },
   "GSHD|INS-2026-10-02": {
-   "tage": 42,
+   "tage": 43,
    "daten": [
-    [
-     "2025-11-19",
-     68.41,
-     70.0,
-     68.045
-    ],
     [
      "2025-11-20",
      68.85,
@@ -188400,18 +188857,18 @@
      42.13,
      42.85,
      41.12
+    ],
+    [
+     "2026-12-03",
+     43.52,
+     43.545,
+     39.71
     ]
    ]
   },
   "HAE|Cup & Handle (Wochenbasis)": {
-   "tage": 52,
+   "tage": 53,
    "daten": [
-    [
-     "2025-11-19",
-     75.19,
-     75.81,
-     73.7
-    ],
     [
      "2025-11-20",
      75.12,
@@ -189963,20 +190420,20 @@
     [
      "2026-12-02",
      124.72,
-     124.8,
-     119.646
+     124.86,
+     119.65
+    ],
+    [
+     "2026-12-03",
+     122.9,
+     123.77,
+     122.13
     ]
    ]
   },
   "HAE|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 53,
+   "tage": 54,
    "daten": [
-    [
-     "2025-11-19",
-     75.19,
-     75.81,
-     73.7
-    ],
     [
      "2025-11-20",
      75.12,
@@ -191528,20 +191985,20 @@
     [
      "2026-12-02",
      124.72,
-     124.8,
-     119.646
+     124.86,
+     119.65
+    ],
+    [
+     "2026-12-03",
+     122.9,
+     123.77,
+     122.13
     ]
    ]
   },
   "HBM|Fallback: MA50-Rückeroberung": {
-   "tage": 54,
+   "tage": 55,
    "daten": [
-    [
-     "2025-11-19",
-     15.48,
-     16.02,
-     15.22
-    ],
     [
      "2025-11-20",
      14.58,
@@ -193093,20 +193550,20 @@
     [
      "2026-12-02",
      19.55,
-     20.085,
-     19.475
+     20.09,
+     19.48
+    ],
+    [
+     "2026-12-03",
+     19.87,
+     20.26,
+     19.539
     ]
    ]
   },
   "HCC|Fallback: MA50-Pullback": {
-   "tage": 53,
+   "tage": 54,
    "daten": [
-    [
-     "2025-11-19",
-     75.75,
-     79.235,
-     75.49
-    ],
     [
      "2025-11-20",
      73.07,
@@ -194658,20 +195115,20 @@
     [
      "2026-12-02",
      85.88,
-     86.13,
+     86.17,
      84.44
+    ],
+    [
+     "2026-12-03",
+     85.57,
+     87.715,
+     84.52
     ]
    ]
   },
   "HCC|Fallback: MA50-Rückeroberung": {
-   "tage": 54,
+   "tage": 55,
    "daten": [
-    [
-     "2025-11-19",
-     75.75,
-     79.235,
-     75.49
-    ],
     [
      "2025-11-20",
      73.07,
@@ -196223,20 +196680,20 @@
     [
      "2026-12-02",
      85.88,
-     86.13,
+     86.17,
      84.44
+    ],
+    [
+     "2026-12-03",
+     85.57,
+     87.715,
+     84.52
     ]
    ]
   },
   "HHH|Cup & Handle (Wochenbasis)": {
-   "tage": 45,
+   "tage": 46,
    "daten": [
-    [
-     "2025-11-19",
-     83.06,
-     84.5,
-     82.01
-    ],
     [
      "2025-11-20",
      82.74,
@@ -197789,19 +198246,19 @@
      "2026-12-02",
      80.38,
      80.66,
-     78.597
+     78.6
+    ],
+    [
+     "2026-12-03",
+     78.86,
+     80.34,
+     77.83
     ]
    ]
   },
   "HHH|Rectangle Top": {
-   "tage": 46,
+   "tage": 47,
    "daten": [
-    [
-     "2025-11-19",
-     83.06,
-     84.5,
-     82.01
-    ],
     [
      "2025-11-20",
      82.74,
@@ -199354,19 +199811,19 @@
      "2026-12-02",
      80.38,
      80.66,
-     78.597
+     78.6
+    ],
+    [
+     "2026-12-03",
+     78.86,
+     80.34,
+     77.83
     ]
    ]
   },
   "HOPE|Fallback: MA50-Pullback": {
-   "tage": 56,
+   "tage": 57,
    "daten": [
-    [
-     "2025-11-19",
-     9.96,
-     10.02,
-     9.81
-    ],
     [
      "2025-11-20",
      9.97,
@@ -200918,20 +201375,20 @@
     [
      "2026-12-02",
      11.87,
-     12.12,
+     12.24,
      11.85
+    ],
+    [
+     "2026-12-03",
+     11.64,
+     11.66,
+     11.465
     ]
    ]
   },
   "HPE|SPRING-2026-12-02": {
-   "tage": 0,
+   "tage": 1,
    "daten": [
-    [
-     "2025-11-19",
-     20.6,
-     21.145,
-     20.57
-    ],
     [
      "2025-11-20",
      20.02,
@@ -202484,19 +202941,19 @@
      "2026-12-02",
      46.13,
      47.17,
-     45.49
+     45.46
+    ],
+    [
+     "2026-12-03",
+     48.01,
+     48.73,
+     46.27
     ]
    ]
   },
   "HSHP|1": {
-   "tage": 63,
+   "tage": 64,
    "daten": [
-    [
-     "2025-11-19",
-     8.19,
-     8.28,
-     8.15
-    ],
     [
      "2025-11-20",
      8.24,
@@ -204049,19 +204506,19 @@
      "2026-12-02",
      16.03,
      16.04,
-     15.77
+     15.76
+    ],
+    [
+     "2026-12-03",
+     16.28,
+     16.38,
+     16.03
     ]
    ]
   },
   "IBTA|Cup & Handle (Wochenbasis)": {
-   "tage": 56,
+   "tage": 57,
    "daten": [
-    [
-     "2025-11-19",
-     24.36,
-     25.7,
-     24.2
-    ],
     [
      "2025-11-20",
      22.79,
@@ -205614,19 +206071,19 @@
      "2026-12-02",
      58.93,
      60.0,
-     57.93
+     57.86
+    ],
+    [
+     "2026-12-03",
+     58.45,
+     59.73,
+     58.06
     ]
    ]
   },
   "IDYA|Rectangle Top": {
-   "tage": 57,
+   "tage": 58,
    "daten": [
-    [
-     "2025-11-19",
-     33.13,
-     34.03,
-     32.965
-    ],
     [
      "2025-11-20",
      33.16,
@@ -207179,19 +207636,19 @@
      "2026-12-02",
      29.91,
      30.1,
-     28.765
+     28.69
+    ],
+    [
+     "2026-12-03",
+     30.33,
+     30.37,
+     29.335
     ]
    ]
   },
   "IESC|Fallback: MA50-Rückeroberung": {
-   "tage": 53,
+   "tage": 54,
    "daten": [
-    [
-     "2025-11-19",
-     184.885,
-     187.985,
-     181.035
-    ],
     [
      "2025-11-20",
      178.97,
@@ -208743,20 +209200,20 @@
     [
      "2026-12-02",
      204.9,
-     207.115,
+     207.12,
      201.01
+    ],
+    [
+     "2026-12-03",
+     203.25,
+     210.745,
+     203.03
     ]
    ]
   },
   "INCY|1": {
-   "tage": 65,
+   "tage": 66,
    "daten": [
-    [
-     "2025-11-19",
-     101.32,
-     104.66,
-     100.3
-    ],
     [
      "2025-11-20",
      101.76,
@@ -210308,20 +210765,20 @@
     [
      "2026-12-02",
      116.41,
-     120.185,
-     116.03
+     120.19,
+     116.01
+    ],
+    [
+     "2026-12-03",
+     117.36,
+     117.99,
+     114.49
     ]
    ]
   },
   "INSP|Cup & Handle (Wochenbasis)": {
-   "tage": 52,
+   "tage": 53,
    "daten": [
-    [
-     "2025-11-19",
-     83.43,
-     84.34,
-     81.79
-    ],
     [
      "2025-11-20",
      83.27,
@@ -211875,18 +212332,18 @@
      56.94,
      57.28,
      56.005
+    ],
+    [
+     "2026-12-03",
+     56.61,
+     57.0,
+     53.785
     ]
    ]
   },
   "INSP|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 56,
+   "tage": 57,
    "daten": [
-    [
-     "2025-11-19",
-     83.43,
-     84.34,
-     81.79
-    ],
     [
      "2025-11-20",
      83.27,
@@ -213440,18 +213897,18 @@
      56.94,
      57.28,
      56.005
+    ],
+    [
+     "2026-12-03",
+     56.61,
+     57.0,
+     53.785
     ]
    ]
   },
   "INSW|Cup & Handle (Wochenbasis)": {
-   "tage": 55,
+   "tage": 56,
    "daten": [
-    [
-     "2025-11-19",
-     53.76,
-     54.24,
-     53.006
-    ],
     [
      "2025-11-20",
      53.01,
@@ -215003,20 +215460,20 @@
     [
      "2026-12-02",
      106.1,
-     107.8607,
+     107.861,
      104.425
+    ],
+    [
+     "2026-12-03",
+     103.88,
+     106.5999,
+     102.375
     ]
    ]
   },
   "INSW|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 52,
+   "tage": 53,
    "daten": [
-    [
-     "2025-11-19",
-     53.76,
-     54.24,
-     53.006
-    ],
     [
      "2025-11-20",
      53.01,
@@ -216568,20 +217025,20 @@
     [
      "2026-12-02",
      106.1,
-     107.8607,
+     107.861,
      104.425
+    ],
+    [
+     "2026-12-03",
+     103.88,
+     106.5999,
+     102.375
     ]
    ]
   },
   "INSW|Fallback: 52W-Hoch-Breakout": {
-   "tage": 44,
+   "tage": 45,
    "daten": [
-    [
-     "2025-11-19",
-     53.76,
-     54.24,
-     53.006
-    ],
     [
      "2025-11-20",
      53.01,
@@ -218133,20 +218590,20 @@
     [
      "2026-12-02",
      106.1,
-     107.8607,
+     107.861,
      104.425
+    ],
+    [
+     "2026-12-03",
+     103.88,
+     106.5999,
+     102.375
     ]
    ]
   },
   "IRDM|Rectangle Top": {
-   "tage": 50,
+   "tage": 51,
    "daten": [
-    [
-     "2025-11-19",
-     16.2,
-     16.38,
-     15.96
-    ],
     [
      "2025-11-20",
      15.84,
@@ -219698,20 +220155,20 @@
     [
      "2026-12-02",
      45.85,
-     46.2,
-     45.5157
+     46.26,
+     45.52
+    ],
+    [
+     "2026-12-03",
+     46.55,
+     46.8,
+     45.43
     ]
    ]
   },
   "ITT|1": {
-   "tage": 65,
+   "tage": 66,
    "daten": [
-    [
-     "2025-11-19",
-     182.62,
-     185.19,
-     180.62
-    ],
     [
      "2025-11-20",
      178.87,
@@ -221263,20 +221720,20 @@
     [
      "2026-12-02",
      229.53,
-     230.055,
+     230.06,
      225.35
+    ],
+    [
+     "2026-12-03",
+     232.93,
+     233.705,
+     229.125
     ]
    ]
   },
   "JOE|Rectangle Top": {
-   "tage": 56,
+   "tage": 57,
    "daten": [
-    [
-     "2025-11-19",
-     55.92,
-     56.76,
-     55.85
-    ],
     [
      "2025-11-20",
      55.71,
@@ -222828,20 +223285,20 @@
     [
      "2026-12-02",
      64.3,
-     65.47,
+     65.93,
      64.15
+    ],
+    [
+     "2026-12-03",
+     64.42,
+     64.83,
+     63.6992
     ]
    ]
   },
   "KLIC|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 50,
+   "tage": 51,
    "daten": [
-    [
-     "2025-11-19",
-     35.29,
-     36.39,
-     35.19
-    ],
     [
      "2025-11-20",
      39.03,
@@ -224393,20 +224850,20 @@
     [
      "2026-12-02",
      62.81,
-     63.6199,
+     63.62,
      62.06
+    ],
+    [
+     "2026-12-03",
+     64.81,
+     66.0663,
+     63.06
     ]
    ]
   },
   "KLIC|Fallback: MA50-Rückeroberung": {
-   "tage": 47,
+   "tage": 48,
    "daten": [
-    [
-     "2025-11-19",
-     35.29,
-     36.39,
-     35.19
-    ],
     [
      "2025-11-20",
      39.03,
@@ -225958,20 +226415,20 @@
     [
      "2026-12-02",
      62.81,
-     63.6199,
+     63.62,
      62.06
+    ],
+    [
+     "2026-12-03",
+     64.81,
+     66.0663,
+     63.06
     ]
    ]
   },
   "KLIC|SPRING-2026-09-21": {
-   "tage": 51,
+   "tage": 52,
    "daten": [
-    [
-     "2025-11-19",
-     35.29,
-     36.39,
-     35.19
-    ],
     [
      "2025-11-20",
      39.03,
@@ -227523,20 +227980,20 @@
     [
      "2026-12-02",
      62.81,
-     63.6199,
+     63.62,
      62.06
+    ],
+    [
+     "2026-12-03",
+     64.81,
+     66.0663,
+     63.06
     ]
    ]
   },
   "KRYS|2": {
-   "tage": 64,
+   "tage": 65,
    "daten": [
-    [
-     "2025-11-19",
-     204.1,
-     208.79,
-     203.67
-    ],
     [
      "2025-11-20",
      204.225,
@@ -229088,20 +229545,20 @@
     [
      "2026-12-02",
      353.1,
-     354.355,
+     354.36,
      341.0
+    ],
+    [
+     "2026-12-03",
+     357.98,
+     361.76,
+     349.805
     ]
    ]
   },
   "KRYS|3": {
-   "tage": 63,
+   "tage": 64,
    "daten": [
-    [
-     "2025-11-19",
-     204.1,
-     208.79,
-     203.67
-    ],
     [
      "2025-11-20",
      204.225,
@@ -230653,20 +231110,20 @@
     [
      "2026-12-02",
      353.1,
-     354.355,
+     354.36,
      341.0
+    ],
+    [
+     "2026-12-03",
+     357.98,
+     361.76,
+     349.805
     ]
    ]
   },
   "KYMR|Fallback: MA50-Pullback": {
-   "tage": 56,
+   "tage": 57,
    "daten": [
-    [
-     "2025-11-19",
-     64.82,
-     66.445,
-     64.16
-    ],
     [
      "2025-11-20",
      64.63,
@@ -232220,18 +232677,18 @@
      178.23,
      178.63,
      170.36
+    ],
+    [
+     "2026-12-03",
+     178.72,
+     182.26,
+     175.15
     ]
    ]
   },
   "LB|Cup & Handle (Wochenbasis)": {
-   "tage": 48,
+   "tage": 49,
    "daten": [
-    [
-     "2025-11-19",
-     64.64,
-     64.85,
-     61.05
-    ],
     [
      "2025-11-20",
      59.74,
@@ -233784,19 +234241,19 @@
      "2026-12-02",
      80.85,
      82.145,
-     80.06
+     79.73
+    ],
+    [
+     "2026-12-03",
+     80.7,
+     81.77,
+     79.7723
     ]
    ]
   },
   "LB|Rectangle Top": {
-   "tage": 48,
+   "tage": 49,
    "daten": [
-    [
-     "2025-11-19",
-     64.64,
-     64.85,
-     61.05
-    ],
     [
      "2025-11-20",
      59.74,
@@ -235349,19 +235806,19 @@
      "2026-12-02",
      80.85,
      82.145,
-     80.06
+     79.73
+    ],
+    [
+     "2026-12-03",
+     80.7,
+     81.77,
+     79.7723
     ]
    ]
   },
   "LEN|INS-2026-09-29": {
-   "tage": 45,
+   "tage": 46,
    "daten": [
-    [
-     "2025-11-19",
-     115.16,
-     116.78,
-     114.92
-    ],
     [
      "2025-11-20",
      116.25,
@@ -236915,18 +237372,18 @@
      79.51,
      81.05,
      79.01
+    ],
+    [
+     "2026-12-03",
+     78.92,
+     79.6,
+     77.268
     ]
    ]
   },
   "LEN|INS-2026-10-02": {
-   "tage": 42,
+   "tage": 43,
    "daten": [
-    [
-     "2025-11-19",
-     115.16,
-     116.78,
-     114.92
-    ],
     [
      "2025-11-20",
      116.25,
@@ -238480,18 +238937,18 @@
      79.51,
      81.05,
      79.01
+    ],
+    [
+     "2026-12-03",
+     78.92,
+     79.6,
+     77.268
     ]
    ]
   },
   "LGND|EMA Crossback": {
-   "tage": 57,
+   "tage": 58,
    "daten": [
-    [
-     "2025-11-19",
-     206.05,
-     208.05,
-     203.47
-    ],
     [
      "2025-11-20",
      199.03,
@@ -240043,20 +240500,20 @@
     [
      "2026-12-02",
      314.35,
-     316.355,
+     316.36,
      299.4
+    ],
+    [
+     "2026-12-03",
+     309.14,
+     315.2,
+     308.63
     ]
    ]
   },
   "LNG|1": {
-   "tage": 65,
+   "tage": 66,
    "daten": [
-    [
-     "2025-11-19",
-     209.62,
-     210.37,
-     205.5
-    ],
     [
      "2025-11-20",
      208.17,
@@ -241608,20 +242065,20 @@
     [
      "2026-12-02",
      326.09,
-     329.91,
-     321.955
+     329.94,
+     321.96
+    ],
+    [
+     "2026-12-03",
+     323.51,
+     326.45,
+     322.16
     ]
    ]
   },
   "LPG|1": {
-   "tage": 62,
+   "tage": 63,
    "daten": [
-    [
-     "2025-11-19",
-     25.34,
-     25.75,
-     25.1
-    ],
     [
      "2025-11-20",
      24.7,
@@ -243173,20 +243630,20 @@
     [
      "2026-12-02",
      46.68,
-     47.28,
-     46.335
+     47.44,
+     46.32
+    ],
+    [
+     "2026-12-03",
+     46.2,
+     47.93,
+     45.88
     ]
    ]
   },
   "LPG|Fallback: 52W-Hoch-Breakout": {
-   "tage": 56,
+   "tage": 57,
    "daten": [
-    [
-     "2025-11-19",
-     25.34,
-     25.75,
-     25.1
-    ],
     [
      "2025-11-20",
      24.7,
@@ -244738,20 +245195,20 @@
     [
      "2026-12-02",
      46.68,
-     47.28,
-     46.335
+     47.44,
+     46.32
+    ],
+    [
+     "2026-12-03",
+     46.2,
+     47.93,
+     45.88
     ]
    ]
   },
   "LSCC|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 42,
+   "tage": 43,
    "daten": [
-    [
-     "2025-11-19",
-     65.3,
-     67.27,
-     64.75
-    ],
     [
      "2025-11-20",
      63.93,
@@ -246305,18 +246762,18 @@
      121.92,
      123.61,
      116.82
+    ],
+    [
+     "2026-12-03",
+     143.97,
+     155.64,
+     138.0
     ]
    ]
   },
   "MAZE|Fallback: MA50-Rückeroberung": {
-   "tage": 46,
+   "tage": 47,
    "daten": [
-    [
-     "2025-11-19",
-     35.54,
-     36.5,
-     31.47
-    ],
     [
      "2025-11-20",
      35.57,
@@ -247870,18 +248327,18 @@
      37.08,
      37.27,
      35.75
+    ],
+    [
+     "2026-12-03",
+     37.13,
+     37.5,
+     36.25
     ]
    ]
   },
   "MDB|Inside Day": {
-   "tage": 42,
+   "tage": 43,
    "daten": [
-    [
-     "2025-11-19",
-     337.19,
-     343.29,
-     332.88
-    ],
     [
      "2025-11-20",
      329.09,
@@ -249434,19 +249891,19 @@
      "2026-12-02",
      270.88,
      304.0,
-     270.27
+     270.25
+    ],
+    [
+     "2026-12-03",
+     260.02,
+     271.57,
+     258.19
     ]
    ]
   },
   "MD|1": {
-   "tage": 58,
+   "tage": 59,
    "daten": [
-    [
-     "2025-11-19",
-     22.93,
-     23.43,
-     22.81
-    ],
     [
      "2025-11-20",
      22.74,
@@ -250999,19 +251456,19 @@
      "2026-12-02",
      29.81,
      29.94,
-     29.1382
+     29.14
+    ],
+    [
+     "2026-12-03",
+     29.94,
+     29.97,
+     29.28
     ]
    ]
   },
   "MEDP|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 50,
+   "tage": 51,
    "daten": [
-    [
-     "2025-11-19",
-     592.18,
-     594.065,
-     585.01
-    ],
     [
      "2025-11-20",
      586.16,
@@ -252565,18 +253022,18 @@
      630.52,
      632.31,
      601.885
+    ],
+    [
+     "2026-12-03",
+     628.2,
+     637.53,
+     623.46
     ]
    ]
   },
   "MG|Cup & Handle (Wochenbasis)": {
-   "tage": 52,
+   "tage": 53,
    "daten": [
-    [
-     "2025-11-19",
-     11.69,
-     11.98,
-     11.52
-    ],
     [
      "2025-11-20",
      11.17,
@@ -254128,20 +254585,20 @@
     [
      "2026-12-02",
      20.33,
-     20.441,
+     20.47,
      20.31
+    ],
+    [
+     "2026-12-03",
+     20.27,
+     20.365,
+     20.262
     ]
    ]
   },
   "MG|Rectangle Top": {
-   "tage": 56,
+   "tage": 57,
    "daten": [
-    [
-     "2025-11-19",
-     11.69,
-     11.98,
-     11.52
-    ],
     [
      "2025-11-20",
      11.17,
@@ -255693,20 +256150,20 @@
     [
      "2026-12-02",
      20.33,
-     20.441,
+     20.47,
      20.31
+    ],
+    [
+     "2026-12-03",
+     20.27,
+     20.365,
+     20.262
     ]
    ]
   },
   "MLYS|1": {
-   "tage": 60,
+   "tage": 61,
    "daten": [
-    [
-     "2025-11-19",
-     42.12,
-     44.55,
-     41.86
-    ],
     [
      "2025-11-20",
      41.87,
@@ -257260,18 +257717,18 @@
      15.45,
      15.7,
      15.1
+    ],
+    [
+     "2026-12-03",
+     14.94,
+     15.88,
+     14.815
     ]
    ]
   },
   "MPC|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 56,
+   "tage": 57,
    "daten": [
-    [
-     "2025-11-19",
-     195.52,
-     196.2,
-     190.49
-    ],
     [
      "2025-11-20",
      187.87,
@@ -258825,18 +259282,18 @@
      378.74,
      386.64,
      374.84
+    ],
+    [
+     "2026-12-03",
+     375.78,
+     381.2,
+     373.5
     ]
    ]
   },
   "MPC|Fallback: 52W-Hoch-Breakout": {
-   "tage": 55,
+   "tage": 56,
    "daten": [
-    [
-     "2025-11-19",
-     195.52,
-     196.2,
-     190.49
-    ],
     [
      "2025-11-20",
      187.87,
@@ -260390,18 +260847,18 @@
      378.74,
      386.64,
      374.84
+    ],
+    [
+     "2026-12-03",
+     375.78,
+     381.2,
+     373.5
     ]
    ]
   },
   "MSTR|Cup & Handle (Wochenbasis)": {
-   "tage": 50,
+   "tage": 51,
    "daten": [
-    [
-     "2025-11-19",
-     186.5,
-     203.95,
-     181.73
-    ],
     [
      "2025-11-20",
      177.13,
@@ -261955,18 +262412,18 @@
      83.97,
      86.36,
      82.76
+    ],
+    [
+     "2026-12-03",
+     70.96,
+     75.4,
+     69.32
     ]
    ]
   },
   "MTDR|1": {
-   "tage": 65,
+   "tage": 66,
    "daten": [
-    [
-     "2025-11-19",
-     41.03,
-     41.11,
-     39.7
-    ],
     [
      "2025-11-20",
      40.46,
@@ -263520,18 +263977,18 @@
      50.47,
      52.28,
      50.47
+    ],
+    [
+     "2026-12-03",
+     48.49,
+     50.65,
+     48.305
     ]
    ]
   },
   "MTSI|EMA Crossback": {
-   "tage": 47,
+   "tage": 48,
    "daten": [
-    [
-     "2025-11-19",
-     161.57,
-     164.26,
-     158.04
-    ],
     [
      "2025-11-20",
      155.39,
@@ -265083,20 +265540,20 @@
     [
      "2026-12-02",
      234.42,
-     238.34,
+     238.45,
      220.17
+    ],
+    [
+     "2026-12-03",
+     247.85,
+     252.035,
+     237.26
     ]
    ]
   },
   "MTSI|Fallback: MA50-Pullback": {
-   "tage": 51,
+   "tage": 52,
    "daten": [
-    [
-     "2025-11-19",
-     161.57,
-     164.26,
-     158.04
-    ],
     [
      "2025-11-20",
      155.39,
@@ -266648,20 +267105,20 @@
     [
      "2026-12-02",
      234.42,
-     238.34,
+     238.45,
      220.17
+    ],
+    [
+     "2026-12-03",
+     247.85,
+     252.035,
+     237.26
     ]
    ]
   },
   "MTSI|Fallback: MA50-Rückeroberung": {
-   "tage": 52,
+   "tage": 53,
    "daten": [
-    [
-     "2025-11-19",
-     161.57,
-     164.26,
-     158.04
-    ],
     [
      "2025-11-20",
      155.39,
@@ -268213,20 +268670,20 @@
     [
      "2026-12-02",
      234.42,
-     238.34,
+     238.45,
      220.17
+    ],
+    [
+     "2026-12-03",
+     247.85,
+     252.035,
+     237.26
     ]
    ]
   },
   "MTW|SPRING-2026-11-25": {
-   "tage": 4,
+   "tage": 5,
    "daten": [
-    [
-     "2025-11-19",
-     10.44,
-     10.72,
-     10.4
-    ],
     [
      "2025-11-20",
      10.36,
@@ -269778,20 +270235,20 @@
     [
      "2026-12-02",
      23.74,
-     24.8399,
-     23.715
+     24.84,
+     23.7
+    ],
+    [
+     "2026-12-03",
+     24.58,
+     24.725,
+     23.79
     ]
    ]
   },
   "MT|Rectangle Top": {
-   "tage": 53,
+   "tage": 54,
    "daten": [
-    [
-     "2025-11-19",
-     40.36,
-     40.54,
-     39.96
-    ],
     [
      "2025-11-20",
      39.46,
@@ -271343,20 +271800,20 @@
     [
      "2026-12-02",
      60.44,
-     61.51,
+     61.52,
      60.3
+    ],
+    [
+     "2026-12-03",
+     61.16,
+     61.82,
+     60.93
     ]
    ]
   },
   "MUR|1": {
-   "tage": 58,
+   "tage": 59,
    "daten": [
-    [
-     "2025-11-19",
-     30.38,
-     30.44,
-     29.25
-    ],
     [
      "2025-11-20",
      30.1,
@@ -272910,18 +273367,18 @@
      33.32,
      34.29,
      33.27
+    ],
+    [
+     "2026-12-03",
+     31.14,
+     33.11,
+     31.075
     ]
    ]
   },
   "NBR|Rectangle Top": {
-   "tage": 54,
+   "tage": 55,
    "daten": [
-    [
-     "2025-11-19",
-     46.54,
-     47.09,
-     44.04
-    ],
     [
      "2025-11-20",
      46.24,
@@ -274473,20 +274930,20 @@
     [
      "2026-12-02",
      81.4,
-     83.14,
-     80.97
+     83.29,
+     80.93
+    ],
+    [
+     "2026-12-03",
+     79.46,
+     81.3599,
+     79.24
     ]
    ]
   },
   "NBTX|SPRING-2026-08-29": {
-   "tage": 66,
+   "tage": 67,
    "daten": [
-    [
-     "2025-11-19",
-     21.66,
-     22.25,
-     21.29
-    ],
     [
      "2025-11-20",
      20.38,
@@ -276040,18 +276497,18 @@
      31.02,
      32.26,
      30.835
+    ],
+    [
+     "2026-12-03",
+     31.79,
+     32.68,
+     31.61
     ]
    ]
   },
   "NDSN|Rectangle Top": {
-   "tage": 57,
+   "tage": 58,
    "daten": [
-    [
-     "2025-11-19",
-     227.57,
-     229.12,
-     223.29
-    ],
     [
      "2025-11-20",
      228.08,
@@ -277605,18 +278062,18 @@
      333.67,
      337.53,
      333.05
+    ],
+    [
+     "2026-12-03",
+     338.59,
+     340.68,
+     333.67
     ]
    ]
   },
   "NEO|Cup & Handle (Wochenbasis)": {
-   "tage": 52,
+   "tage": 53,
    "daten": [
-    [
-     "2025-11-19",
-     10.28,
-     10.56,
-     10.18
-    ],
     [
      "2025-11-20",
      10.6,
@@ -279168,20 +279625,20 @@
     [
      "2026-12-02",
      18.14,
-     18.3925,
+     18.39,
      16.91
+    ],
+    [
+     "2026-12-03",
+     17.69,
+     18.41,
+     17.62
     ]
    ]
   },
   "NEO|Shakeout plus drei": {
-   "tage": 40,
+   "tage": 41,
    "daten": [
-    [
-     "2025-11-19",
-     10.28,
-     10.56,
-     10.18
-    ],
     [
      "2025-11-20",
      10.6,
@@ -280733,20 +281190,20 @@
     [
      "2026-12-02",
      18.14,
-     18.3925,
+     18.39,
      16.91
+    ],
+    [
+     "2026-12-03",
+     17.69,
+     18.41,
+     17.62
     ]
    ]
   },
   "NMM|Cup & Handle (Wochenbasis)": {
-   "tage": 55,
+   "tage": 56,
    "daten": [
-    [
-     "2025-11-19",
-     52.92,
-     53.84,
-     52.15
-    ],
     [
      "2025-11-20",
      52.61,
@@ -282298,20 +282755,20 @@
     [
      "2026-12-02",
      85.37,
-     86.3506,
+     86.35,
      84.8
+    ],
+    [
+     "2026-12-03",
+     85.56,
+     86.325,
+     85.05
     ]
    ]
   },
   "NVGS|Cup & Handle (Wochenbasis)": {
-   "tage": 55,
+   "tage": 56,
    "daten": [
-    [
-     "2025-11-19",
-     17.74,
-     17.9,
-     17.61
-    ],
     [
      "2025-11-20",
      17.53,
@@ -283864,19 +284321,19 @@
      "2026-12-02",
      20.34,
      20.52,
-     20.015
+     19.98
+    ],
+    [
+     "2026-12-03",
+     19.93,
+     20.645,
+     19.41
     ]
    ]
   },
   "NVGS|Fallback: 52W-Hoch-Breakout": {
-   "tage": 55,
+   "tage": 56,
    "daten": [
-    [
-     "2025-11-19",
-     17.74,
-     17.9,
-     17.61
-    ],
     [
      "2025-11-20",
      17.53,
@@ -285429,19 +285886,19 @@
      "2026-12-02",
      20.34,
      20.52,
-     20.015
+     19.98
+    ],
+    [
+     "2026-12-03",
+     19.93,
+     20.645,
+     19.41
     ]
    ]
   },
   "ONC|EMA Crossback": {
-   "tage": 47,
+   "tage": 48,
    "daten": [
-    [
-     "2025-11-19",
-     353.79,
-     362.01,
-     348.5
-    ],
     [
      "2025-11-20",
      349.29,
@@ -286995,18 +287452,18 @@
      436.34,
      438.88,
      427.9
+    ],
+    [
+     "2026-12-03",
+     438.91,
+     439.26,
+     431.76
     ]
    ]
   },
   "OOMA|Rectangle Top": {
-   "tage": 57,
+   "tage": 58,
    "daten": [
-    [
-     "2025-11-19",
-     10.69,
-     11.01,
-     10.62
-    ],
     [
      "2025-11-20",
      10.64,
@@ -288558,20 +289015,20 @@
     [
      "2026-12-02",
      18.6,
-     20.94,
+     20.99,
      18.27
+    ],
+    [
+     "2026-12-03",
+     18.69,
+     19.43,
+     18.405
     ]
    ]
   },
   "OXY|2": {
-   "tage": 65,
+   "tage": 66,
    "daten": [
-    [
-     "2025-11-19",
-     41.45,
-     41.77,
-     40.94
-    ],
     [
      "2025-11-20",
      41.21,
@@ -290124,19 +290581,19 @@
      "2026-12-02",
      56.08,
      57.0,
-     55.995
+     56.0
+    ],
+    [
+     "2026-12-03",
+     55.0,
+     55.84,
+     54.845
     ]
    ]
   },
   "PARR|Fallback: MA50-Rückeroberung": {
-   "tage": 44,
+   "tage": 45,
    "daten": [
-    [
-     "2025-11-19",
-     44.1,
-     45.5,
-     43.47
-    ],
     [
      "2025-11-20",
      42.39,
@@ -291690,18 +292147,18 @@
      64.29,
      64.56,
      62.94
+    ],
+    [
+     "2026-12-03",
+     65.09,
+     65.8,
+     63.18
     ]
    ]
   },
   "PBF|1": {
-   "tage": 60,
+   "tage": 61,
    "daten": [
-    [
-     "2025-11-19",
-     37.46,
-     38.15,
-     36.39
-    ],
     [
      "2025-11-20",
      34.75,
@@ -293253,20 +293710,20 @@
     [
      "2026-12-02",
      60.29,
-     61.32,
-     59.7158
+     61.33,
+     59.72
+    ],
+    [
+     "2026-12-03",
+     61.21,
+     61.83,
+     59.01
     ]
    ]
   },
   "PBF|2": {
-   "tage": 58,
+   "tage": 59,
    "daten": [
-    [
-     "2025-11-19",
-     37.46,
-     38.15,
-     36.39
-    ],
     [
      "2025-11-20",
      34.75,
@@ -294818,20 +295275,20 @@
     [
      "2026-12-02",
      60.29,
-     61.32,
-     59.7158
+     61.33,
+     59.72
+    ],
+    [
+     "2026-12-03",
+     61.21,
+     61.83,
+     59.01
     ]
    ]
   },
   "PBT|Cup & Handle (Wochenbasis)": {
-   "tage": 55,
+   "tage": 56,
    "daten": [
-    [
-     "2025-11-19",
-     18.66,
-     18.74,
-     18.06
-    ],
     [
      "2025-11-20",
      18.17,
@@ -296384,19 +296841,19 @@
      "2026-12-02",
      30.49,
      30.5,
-     27.695
+     27.7
+    ],
+    [
+     "2026-12-03",
+     30.28,
+     31.15,
+     29.82
     ]
    ]
   },
   "PBT|Fallback: 52W-Hoch-Breakout": {
-   "tage": 55,
+   "tage": 56,
    "daten": [
-    [
-     "2025-11-19",
-     18.66,
-     18.74,
-     18.06
-    ],
     [
      "2025-11-20",
      18.17,
@@ -297949,19 +298406,19 @@
      "2026-12-02",
      30.49,
      30.5,
-     27.695
+     27.7
+    ],
+    [
+     "2026-12-03",
+     30.28,
+     31.15,
+     29.82
     ]
    ]
   },
   "PCOR|Fallback: MA50-Rückeroberung": {
-   "tage": 33,
+   "tage": 34,
    "daten": [
-    [
-     "2025-11-19",
-     71.74,
-     73.24,
-     70.66
-    ],
     [
      "2025-11-20",
      69.49,
@@ -299513,8 +299970,14 @@
     [
      "2026-12-02",
      80.69,
-     80.78,
+     80.79,
      78.21
+    ],
+    [
+     "2026-12-03",
+     81.31,
+     81.65,
+     78.22
     ]
    ]
   },
@@ -299541,14 +300004,8 @@
    ]
   },
   "PLXS|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 50,
+   "tage": 51,
    "daten": [
-    [
-     "2025-11-19",
-     138.68,
-     140.63,
-     136.14
-    ],
     [
      "2025-11-20",
      132.74,
@@ -301100,20 +301557,20 @@
     [
      "2026-12-02",
      208.89,
-     211.665,
+     211.67,
      206.92
+    ],
+    [
+     "2026-12-03",
+     209.75,
+     214.37,
+     207.02
     ]
    ]
   },
   "PLXS|Fallback: MA50-Pullback": {
-   "tage": 49,
+   "tage": 50,
    "daten": [
-    [
-     "2025-11-19",
-     138.68,
-     140.63,
-     136.14
-    ],
     [
      "2025-11-20",
      132.74,
@@ -302665,20 +303122,20 @@
     [
      "2026-12-02",
      208.89,
-     211.665,
+     211.67,
      206.92
+    ],
+    [
+     "2026-12-03",
+     209.75,
+     214.37,
+     207.02
     ]
    ]
   },
   "PLXS|Fallback: MA50-Rückeroberung": {
-   "tage": 50,
+   "tage": 51,
    "daten": [
-    [
-     "2025-11-19",
-     138.68,
-     140.63,
-     136.14
-    ],
     [
      "2025-11-20",
      132.74,
@@ -304230,20 +304687,20 @@
     [
      "2026-12-02",
      208.89,
-     211.665,
+     211.67,
      206.92
+    ],
+    [
+     "2026-12-03",
+     209.75,
+     214.37,
+     207.02
     ]
    ]
   },
   "PNTG|Fallback: MA50-Pullback": {
-   "tage": 48,
+   "tage": 49,
    "daten": [
-    [
-     "2025-11-19",
-     26.16,
-     26.36,
-     25.7
-    ],
     [
      "2025-11-20",
      25.91,
@@ -305796,19 +306253,19 @@
      "2026-12-02",
      35.66,
      35.81,
-     34.4601
+     34.46
+    ],
+    [
+     "2026-12-03",
+     35.5,
+     35.71,
+     34.975
     ]
    ]
   },
   "PNTG|Rectangle Top": {
-   "tage": 54,
+   "tage": 55,
    "daten": [
-    [
-     "2025-11-19",
-     26.16,
-     26.36,
-     25.7
-    ],
     [
      "2025-11-20",
      25.91,
@@ -307361,19 +307818,19 @@
      "2026-12-02",
      35.66,
      35.81,
-     34.4601
+     34.46
+    ],
+    [
+     "2026-12-03",
+     35.5,
+     35.71,
+     34.975
     ]
    ]
   },
   "PRCH|Rectangle Top": {
-   "tage": 40,
+   "tage": 41,
    "daten": [
-    [
-     "2025-11-19",
-     9.15,
-     9.53,
-     9.065
-    ],
     [
      "2025-11-20",
      9.11,
@@ -308927,18 +309384,18 @@
      22.25,
      22.31,
      21.82
+    ],
+    [
+     "2026-12-03",
+     21.8,
+     22.115,
+     21.3136
     ]
    ]
   },
   "PRE|Rectangle Top": {
-   "tage": 49,
+   "tage": 50,
    "daten": [
-    [
-     "2025-11-19",
-     12.71,
-     13.06,
-     11.975
-    ],
     [
      "2025-11-20",
      12.88,
@@ -310490,20 +310947,20 @@
     [
      "2026-12-02",
      10.58,
-     10.7999,
+     10.8,
      9.81
+    ],
+    [
+     "2026-12-03",
+     11.01,
+     11.4,
+     9.91
     ]
    ]
   },
   "PTGX|1": {
-   "tage": 58,
+   "tage": 59,
    "daten": [
-    [
-     "2025-11-19",
-     85.13,
-     86.645,
-     84.45
-    ],
     [
      "2025-11-20",
      84.2,
@@ -312057,18 +312514,18 @@
      144.65,
      145.6,
      138.08
+    ],
+    [
+     "2026-12-03",
+     143.08,
+     145.35,
+     141.91
     ]
    ]
   },
   "PTGX|Fallback: MA50-Rückeroberung": {
-   "tage": 54,
+   "tage": 55,
    "daten": [
-    [
-     "2025-11-19",
-     85.13,
-     86.645,
-     84.45
-    ],
     [
      "2025-11-20",
      84.2,
@@ -313622,11 +314079,17 @@
      144.65,
      145.6,
      138.08
+    ],
+    [
+     "2026-12-03",
+     143.08,
+     145.35,
+     141.91
     ]
    ]
   },
   "QVCG|INS-2026-09-22": {
-   "tage": 50,
+   "tage": 51,
    "daten": [
     [
      "2026-08-10",
@@ -314113,18 +314576,18 @@
      9.64,
      10.76,
      9.6
+    ],
+    [
+     "2026-12-03",
+     9.66,
+     9.7999,
+     9.03
     ]
    ]
   },
   "RAPP|Rectangle Top": {
-   "tage": 56,
+   "tage": 57,
    "daten": [
-    [
-     "2025-11-19",
-     26.88,
-     27.8,
-     25.655
-    ],
     [
      "2025-11-20",
      26.85,
@@ -315678,18 +316141,18 @@
      26.88,
      27.655,
      25.0
+    ],
+    [
+     "2026-12-03",
+     26.25,
+     27.1899,
+     26.08
     ]
    ]
   },
   "RBLX|1": {
-   "tage": 60,
+   "tage": 61,
    "daten": [
-    [
-     "2025-11-19",
-     97.37,
-     100.56,
-     94.34
-    ],
     [
      "2025-11-20",
      91.7,
@@ -317243,18 +317706,18 @@
      57.97,
      58.38,
      56.22
+    ],
+    [
+     "2026-12-03",
+     57.1,
+     57.92,
+     56.14
     ]
    ]
   },
   "REGN|1": {
-   "tage": 62,
+   "tage": 63,
    "daten": [
-    [
-     "2025-11-19",
-     702.75,
-     727.81,
-     702.63
-    ],
     [
      "2025-11-20",
      737.0,
@@ -318806,20 +319269,20 @@
     [
      "2026-12-02",
      998.61,
-     1013.6995,
+     1013.73,
      987.0
+    ],
+    [
+     "2026-12-03",
+     1001.37,
+     1002.0867,
+     985.01
     ]
    ]
   },
   "RIOT|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 51,
+   "tage": 52,
    "daten": [
-    [
-     "2025-11-19",
-     13.35,
-     14.455,
-     13.035
-    ],
     [
      "2025-11-20",
      12.78,
@@ -320373,18 +320836,18 @@
      20.71,
      20.905,
      19.5
+    ],
+    [
+     "2026-12-03",
+     20.41,
+     21.065,
+     19.9
     ]
    ]
   },
   "RIOT|Rectangle Top": {
-   "tage": 51,
+   "tage": 52,
    "daten": [
-    [
-     "2025-11-19",
-     13.35,
-     14.455,
-     13.035
-    ],
     [
      "2025-11-20",
      12.78,
@@ -321938,18 +322401,18 @@
      20.71,
      20.905,
      19.5
+    ],
+    [
+     "2026-12-03",
+     20.41,
+     21.065,
+     19.9
     ]
    ]
   },
   "RSG|INS-2026-09-16": {
-   "tage": 54,
+   "tage": 55,
    "daten": [
-    [
-     "2025-11-19",
-     217.47,
-     217.82,
-     213.59
-    ],
     [
      "2025-11-20",
      218.43,
@@ -323503,18 +323966,18 @@
      248.78,
      251.17,
      248.1
+    ],
+    [
+     "2026-12-03",
+     247.2,
+     248.805,
+     245.03
     ]
    ]
   },
   "RVTY|Cup & Handle (Wochenbasis)": {
-   "tage": 33,
+   "tage": 34,
    "daten": [
-    [
-     "2025-11-19",
-     92.25,
-     93.42,
-     91.73
-    ],
     [
      "2025-11-20",
      94.02,
@@ -325067,19 +325530,19 @@
      "2026-12-02",
      156.67,
      158.22,
-     152.915
+     152.05
+    ],
+    [
+     "2026-12-03",
+     155.86,
+     157.84,
+     154.62
     ]
    ]
   },
   "SAIL|SPRING-2026-12-02": {
-   "tage": 0,
+   "tage": 1,
    "daten": [
-    [
-     "2025-11-19",
-     18.48,
-     19.06,
-     18.46
-    ],
     [
      "2025-11-20",
      17.61,
@@ -326632,19 +327095,19 @@
      "2026-12-02",
      23.34,
      23.54,
-     22.2681
+     22.26
+    ],
+    [
+     "2026-12-03",
+     27.46,
+     27.86,
+     24.53
     ]
    ]
   },
   "SANM|EMA Crossback": {
-   "tage": 49,
+   "tage": 50,
    "daten": [
-    [
-     "2025-11-19",
-     155.6,
-     164.53,
-     155.35
-    ],
     [
      "2025-11-20",
      144.45,
@@ -328198,18 +328661,18 @@
      163.34,
      165.29,
      160.24
+    ],
+    [
+     "2026-12-03",
+     165.65,
+     171.97,
+     163.62
     ]
    ]
   },
   "SANM|Rectangle Top": {
-   "tage": 49,
+   "tage": 50,
    "daten": [
-    [
-     "2025-11-19",
-     155.6,
-     164.53,
-     155.35
-    ],
     [
      "2025-11-20",
      144.45,
@@ -329763,18 +330226,18 @@
      163.34,
      165.29,
      160.24
+    ],
+    [
+     "2026-12-03",
+     165.65,
+     171.97,
+     163.62
     ]
    ]
   },
   "SANM|SPRING-2026-09-24": {
-   "tage": 48,
+   "tage": 49,
    "daten": [
-    [
-     "2025-11-19",
-     155.6,
-     164.53,
-     155.35
-    ],
     [
      "2025-11-20",
      144.45,
@@ -331328,18 +331791,18 @@
      163.34,
      165.29,
      160.24
+    ],
+    [
+     "2026-12-03",
+     165.65,
+     171.97,
+     163.62
     ]
    ]
   },
   "SCCO|1": {
-   "tage": 63,
+   "tage": 64,
    "daten": [
-    [
-     "2025-11-19",
-     120.4882,
-     122.7081,
-     119.4119
-    ],
     [
      "2025-11-20",
      115.3373,
@@ -332893,18 +333356,18 @@
      150.63,
      151.91,
      148.5
+    ],
+    [
+     "2026-12-03",
+     152.32,
+     155.49,
+     151.12
     ]
    ]
   },
   "SCCO|Fallback: MA50-Rückeroberung": {
-   "tage": 54,
+   "tage": 55,
    "daten": [
-    [
-     "2025-11-19",
-     120.4882,
-     122.7081,
-     119.4119
-    ],
     [
      "2025-11-20",
      115.3373,
@@ -334458,18 +334921,18 @@
      150.63,
      151.91,
      148.5
+    ],
+    [
+     "2026-12-03",
+     152.32,
+     155.49,
+     151.12
     ]
    ]
   },
   "SEB|1": {
-   "tage": 58,
+   "tage": 59,
    "daten": [
-    [
-     "2025-11-19",
-     4173.75,
-     4219.2998,
-     4074.0
-    ],
     [
      "2025-11-20",
      4184.2998,
@@ -336021,20 +336484,20 @@
     [
      "2026-12-02",
      3652.8201,
-     3717.5176,
+     3717.52,
      3646.6799
+    ],
+    [
+     "2026-12-03",
+     3633.6399,
+     3664.01,
+     3600.55
     ]
    ]
   },
   "SEI|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 51,
+   "tage": 52,
    "daten": [
-    [
-     "2025-11-19",
-     44.5,
-     45.87,
-     42.705
-    ],
     [
      "2025-11-20",
      41.23,
@@ -337586,20 +338049,20 @@
     [
      "2026-12-02",
      74.27,
-     75.5599,
-     69.2801
+     75.56,
+     69.28
+    ],
+    [
+     "2026-12-03",
+     74.71,
+     76.5,
+     73.51
     ]
    ]
   },
   "SEI|SPRING-2026-09-14": {
-   "tage": 56,
+   "tage": 57,
    "daten": [
-    [
-     "2025-11-19",
-     44.5,
-     45.87,
-     42.705
-    ],
     [
      "2025-11-20",
      41.23,
@@ -339151,20 +339614,20 @@
     [
      "2026-12-02",
      74.27,
-     75.5599,
-     69.2801
+     75.56,
+     69.28
+    ],
+    [
+     "2026-12-03",
+     74.71,
+     76.5,
+     73.51
     ]
    ]
   },
   "SENEA|Fallback: MA50-Rückeroberung": {
-   "tage": 46,
+   "tage": 47,
    "daten": [
-    [
-     "2025-11-19",
-     24.336,
-     25.1,
-     23.874
-    ],
     [
      "2025-11-20",
      24.024,
@@ -340717,19 +341180,19 @@
      "2026-12-02",
      35.98,
      36.24,
-     35.42
+     35.35
+    ],
+    [
+     "2026-12-03",
+     35.98,
+     36.09,
+     35.34
     ]
    ]
   },
   "SITM|EMA Crossback": {
-   "tage": 47,
+   "tage": 48,
    "daten": [
-    [
-     "2025-11-19",
-     270.3,
-     278.0,
-     255.97
-    ],
     [
      "2025-11-20",
      252.76,
@@ -342283,18 +342746,18 @@
      452.8,
      457.59,
      440.67
+    ],
+    [
+     "2026-12-03",
+     472.5,
+     482.673,
+     453.74
     ]
    ]
   },
   "SITM|Fallback: MA50-Pullback": {
-   "tage": 52,
+   "tage": 53,
    "daten": [
-    [
-     "2025-11-19",
-     270.3,
-     278.0,
-     255.97
-    ],
     [
      "2025-11-20",
      252.76,
@@ -343848,18 +344311,18 @@
      452.8,
      457.59,
      440.67
+    ],
+    [
+     "2026-12-03",
+     472.5,
+     482.673,
+     453.74
     ]
    ]
   },
   "SITM|Fallback: MA50-Rückeroberung": {
-   "tage": 53,
+   "tage": 54,
    "daten": [
-    [
-     "2025-11-19",
-     270.3,
-     278.0,
-     255.97
-    ],
     [
      "2025-11-20",
      252.76,
@@ -345413,18 +345876,18 @@
      452.8,
      457.59,
      440.67
+    ],
+    [
+     "2026-12-03",
+     472.5,
+     482.673,
+     453.74
     ]
    ]
   },
   "SLAB|Fallback: MA50-Pullback": {
-   "tage": 33,
+   "tage": 34,
    "daten": [
-    [
-     "2025-11-19",
-     117.99,
-     119.31,
-     116.64
-    ],
     [
      "2025-11-20",
      116.08,
@@ -346977,19 +347440,19 @@
      "2026-12-02",
      222.3,
      223.05,
-     222.13
+     222.1
+    ],
+    [
+     "2026-12-03",
+     222.43,
+     222.705,
+     222.07
     ]
    ]
   },
   "SLBT|INS-2026-10-02": {
-   "tage": 42,
+   "tage": 43,
    "daten": [
-    [
-     "2025-11-19",
-     10.45,
-     10.45,
-     10.45
-    ],
     [
      "2025-11-20",
      10.49,
@@ -348542,19 +349005,19 @@
      "2026-12-02",
      0.55,
      0.55,
-     0.4412
+     0.441
+    ],
+    [
+     "2026-12-03",
+     0.464,
+     0.5492,
+     0.4651
     ]
    ]
   },
   "SLS|SPRING-2026-11-27": {
-   "tage": 3,
+   "tage": 4,
    "daten": [
-    [
-     "2025-11-19",
-     1.52,
-     1.63,
-     1.52
-    ],
     [
      "2025-11-20",
      1.46,
@@ -350106,20 +350569,20 @@
     [
      "2026-12-02",
      16.67,
-     16.945,
+     16.95,
      15.8
+    ],
+    [
+     "2026-12-03",
+     17.66,
+     18.36,
+     16.0
     ]
    ]
   },
   "SMMT|1": {
-   "tage": 59,
+   "tage": 60,
    "daten": [
-    [
-     "2025-11-19",
-     16.56,
-     17.02,
-     16.32
-    ],
     [
      "2025-11-20",
      16.45,
@@ -351671,20 +352134,20 @@
     [
      "2026-12-02",
      27.69,
-     27.83,
-     24.0808
+     27.85,
+     24.081
+    ],
+    [
+     "2026-12-03",
+     28.32,
+     28.77,
+     26.1
     ]
    ]
   },
   "SNPS|EMA Crossback": {
-   "tage": 44,
+   "tage": 45,
    "daten": [
-    [
-     "2025-11-19",
-     386.3,
-     400.6,
-     381.49
-    ],
     [
      "2025-11-20",
      385.6,
@@ -353236,20 +353699,20 @@
     [
      "2026-12-02",
      427.35,
-     432.605,
+     432.61,
      419.29
+    ],
+    [
+     "2026-12-03",
+     425.95,
+     433.8,
+     422.0101
     ]
    ]
   },
   "SNPS|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 41,
+   "tage": 42,
    "daten": [
-    [
-     "2025-11-19",
-     386.3,
-     400.6,
-     381.49
-    ],
     [
      "2025-11-20",
      385.6,
@@ -354801,20 +355264,20 @@
     [
      "2026-12-02",
      427.35,
-     432.605,
+     432.61,
      419.29
+    ],
+    [
+     "2026-12-03",
+     425.95,
+     433.8,
+     422.0101
     ]
    ]
   },
   "SONO|Cup & Handle (Wochenbasis)": {
-   "tage": 42,
+   "tage": 43,
    "daten": [
-    [
-     "2025-11-19",
-     16.17,
-     16.82,
-     16.14
-    ],
     [
      "2025-11-20",
      15.95,
@@ -356366,20 +356829,20 @@
     [
      "2026-12-02",
      18.92,
-     19.085,
-     18.18
+     19.09,
+     18.17
+    ],
+    [
+     "2026-12-03",
+     18.67,
+     19.335,
+     18.5855
     ]
    ]
   },
   "SPOT|EMA Crossback": {
-   "tage": 32,
+   "tage": 33,
    "daten": [
-    [
-     "2025-11-19",
-     618.53,
-     639.11,
-     617.02
-    ],
     [
      "2025-11-20",
      589.23,
@@ -357932,19 +358395,19 @@
      "2026-12-02",
      634.8,
      636.04,
-     623.5101
+     623.51
+    ],
+    [
+     "2026-12-03",
+     629.89,
+     630.63,
+     616.48
     ]
    ]
   },
   "STNG|Rectangle Top": {
-   "tage": 49,
+   "tage": 50,
    "daten": [
-    [
-     "2025-11-19",
-     61.1,
-     61.94,
-     60.27
-    ],
     [
      "2025-11-20",
      60.16,
@@ -359498,18 +359961,18 @@
      80.11,
      81.3,
      79.96
+    ],
+    [
+     "2026-12-03",
+     77.02,
+     79.35,
+     76.6725
     ]
    ]
   },
   "SUN|1": {
-   "tage": 59,
+   "tage": 60,
    "daten": [
-    [
-     "2025-11-19",
-     54.51,
-     55.47,
-     53.84
-    ],
     [
      "2025-11-20",
      54.6,
@@ -361061,20 +361524,20 @@
     [
      "2026-12-02",
      65.74,
-     66.202,
+     66.2,
      65.33
+    ],
+    [
+     "2026-12-03",
+     64.78,
+     65.67,
+     64.4
     ]
    ]
   },
   "SU|2": {
-   "tage": 65,
+   "tage": 66,
    "daten": [
-    [
-     "2025-11-19",
-     44.98,
-     45.04,
-     44.27
-    ],
     [
      "2025-11-20",
      44.67,
@@ -362626,20 +363089,20 @@
     [
      "2026-12-02",
      68.08,
-     68.225,
-     67.45
+     68.23,
+     67.44
+    ],
+    [
+     "2026-12-03",
+     67.83,
+     68.425,
+     66.87
     ]
    ]
   },
   "SWKS|1": {
-   "tage": 60,
+   "tage": 61,
    "daten": [
-    [
-     "2025-11-19",
-     62.59,
-     63.44,
-     61.65
-    ],
     [
      "2025-11-20",
      60.5,
@@ -364192,19 +364655,19 @@
      "2026-12-02",
      77.3,
      83.8,
-     74.58
+     74.56
+    ],
+    [
+     "2026-12-03",
+     81.94,
+     82.41,
+     76.32
     ]
    ]
   },
   "SWKS|Cup & Handle (Wochenbasis)": {
-   "tage": 57,
+   "tage": 58,
    "daten": [
-    [
-     "2025-11-19",
-     62.59,
-     63.44,
-     61.65
-    ],
     [
      "2025-11-20",
      60.5,
@@ -365757,19 +366220,19 @@
      "2026-12-02",
      77.3,
      83.8,
-     74.58
+     74.56
+    ],
+    [
+     "2026-12-03",
+     81.94,
+     82.41,
+     76.32
     ]
    ]
   },
   "TALO|Fallback: MA50-Pullback": {
-   "tage": 44,
+   "tage": 45,
    "daten": [
-    [
-     "2025-11-19",
-     10.73,
-     10.765,
-     10.15
-    ],
     [
      "2025-11-20",
      10.72,
@@ -367321,20 +367784,20 @@
     [
      "2026-12-02",
      15.44,
-     16.025,
+     16.04,
      15.41
+    ],
+    [
+     "2026-12-03",
+     14.93,
+     15.44,
+     14.91
     ]
    ]
   },
   "TBBB|1": {
-   "tage": 58,
+   "tage": 59,
    "daten": [
-    [
-     "2025-11-19",
-     30.5,
-     30.6,
-     29.26
-    ],
     [
      "2025-11-20",
      31.58,
@@ -368888,18 +369351,18 @@
      67.78,
      68.1,
      66.5
+    ],
+    [
+     "2026-12-03",
+     67.51,
+     68.12,
+     66.51
     ]
    ]
   },
   "TEM|Cup & Handle (Wochenbasis)": {
-   "tage": 47,
+   "tage": 48,
    "daten": [
-    [
-     "2025-11-19",
-     69.09,
-     69.65,
-     65.611
-    ],
     [
      "2025-11-20",
      65.69,
@@ -370453,18 +370916,18 @@
      63.14,
      64.8,
      60.69
+    ],
+    [
+     "2026-12-03",
+     64.11,
+     66.97,
+     61.86
     ]
    ]
   },
   "TEM|HTF Innen-Einstieg": {
-   "tage": 48,
+   "tage": 49,
    "daten": [
-    [
-     "2025-11-19",
-     69.09,
-     69.65,
-     65.611
-    ],
     [
      "2025-11-20",
      65.69,
@@ -372018,18 +372481,18 @@
      63.14,
      64.8,
      60.69
+    ],
+    [
+     "2026-12-03",
+     64.11,
+     66.97,
+     61.86
     ]
    ]
   },
   "TEM|High & Tight Flag": {
-   "tage": 48,
+   "tage": 49,
    "daten": [
-    [
-     "2025-11-19",
-     69.09,
-     69.65,
-     65.611
-    ],
     [
      "2025-11-20",
      65.69,
@@ -373583,18 +374046,18 @@
      63.14,
      64.8,
      60.69
+    ],
+    [
+     "2026-12-03",
+     64.11,
+     66.97,
+     61.86
     ]
    ]
   },
   "TEVA|Cup & Handle (Wochenbasis) + EMA Crossback": {
-   "tage": 55,
+   "tage": 56,
    "daten": [
-    [
-     "2025-11-19",
-     24.44,
-     24.97,
-     24.17
-    ],
     [
      "2025-11-20",
      24.28,
@@ -375147,19 +375610,19 @@
      "2026-12-02",
      40.05,
      40.53,
-     39.01
+     39.0
+    ],
+    [
+     "2026-12-03",
+     39.72,
+     41.08,
+     39.53
     ]
    ]
   },
   "TEVA|Fallback: 52W-Hoch-Breakout": {
-   "tage": 53,
+   "tage": 54,
    "daten": [
-    [
-     "2025-11-19",
-     24.44,
-     24.97,
-     24.17
-    ],
     [
      "2025-11-20",
      24.28,
@@ -376712,19 +377175,19 @@
      "2026-12-02",
      40.05,
      40.53,
-     39.01
+     39.0
+    ],
+    [
+     "2026-12-03",
+     39.72,
+     41.08,
+     39.53
     ]
    ]
   },
   "TNK|Cup & Handle (Wochenbasis)": {
-   "tage": 57,
+   "tage": 58,
    "daten": [
-    [
-     "2025-11-19",
-     61.89,
-     62.85,
-     61.71
-    ],
     [
      "2025-11-20",
      60.52,
@@ -378278,18 +378741,18 @@
      89.43,
      89.99,
      87.94
+    ],
+    [
+     "2026-12-03",
+     87.82,
+     89.26,
+     87.0401
     ]
    ]
   },
   "TNK|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 56,
+   "tage": 57,
    "daten": [
-    [
-     "2025-11-19",
-     61.89,
-     62.85,
-     61.71
-    ],
     [
      "2025-11-20",
      60.52,
@@ -379843,18 +380306,18 @@
      89.43,
      89.99,
      87.94
+    ],
+    [
+     "2026-12-03",
+     87.82,
+     89.26,
+     87.0401
     ]
    ]
   },
   "TNK|Fallback: 52W-Hoch-Breakout": {
-   "tage": 56,
+   "tage": 57,
    "daten": [
-    [
-     "2025-11-19",
-     61.89,
-     62.85,
-     61.71
-    ],
     [
      "2025-11-20",
      60.52,
@@ -381408,18 +381871,18 @@
      89.43,
      89.99,
      87.94
+    ],
+    [
+     "2026-12-03",
+     87.82,
+     89.26,
+     87.0401
     ]
    ]
   },
   "TPC|Fallback: MA50-Rückeroberung": {
-   "tage": 53,
+   "tage": 54,
    "daten": [
-    [
-     "2025-11-19",
-     60.11,
-     62.0,
-     60.1
-    ],
     [
      "2025-11-20",
      59.75,
@@ -382971,20 +383434,20 @@
     [
      "2026-12-02",
      98.22,
-     99.995,
-     97.625
+     100.0,
+     97.63
+    ],
+    [
+     "2026-12-03",
+     97.9,
+     99.77,
+     95.6405
     ]
    ]
   },
   "TRMD|Cup & Handle (Wochenbasis)": {
-   "tage": 54,
+   "tage": 55,
    "daten": [
-    [
-     "2025-11-19",
-     22.88,
-     23.49,
-     22.81
-    ],
     [
      "2025-11-20",
      21.97,
@@ -384538,18 +385001,18 @@
      35.5,
      36.04,
      35.28
+    ],
+    [
+     "2026-12-03",
+     35.1,
+     35.73,
+     34.76
     ]
    ]
   },
   "TRMD|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 41,
+   "tage": 42,
    "daten": [
-    [
-     "2025-11-19",
-     22.88,
-     23.49,
-     22.81
-    ],
     [
      "2025-11-20",
      21.97,
@@ -386103,18 +386566,18 @@
      35.5,
      36.04,
      35.28
+    ],
+    [
+     "2026-12-03",
+     35.1,
+     35.73,
+     34.76
     ]
    ]
   },
   "TRMD|Fallback: 52W-Hoch-Breakout": {
-   "tage": 41,
+   "tage": 42,
    "daten": [
-    [
-     "2025-11-19",
-     22.88,
-     23.49,
-     22.81
-    ],
     [
      "2025-11-20",
      21.97,
@@ -387668,18 +388131,18 @@
      35.5,
      36.04,
      35.28
+    ],
+    [
+     "2026-12-03",
+     35.1,
+     35.73,
+     34.76
     ]
    ]
   },
   "TSAT|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 53,
+   "tage": 54,
    "daten": [
-    [
-     "2025-11-19",
-     24.95,
-     25.45,
-     24.59
-    ],
     [
      "2025-11-20",
      23.58,
@@ -389230,21 +389693,21 @@
     ],
     [
      "2026-12-02",
-     47.195,
+     47.2,
      48.6,
      46.09
+    ],
+    [
+     "2026-12-03",
+     45.49,
+     48.11,
+     45.46
     ]
    ]
   },
   "TSEM|Fallback: MA50-Rückeroberung": {
-   "tage": 47,
+   "tage": 48,
    "daten": [
-    [
-     "2025-11-19",
-     98.53,
-     100.4,
-     96.26
-    ],
     [
      "2025-11-20",
      91.61,
@@ -390798,18 +391261,18 @@
      141.4,
      145.68,
      136.6
+    ],
+    [
+     "2026-12-03",
+     145.12,
+     148.47,
+     139.37
     ]
    ]
   },
   "TWLO|1": {
-   "tage": 65,
+   "tage": 66,
    "daten": [
-    [
-     "2025-11-19",
-     120.15,
-     123.155,
-     118.74
-    ],
     [
      "2025-11-20",
      118.88,
@@ -392363,18 +392826,18 @@
      194.1,
      194.78,
      188.52
+    ],
+    [
+     "2026-12-03",
+     192.28,
+     195.75,
+     190.03
     ]
    ]
   },
   "TWLO|Cup & Handle (Wochenbasis)": {
-   "tage": 50,
+   "tage": 51,
    "daten": [
-    [
-     "2025-11-19",
-     120.15,
-     123.155,
-     118.74
-    ],
     [
      "2025-11-20",
      118.88,
@@ -393928,18 +394391,18 @@
      194.1,
      194.78,
      188.52
+    ],
+    [
+     "2026-12-03",
+     192.28,
+     195.75,
+     190.03
     ]
    ]
   },
   "TWLO|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 51,
+   "tage": 52,
    "daten": [
-    [
-     "2025-11-19",
-     120.15,
-     123.155,
-     118.74
-    ],
     [
      "2025-11-20",
      118.88,
@@ -395493,18 +395956,18 @@
      194.1,
      194.78,
      188.52
+    ],
+    [
+     "2026-12-03",
+     192.28,
+     195.75,
+     190.03
     ]
    ]
   },
   "VCYT|Fallback: MA50-Rückeroberung": {
-   "tage": 46,
+   "tage": 47,
    "daten": [
-    [
-     "2025-11-19",
-     39.93,
-     40.99,
-     38.5
-    ],
     [
      "2025-11-20",
      40.85,
@@ -397058,18 +397521,18 @@
      30.73,
      30.88,
      28.7
+    ],
+    [
+     "2026-12-03",
+     30.65,
+     31.31,
+     30.37
     ]
    ]
   },
   "VECO|EMA Crossback": {
-   "tage": 45,
+   "tage": 46,
    "daten": [
-    [
-     "2025-11-19",
-     27.52,
-     28.0,
-     27.39
-    ],
     [
      "2025-11-20",
      26.39,
@@ -398622,19 +399085,19 @@
      "2026-12-02",
      39.42,
      40.91,
-     39.19
+     39.17
+    ],
+    [
+     "2026-12-03",
+     41.37,
+     41.9,
+     39.43
     ]
    ]
   },
   "VIAV|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 46,
+   "tage": 47,
    "daten": [
-    [
-     "2025-11-19",
-     16.14,
-     16.84,
-     16.11
-    ],
     [
      "2025-11-20",
      15.92,
@@ -400187,19 +400650,19 @@
      "2026-12-02",
      32.04,
      32.56,
-     30.9501
+     30.95
+    ],
+    [
+     "2026-12-03",
+     33.02,
+     34.49,
+     32.53
     ]
    ]
   },
   "VIA|Fallback: 20-Tage-Hoch (Pivot)": {
-   "tage": 36,
+   "tage": 37,
    "daten": [
-    [
-     "2025-11-19",
-     36.3,
-     38.175,
-     35.05
-    ],
     [
      "2025-11-20",
      37.0,
@@ -401753,18 +402216,18 @@
      47.66,
      48.14,
      46.39
+    ],
+    [
+     "2026-12-03",
+     47.0,
+     48.37,
+     46.89
     ]
    ]
   },
   "VICR|Fallback: MA50-Rückeroberung": {
-   "tage": 53,
+   "tage": 54,
    "daten": [
-    [
-     "2025-11-19",
-     85.07,
-     88.76,
-     84.42
-    ],
     [
      "2025-11-20",
      83.28,
@@ -403318,18 +403781,18 @@
      151.78,
      154.98,
      139.64
+    ],
+    [
+     "2026-12-03",
+     156.99,
+     163.7826,
+     152.0
     ]
    ]
   },
   "VIST|1": {
-   "tage": 60,
+   "tage": 61,
    "daten": [
-    [
-     "2025-11-19",
-     51.08,
-     51.15,
-     48.68
-    ],
     [
      "2025-11-20",
      49.92,
@@ -404881,20 +405344,20 @@
     [
      "2026-12-02",
      53.24,
-     53.995,
+     54.06,
      52.69
+    ],
+    [
+     "2026-12-03",
+     50.95,
+     52.4,
+     50.865
     ]
    ]
   },
   "VLO|1": {
-   "tage": 65,
+   "tage": 66,
    "daten": [
-    [
-     "2025-11-19",
-     180.33,
-     181.16,
-     175.68
-    ],
     [
      "2025-11-20",
      170.82,
@@ -406446,20 +406909,20 @@
     [
      "2026-12-02",
      356.72,
-     359.87,
+     359.89,
      348.77
+    ],
+    [
+     "2026-12-03",
+     356.86,
+     361.605,
+     350.51
     ]
    ]
   },
   "VNOM|1": {
-   "tage": 65,
+   "tage": 66,
    "daten": [
-    [
-     "2025-11-19",
-     36.4,
-     36.53,
-     35.42
-    ],
     [
      "2025-11-20",
      35.84,
@@ -408011,20 +408474,20 @@
     [
      "2026-12-02",
      43.07,
-     43.715,
+     43.72,
      43.05
+    ],
+    [
+     "2026-12-03",
+     42.29,
+     43.075,
+     42.13
     ]
    ]
   },
   "VOYA|2": {
-   "tage": 60,
+   "tage": 61,
    "daten": [
-    [
-     "2025-11-19",
-     69.28,
-     70.37,
-     68.29
-    ],
     [
      "2025-11-20",
      68.09,
@@ -409576,20 +410039,20 @@
     [
      "2026-12-02",
      100.67,
-     101.065,
-     99.9934
+     101.12,
+     99.99
+    ],
+    [
+     "2026-12-03",
+     99.36,
+     99.78,
+     98.27
     ]
    ]
   },
   "VRNS|Pocket Pivot": {
-   "tage": 32,
+   "tage": 33,
    "daten": [
-    [
-     "2025-11-19",
-     32.14,
-     32.93,
-     32.0
-    ],
     [
      "2025-11-20",
      31.39,
@@ -411143,18 +411606,18 @@
      49.19,
      49.51,
      49.19
+    ],
+    [
+     "2026-12-03",
+     50.02,
+     50.03,
+     49.35
     ]
    ]
   },
   "VRNS|Rectangle Top": {
-   "tage": 32,
+   "tage": 33,
    "daten": [
-    [
-     "2025-11-19",
-     32.14,
-     32.93,
-     32.0
-    ],
     [
      "2025-11-20",
      31.39,
@@ -412708,18 +413171,18 @@
      49.19,
      49.51,
      49.19
+    ],
+    [
+     "2026-12-03",
+     50.02,
+     50.03,
+     49.35
     ]
    ]
   },
   "VSH|SPRING-2026-10-08": {
-   "tage": 38,
+   "tage": 39,
    "daten": [
-    [
-     "2025-11-19",
-     12.3,
-     12.68,
-     12.24
-    ],
     [
      "2025-11-20",
      11.82,
@@ -414271,20 +414734,20 @@
     [
      "2026-12-02",
      25.27,
-     26.165,
+     26.17,
      25.06
+    ],
+    [
+     "2026-12-03",
+     26.07,
+     26.41,
+     25.4
     ]
    ]
   },
   "WSFS|1": {
-   "tage": 60,
+   "tage": 61,
    "daten": [
-    [
-     "2025-11-19",
-     54.04,
-     54.18,
-     53.05
-    ],
     [
      "2025-11-20",
      54.05,
@@ -415836,20 +416299,20 @@
     [
      "2026-12-02",
      75.01,
-     78.105,
-     75.0
+     78.11,
+     74.99
+    ],
+    [
+     "2026-12-03",
+     73.18,
+     73.96,
+     72.45
     ]
    ]
   },
   "WSFS|Rectangle Top": {
-   "tage": 57,
+   "tage": 58,
    "daten": [
-    [
-     "2025-11-19",
-     54.04,
-     54.18,
-     53.05
-    ],
     [
      "2025-11-20",
      54.05,
@@ -417401,20 +417864,20 @@
     [
      "2026-12-02",
      75.01,
-     78.105,
-     75.0
+     78.11,
+     74.99
+    ],
+    [
+     "2026-12-03",
+     73.18,
+     73.96,
+     72.45
     ]
    ]
   },
   "WTTR|1": {
-   "tage": 60,
+   "tage": 61,
    "daten": [
-    [
-     "2025-11-19",
-     9.69,
-     9.805,
-     9.472
-    ],
     [
      "2025-11-20",
      9.4,
@@ -418967,19 +419430,19 @@
      "2026-12-02",
      17.76,
      18.0,
-     17.24
+     17.2
+    ],
+    [
+     "2026-12-03",
+     16.98,
+     17.8,
+     16.945
     ]
    ]
   },
   "WTTR|2": {
-   "tage": 59,
+   "tage": 60,
    "daten": [
-    [
-     "2025-11-19",
-     9.69,
-     9.805,
-     9.472
-    ],
     [
      "2025-11-20",
      9.4,
@@ -420532,19 +420995,19 @@
      "2026-12-02",
      17.76,
      18.0,
-     17.24
+     17.2
+    ],
+    [
+     "2026-12-03",
+     16.98,
+     17.8,
+     16.945
     ]
    ]
   },
   "XMTR|SPRING-2026-11-26": {
-   "tage": 4,
+   "tage": 5,
    "daten": [
-    [
-     "2025-11-19",
-     60.36,
-     60.93,
-     57.698
-    ],
     [
      "2025-11-20",
      55.39,
@@ -422098,18 +422561,18 @@
      115.91,
      117.85,
      114.05
+    ],
+    [
+     "2026-12-03",
+     114.22,
+     117.85,
+     111.16
     ]
    ]
   },
   "YPF|1": {
-   "tage": 62,
+   "tage": 63,
    "daten": [
-    [
-     "2025-11-19",
-     38.67,
-     39.12,
-     38.19
-    ],
     [
      "2025-11-20",
      37.01,
@@ -423663,18 +424126,18 @@
      34.12,
      35.5,
      34.11
+    ],
+    [
+     "2026-12-03",
+     32.48,
+     33.5949,
+     32.36
     ]
    ]
   },
   "ZIM|Cup & Handle (Wochenbasis)": {
-   "tage": 50,
+   "tage": 51,
    "daten": [
-    [
-     "2025-11-19",
-     16.75,
-     17.255,
-     16.41
-    ],
     [
      "2025-11-20",
      16.75,
@@ -425226,20 +425689,20 @@
     [
      "2026-12-02",
      30.97,
-     31.0,
+     31.02,
      30.41
+    ],
+    [
+     "2026-12-03",
+     30.8,
+     30.87,
+     30.54
     ]
    ]
   },
   "ZIM|Fallback: 52W-Hoch-Breakout": {
-   "tage": 50,
+   "tage": 51,
    "daten": [
-    [
-     "2025-11-19",
-     16.75,
-     17.255,
-     16.41
-    ],
     [
      "2025-11-20",
      16.75,
@@ -426791,8 +427254,14 @@
     [
      "2026-12-02",
      30.97,
-     31.0,
+     31.02,
      30.41
+    ],
+    [
+     "2026-12-03",
+     30.8,
+     30.87,
+     30.54
     ]
    ]
   }
