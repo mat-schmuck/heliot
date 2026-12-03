@@ -1,22 +1,11 @@
 {
- "stand": "2026-12-02",
+ "stand": "2026-12-03",
  "funde": [
-  {
-   "ticker": "ANAB",
-   "status": "pfad_a",
-   "marktkap": 1539708800.0,
-   "stichtag": "2026-12-02",
-   "zeilen": [
-    "ANAB; Großkauf; Marktwert 1,5 Mrd $",
-    "Größter Einzelkauf 6,4 Mio $ am 18.11.; EcoR1 Capital, LLC, Direktor"
-   ],
-   "kennung": "ANAB|pfad_a|1"
-  },
   {
    "ticker": "BORR",
    "status": "pfad_a",
-   "marktkap": 1368383744.0,
-   "stichtag": "2026-12-02",
+   "marktkap": 1384890496.0,
+   "stichtag": "2026-12-03",
    "zeilen": [
     "BORR; Großkauf; Marktwert 1,4 Mrd $",
     "Größter Einzelkauf 30,5 Mio $ am 20.11.; Troim Tor Olav, Direktor"
@@ -26,10 +15,10 @@
   {
    "ticker": "COHR",
    "status": "pfad_a",
-   "marktkap": 50701103104.0,
-   "stichtag": "2026-12-02",
+   "marktkap": 53197570048.0,
+   "stichtag": "2026-12-03",
    "zeilen": [
-    "COHR; Großkauf; Marktwert 50,7 Mrd $",
+    "COHR; Großkauf; Marktwert 53,2 Mrd $",
     "Größter Einzelkauf 5,3 Mio $ am 20.11.; PAGLIUCA STEPHEN G, Direktor"
    ],
    "kennung": "COHR|pfad_a|1"
@@ -37,8 +26,8 @@
   {
    "ticker": "DXYZ",
    "status": "pfad_a",
-   "marktkap": 1230512384.0,
-   "stichtag": "2026-12-02",
+   "marktkap": 1248860544.0,
+   "stichtag": "2026-12-03",
    "zeilen": [
     "DXYZ; Großkauf; Marktwert 1,2 Mrd $",
     "Größter Einzelkauf 5,1 Mio $ am 24.11.; Saba Capital Management, L.P., Insider"
@@ -48,10 +37,10 @@
   {
    "ticker": "ET",
    "status": "pfad_a",
-   "marktkap": 68230643712.0,
-   "stichtag": "2026-12-02",
+   "marktkap": 67455684608.0,
+   "stichtag": "2026-12-03",
    "zeilen": [
-    "ET; Großkauf; Marktwert 68,2 Mrd $",
+    "ET; Großkauf; Marktwert 67,5 Mrd $",
     "Größter Einzelkauf 11,4 Mio $ am 27.11.; WARREN KELCY L, Direktor"
    ],
    "kennung": "ET|pfad_a|1"
@@ -59,10 +48,10 @@
   {
    "ticker": "GOLD",
    "status": "pfad_a",
-   "marktkap": 1108270720.0,
-   "stichtag": "2026-12-02",
+   "marktkap": 1158421376.0,
+   "stichtag": "2026-12-03",
    "zeilen": [
-    "GOLD; Großkauf; Marktwert 1,1 Mrd $",
+    "GOLD; Großkauf; Marktwert 1,2 Mrd $",
     "Größter Einzelkauf 5,7 Mio $ am 23.11.; Tether Global Investments Fund, S.I.C.A.F., S.A., Insider"
    ],
    "kennung": "GOLD|pfad_a|1"
@@ -70,10 +59,10 @@
   {
    "ticker": "HOOD",
    "status": "pfad_a",
-   "marktkap": 67644907520.0,
-   "stichtag": "2026-12-02",
+   "marktkap": 65562787840.0,
+   "stichtag": "2026-12-03",
    "zeilen": [
-    "HOOD; Großkauf; Marktwert 67,6 Mrd $",
+    "HOOD; Großkauf; Marktwert 65,6 Mrd $",
     "Größter Einzelkauf 14,7 Mio $ am 25.11.; Malka Meyer, Direktor"
    ],
    "kennung": "HOOD|pfad_a|1"
@@ -81,35 +70,46 @@
   {
    "ticker": "KYMR",
    "status": "pfad_a",
-   "marktkap": 16830830592.0,
-   "stichtag": "2026-12-02",
+   "marktkap": 17918124032.0,
+   "stichtag": "2026-12-03",
    "zeilen": [
-    "KYMR; Großkauf; Marktwert 16,8 Mrd $",
+    "KYMR; Großkauf; Marktwert 17,9 Mrd $",
     "Größter Einzelkauf 425,6 Mio $ am 25.11.; BAKER BROS. ADVISORS LP, Direktor"
    ],
    "kennung": "KYMR|pfad_a|1"
   },
   {
+   "ticker": "LRN",
+   "status": "pfad_a",
+   "marktkap": 3343724544.0,
+   "stichtag": "2026-12-03",
+   "zeilen": [
+    "LRN; Großkauf; Marktwert 3,3 Mrd $",
+    "Größter Einzelkauf 5,1 Mio $ am 30.11.; Haggart Dylan G., Direktor"
+   ],
+   "kennung": "LRN|pfad_a|1"
+  },
+  {
    "ticker": "PAM",
    "status": "pfad_b",
-   "marktkap": 3362028544.0,
-   "stichtag": "2026-12-02",
+   "marktkap": 3333618432.0,
+   "stichtag": "2026-12-03",
    "zeilen": [
-    "PAM; Insider-Cluster; Marktwert 3,4 Mrd $",
+    "PAM; Insider-Cluster; Marktwert 3,3 Mrd $",
     "3 Insider über der Schwelle von 250 Tsd $:",
-    "  Mindlin Marcos Marcelo, Direktor; 7,3 Mio $",
-    "  Mariani Gustavo, Vicepresident; 2,0 Mio $",
-    "  Mindlin Damian Miguel, Vicepresident; 2,0 Mio $"
+    "  Mindlin Marcos Marcelo, Direktor; 5,0 Mio $",
+    "  Mariani Gustavo, Vicepresident; 1,2 Mio $",
+    "  Mindlin Damian Miguel, Vicepresident; 1,2 Mio $"
    ],
    "kennung": "PAM|pfad_b|3"
   },
   {
    "ticker": "PLTR",
    "status": "pfad_a",
-   "marktkap": 436094992384.0,
-   "stichtag": "2026-12-02",
+   "marktkap": 441552502784.0,
+   "stichtag": "2026-12-03",
    "zeilen": [
-    "PLTR; Großkauf; Marktwert 436,1 Mrd $",
+    "PLTR; Großkauf; Marktwert 441,6 Mrd $",
     "Größter Einzelkauf 49,1 Mio $ am 20.11.; THIEL PETER, Direktor"
    ],
    "kennung": "PLTR|pfad_a|1"
