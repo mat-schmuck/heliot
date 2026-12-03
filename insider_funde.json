@@ -4,7 +4,7 @@
   {
    "ticker": "BORR",
    "status": "pfad_a",
-   "marktkap": 1384890496.0,
+   "marktkap": 1404941056.0,
    "stichtag": "2026-12-03",
    "zeilen": [
     "BORR; Großkauf; Marktwert 1,4 Mrd $",
@@ -15,10 +15,10 @@
   {
    "ticker": "COHR",
    "status": "pfad_a",
-   "marktkap": 53197570048.0,
+   "marktkap": 53339127808.0,
    "stichtag": "2026-12-03",
    "zeilen": [
-    "COHR; Großkauf; Marktwert 53,2 Mrd $",
+    "COHR; Großkauf; Marktwert 53,3 Mrd $",
     "Größter Einzelkauf 5,3 Mio $ am 20.11.; PAGLIUCA STEPHEN G, Direktor"
    ],
    "kennung": "COHR|pfad_a|1"
@@ -26,7 +26,7 @@
   {
    "ticker": "DXYZ",
    "status": "pfad_a",
-   "marktkap": 1248860544.0,
+   "marktkap": 1249813632.0,
    "stichtag": "2026-12-03",
    "zeilen": [
     "DXYZ; Großkauf; Marktwert 1,2 Mrd $",
@@ -37,10 +37,10 @@
   {
    "ticker": "ET",
    "status": "pfad_a",
-   "marktkap": 67455684608.0,
+   "marktkap": 66870169600.0,
    "stichtag": "2026-12-03",
    "zeilen": [
-    "ET; Großkauf; Marktwert 67,5 Mrd $",
+    "ET; Großkauf; Marktwert 66,9 Mrd $",
     "Größter Einzelkauf 11,4 Mio $ am 27.11.; WARREN KELCY L, Direktor"
    ],
    "kennung": "ET|pfad_a|1"
@@ -48,7 +48,7 @@
   {
    "ticker": "GOLD",
    "status": "pfad_a",
-   "marktkap": 1158421376.0,
+   "marktkap": 1186849920.0,
    "stichtag": "2026-12-03",
    "zeilen": [
     "GOLD; Großkauf; Marktwert 1,2 Mrd $",
@@ -59,10 +59,10 @@
   {
    "ticker": "HOOD",
    "status": "pfad_a",
-   "marktkap": 65562787840.0,
+   "marktkap": 66204114944.0,
    "stichtag": "2026-12-03",
    "zeilen": [
-    "HOOD; Großkauf; Marktwert 65,6 Mrd $",
+    "HOOD; Großkauf; Marktwert 66,2 Mrd $",
     "Größter Einzelkauf 14,7 Mio $ am 25.11.; Malka Meyer, Direktor"
    ],
    "kennung": "HOOD|pfad_a|1"
@@ -70,7 +70,7 @@
   {
    "ticker": "KYMR",
    "status": "pfad_a",
-   "marktkap": 17918124032.0,
+   "marktkap": 17921087488.0,
    "stichtag": "2026-12-03",
    "zeilen": [
     "KYMR; Großkauf; Marktwert 17,9 Mrd $",
@@ -81,10 +81,10 @@
   {
    "ticker": "LRN",
    "status": "pfad_a",
-   "marktkap": 3343724544.0,
+   "marktkap": 3449267200.0,
    "stichtag": "2026-12-03",
    "zeilen": [
-    "LRN; Großkauf; Marktwert 3,3 Mrd $",
+    "LRN; Großkauf; Marktwert 3,4 Mrd $",
     "Größter Einzelkauf 5,1 Mio $ am 30.11.; Haggart Dylan G., Direktor"
    ],
    "kennung": "LRN|pfad_a|1"
@@ -92,7 +92,7 @@
   {
    "ticker": "PAM",
    "status": "pfad_b",
-   "marktkap": 3333618432.0,
+   "marktkap": 3299312128.0,
    "stichtag": "2026-12-03",
    "zeilen": [
     "PAM; Insider-Cluster; Marktwert 3,3 Mrd $",
@@ -106,10 +106,10 @@
   {
    "ticker": "PLTR",
    "status": "pfad_a",
-   "marktkap": 441552502784.0,
+   "marktkap": 439877861376.0,
    "stichtag": "2026-12-03",
    "zeilen": [
-    "PLTR; Großkauf; Marktwert 441,6 Mrd $",
+    "PLTR; Großkauf; Marktwert 439,9 Mrd $",
     "Größter Einzelkauf 49,1 Mio $ am 20.11.; THIEL PETER, Direktor"
    ],
    "kennung": "PLTR|pfad_a|1"
