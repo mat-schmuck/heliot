@@ -1,27 +1,20 @@
 {
- "gebaut_am": "2026-12-04 00:09 Wien",
+ "gebaut_am": "2026-12-05 00:09 Wien",
  "ohne_termin": [
   "ANL",
   "BNR",
   "BUUU",
   "GIBO",
-  "GWRE",
   "KRSA",
   "MAAS",
-  "S",
   "SAIH",
   "SDEV",
   "SVRN",
-  "TJGC",
-  "VEEV"
+  "TJGC"
  ],
- "nur_nasdaq": [
-  "GWRE",
-  "S",
-  "VEEV"
- ],
+ "nur_nasdaq": [],
  "uneinig": [
-  "FEIM"
+  "BB"
  ],
  "aktien": {
   "ABSI": {
@@ -253,8 +246,10 @@
    "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
-    "yahoo"
-   ]
+    "yahoo",
+    "nasdaq"
+   ],
+   "uneinig": "Tageszeit uneinig: Nasdaq vorboerslich, Yahoo nachboerslich"
   },
   "BDSX": {
    "datum": "2027-02-25",
@@ -495,7 +490,8 @@
    "uhrzeit": "08:00",
    "lage": "vorboerslich",
    "quellen": [
-    "yahoo"
+    "yahoo",
+    "nasdaq"
    ]
   },
   "FEIM": {
@@ -505,8 +501,7 @@
    "quellen": [
     "yahoo",
     "nasdaq"
-   ],
-   "uneinig": "Quellen uneinig: 2026-12-09 (Yahoo, hier bevorzugt) gegen 2026-12-10 (Nasdaq)"
+   ]
   },
   "FFIV": {
    "datum": "2027-01-26",
@@ -637,11 +632,11 @@
    ]
   },
   "GWRE": {
-   "datum": "2026-12-03",
-   "uhrzeit": "",
+   "datum": "2027-03-04",
+   "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
-    "nasdaq"
+    "yahoo"
    ]
   },
   "HAE": {
@@ -905,7 +900,8 @@
    "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
-    "yahoo"
+    "yahoo",
+    "nasdaq"
    ]
   },
   "MXL": {
@@ -1325,11 +1321,11 @@
    ]
   },
   "S": {
-   "datum": "2026-12-03",
-   "uhrzeit": "",
+   "datum": "2027-03-11",
+   "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
-    "nasdaq"
+    "yahoo"
    ]
   },
   "SAIL": {
@@ -1550,11 +1546,11 @@
    ]
   },
   "VEEV": {
-   "datum": "2026-12-03",
-   "uhrzeit": "",
+   "datum": "2027-03-10",
+   "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
-    "nasdaq"
+    "yahoo"
    ]
   },
   "VEON": {

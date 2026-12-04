@@ -6,7 +6,7 @@
   "zone_max": 31.520000457763672,
   "spring_low": 30.9950008392334,
   "spring_volumen": 6404700.0,
-  "tage_gewartet": 7
+  "tage_gewartet": 8
  },
  "TVTX": {
   "spring_index": 500,
@@ -15,7 +15,7 @@
   "zone_max": 53.41999816894531,
   "spring_low": 50.86000061035156,
   "spring_volumen": 1279814.0,
-  "tage_gewartet": 7
+  "tage_gewartet": 8
  },
  "KRSA": {
   "spring_index": 500,
@@ -24,7 +24,7 @@
   "zone_max": 37.26499938964844,
   "spring_low": 36.15999984741211,
   "spring_volumen": 186488.0,
-  "tage_gewartet": 7
+  "tage_gewartet": 8
  },
  "NSIT": {
   "spring_index": 500,
@@ -33,7 +33,7 @@
   "zone_max": 149.75999450683594,
   "spring_low": 144.93099975585938,
   "spring_volumen": 407758.0,
-  "tage_gewartet": 7
+  "tage_gewartet": 8
  },
  "ZS": {
   "spring_index": 500,
@@ -42,7 +42,7 @@
   "zone_max": 217.10000610351562,
   "spring_low": 214.5399932861328,
   "spring_volumen": 4631039.0,
-  "tage_gewartet": 7
+  "tage_gewartet": 8
  },
  "GEO": {
   "spring_index": 500,
@@ -51,7 +51,7 @@
   "zone_max": 29.190000534057617,
   "spring_low": 28.65999984741211,
   "spring_volumen": 1977800.0,
-  "tage_gewartet": 6
+  "tage_gewartet": 7
  },
  "ZETA": {
   "spring_index": 499,
@@ -60,16 +60,7 @@
   "zone_max": 32.810001373291016,
   "spring_low": 32.20000076293945,
   "spring_volumen": 2014086.0,
-  "tage_gewartet": 5
- },
- "TEAM": {
-  "spring_index": 500,
-  "spring_datum": "2026-12-01",
-  "zone_min": 144.32000732421875,
-  "zone_max": 144.32000732421875,
-  "spring_low": 142.10000610351562,
-  "spring_volumen": 2557091.0,
-  "tage_gewartet": 2
+  "tage_gewartet": 6
  },
  "AOUT": {
   "spring_index": 500,
@@ -78,7 +69,7 @@
   "zone_max": 17.908000946044922,
   "spring_low": 17.6299991607666,
   "spring_volumen": 147805.0,
-  "tage_gewartet": 1
+  "tage_gewartet": 2
  },
  "FTRE": {
   "spring_index": 500,
@@ -87,7 +78,7 @@
   "zone_max": 21.389999389648438,
   "spring_low": 20.829999923706055,
   "spring_volumen": 1821285.0,
-  "tage_gewartet": 1
+  "tage_gewartet": 2
  },
  "PI": {
   "spring_index": 500,
@@ -96,7 +87,7 @@
   "zone_max": 176.3000030517578,
   "spring_low": 163.88999938964844,
   "spring_volumen": 496979.0,
-  "tage_gewartet": 1
+  "tage_gewartet": 2
  },
  "RBRK": {
   "spring_index": 500,
@@ -105,7 +96,7 @@
   "zone_max": 99.75,
   "spring_low": 96.94000244140625,
   "spring_volumen": 5450956.0,
-  "tage_gewartet": 1
+  "tage_gewartet": 2
  },
  "BE": {
   "spring_index": 500,
@@ -114,7 +105,7 @@
   "zone_max": 217.84500122070312,
   "spring_low": 214.5500030517578,
   "spring_volumen": 16482151.0,
-  "tage_gewartet": 1
+  "tage_gewartet": 2
  },
  "MAAS": {
   "spring_index": 500,
@@ -123,7 +114,7 @@
   "zone_max": 10.314000129699707,
   "spring_low": 10.095000267028809,
   "spring_volumen": 196215.0,
-  "tage_gewartet": 1
+  "tage_gewartet": 2
  },
  "ABSI": {
   "spring_index": 500,
@@ -132,16 +123,7 @@
   "zone_max": 10.029999732971191,
   "spring_low": 9.70009994506836,
   "spring_volumen": 5131508.0,
-  "tage_gewartet": 1
- },
- "FEIM": {
-  "spring_index": 500,
-  "spring_datum": "2026-12-03",
-  "zone_min": 61.470001220703125,
-  "zone_max": 62.33000183105469,
-  "spring_low": 61.099998474121094,
-  "spring_volumen": 202431.0,
-  "tage_gewartet": 0
+  "tage_gewartet": 2
  },
  "PKOH": {
   "spring_index": 500,
@@ -150,6 +132,15 @@
   "zone_max": 44.41999816894531,
   "spring_low": 43.345001220703125,
   "spring_volumen": 59383.0,
+  "tage_gewartet": 1
+ },
+ "FTNT": {
+  "spring_index": 500,
+  "spring_datum": "2026-12-04",
+  "zone_min": 170.35000610351562,
+  "zone_max": 173.88999938964844,
+  "spring_low": 168.6999969482422,
+  "spring_volumen": 9513047.0,
   "tage_gewartet": 0
  }
 }

@@ -1,7 +1,15 @@
 {
- "gebaut_am": "2026-12-03T23:09:43",
- "handelstag": "2026-12-03",
+ "gebaut_am": "2026-12-04T23:10:05",
+ "handelstag": "2026-12-04",
  "geladen": 36,
  "unfertig": [],
- "treffer": []
+ "treffer": [
+  {
+   "etf": "FINX",
+   "name": "Fintech",
+   "richtung": "runter",
+   "volumen_pct": 75.9,
+   "kurs": 22.15
+  }
+ ]
 }
