@@ -1,33 +1,11 @@
 {
- "stand": "2026-12-04",
+ "stand": "2026-12-05",
  "funde": [
-  {
-   "ticker": "BORR",
-   "status": "pfad_a",
-   "marktkap": 1436182784.0,
-   "stichtag": "2026-12-04",
-   "zeilen": [
-    "BORR; Großkauf; Marktwert 1,4 Mrd $",
-    "Größter Einzelkauf 30,5 Mio $ am 20.11.; Troim Tor Olav, Direktor"
-   ],
-   "kennung": "BORR|pfad_a|1"
-  },
-  {
-   "ticker": "COHR",
-   "status": "pfad_a",
-   "marktkap": 48109125632.0,
-   "stichtag": "2026-12-04",
-   "zeilen": [
-    "COHR; Großkauf; Marktwert 48,1 Mrd $",
-    "Größter Einzelkauf 5,3 Mio $ am 20.11.; PAGLIUCA STEPHEN G, Direktor"
-   ],
-   "kennung": "COHR|pfad_a|1"
-  },
   {
    "ticker": "DXYZ",
    "status": "pfad_a",
-   "marktkap": 1222410624.0,
-   "stichtag": "2026-12-04",
+   "marktkap": 1220027776.0,
+   "stichtag": "2026-12-05",
    "zeilen": [
     "DXYZ; Großkauf; Marktwert 1,2 Mrd $",
     "Größter Einzelkauf 5,1 Mio $ am 24.11.; Saba Capital Management, L.P., Insider"
@@ -37,10 +15,10 @@
   {
    "ticker": "ET",
    "status": "pfad_a",
-   "marktkap": 66026323968.0,
-   "stichtag": "2026-12-04",
+   "marktkap": 66198532096.0,
+   "stichtag": "2026-12-05",
    "zeilen": [
-    "ET; Großkauf; Marktwert 66,0 Mrd $",
+    "ET; Großkauf; Marktwert 66,2 Mrd $",
     "Größter Einzelkauf 11,4 Mio $ am 27.11.; WARREN KELCY L, Direktor"
    ],
    "kennung": "ET|pfad_a|1"
@@ -49,7 +27,7 @@
    "ticker": "GOLD",
    "status": "pfad_a",
    "marktkap": 1202157440.0,
-   "stichtag": "2026-12-04",
+   "stichtag": "2026-12-05",
    "zeilen": [
     "GOLD; Großkauf; Marktwert 1,2 Mrd $",
     "Größter Einzelkauf 5,7 Mio $ am 23.11.; Tether Global Investments Fund, S.I.C.A.F., S.A., Insider"
@@ -60,7 +38,7 @@
    "ticker": "HOOD",
    "status": "pfad_a",
    "marktkap": 62187925504.0,
-   "stichtag": "2026-12-04",
+   "stichtag": "2026-12-05",
    "zeilen": [
     "HOOD; Großkauf; Marktwert 62,2 Mrd $",
     "Größter Einzelkauf 14,7 Mio $ am 25.11.; Malka Meyer, Direktor"
@@ -71,7 +49,7 @@
    "ticker": "KYMR",
    "status": "pfad_a",
    "marktkap": 17019452416.0,
-   "stichtag": "2026-12-04",
+   "stichtag": "2026-12-05",
    "zeilen": [
     "KYMR; Großkauf; Marktwert 17,0 Mrd $",
     "Größter Einzelkauf 425,6 Mio $ am 25.11.; BAKER BROS. ADVISORS LP, Direktor"
@@ -79,26 +57,26 @@
    "kennung": "KYMR|pfad_a|1"
   },
   {
+   "ticker": "LOMA",
+   "status": "pfad_a",
+   "marktkap": 1112118912.0,
+   "stichtag": "2026-12-05",
+   "zeilen": [
+    "LOMA; Großkauf; Marktwert 1,1 Mrd $",
+    "Größter Einzelkauf 29,0 Mio $ am 03.12.; Mindlin Marcos Marcelo, Direktor"
+   ],
+   "kennung": "LOMA|pfad_a|1"
+  },
+  {
    "ticker": "LRN",
    "status": "pfad_a",
    "marktkap": 3514443008.0,
-   "stichtag": "2026-12-04",
+   "stichtag": "2026-12-05",
    "zeilen": [
     "LRN; Großkauf; Marktwert 3,5 Mrd $",
     "Größter Einzelkauf 5,1 Mio $ am 30.11.; Haggart Dylan G., Direktor"
    ],
    "kennung": "LRN|pfad_a|1"
-  },
-  {
-   "ticker": "PLTR",
-   "status": "pfad_a",
-   "marktkap": 428697812992.0,
-   "stichtag": "2026-12-04",
-   "zeilen": [
-    "PLTR; Großkauf; Marktwert 428,7 Mrd $",
-    "Größter Einzelkauf 49,1 Mio $ am 20.11.; THIEL PETER, Direktor"
-   ],
-   "kennung": "PLTR|pfad_a|1"
   }
  ]
 }
