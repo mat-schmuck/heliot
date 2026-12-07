@@ -1,15 +1,15 @@
 {
- "gebaut_am": "2026-12-06T23:09:19",
- "handelstag": "2026-12-04",
+ "gebaut_am": "2026-12-07T23:12:27",
+ "handelstag": "2026-12-07",
  "geladen": 36,
  "unfertig": [],
  "treffer": [
   {
-   "etf": "FINX",
-   "name": "Fintech",
-   "richtung": "runter",
-   "volumen_pct": 75.9,
-   "kurs": 22.15
+   "etf": "IHI",
+   "name": "Medical Devices",
+   "richtung": "hoch",
+   "volumen_pct": 86.6,
+   "kurs": 57.07
   }
  ]
 }
