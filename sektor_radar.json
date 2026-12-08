@@ -1,15 +1,7 @@
 {
- "gebaut_am": "2026-12-07T23:12:27",
- "handelstag": "2026-12-07",
+ "gebaut_am": "2026-12-08T23:09:47",
+ "handelstag": "2026-12-08",
  "geladen": 36,
  "unfertig": [],
- "treffer": [
-  {
-   "etf": "IHI",
-   "name": "Medical Devices",
-   "richtung": "hoch",
-   "volumen_pct": 86.6,
-   "kurs": 57.07
-  }
- ]
+ "treffer": []
 }

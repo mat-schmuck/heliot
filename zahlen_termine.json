@@ -1,8 +1,9 @@
 {
- "gebaut_am": "2026-12-08 00:11 Wien",
+ "gebaut_am": "2026-12-09 00:09 Wien",
  "ohne_termin": [
   "ANL",
   "BNR",
+  "BRZE",
   "BUUU",
   "GIBO",
   "KRSA",
@@ -12,7 +13,9 @@
   "SVRN",
   "TJGC"
  ],
- "nur_nasdaq": [],
+ "nur_nasdaq": [
+  "BRZE"
+ ],
  "uneinig": [
   "BB"
  ],
@@ -285,10 +288,9 @@
   },
   "BRZE": {
    "datum": "2026-12-08",
-   "uhrzeit": "16:00",
+   "uhrzeit": "",
    "lage": "nachboerslich",
    "quellen": [
-    "yahoo",
     "nasdaq"
    ]
   },
@@ -1330,7 +1332,7 @@
   },
   "SAIL": {
    "datum": "2026-12-08",
-   "uhrzeit": "08:00",
+   "uhrzeit": "07:00",
    "lage": "vorboerslich",
    "quellen": [
     "yahoo",
