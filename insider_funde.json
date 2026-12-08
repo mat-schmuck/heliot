@@ -1,11 +1,11 @@
 {
- "stand": "2026-12-05",
+ "stand": "2026-12-08",
  "funde": [
   {
    "ticker": "DXYZ",
    "status": "pfad_a",
-   "marktkap": 1220027776.0,
-   "stichtag": "2026-12-05",
+   "marktkap": 1172847104.0,
+   "stichtag": "2026-12-08",
    "zeilen": [
     "DXYZ; Großkauf; Marktwert 1,2 Mrd $",
     "Größter Einzelkauf 5,1 Mio $ am 24.11.; Saba Capital Management, L.P., Insider"
@@ -15,30 +15,19 @@
   {
    "ticker": "ET",
    "status": "pfad_a",
-   "marktkap": 66198532096.0,
-   "stichtag": "2026-12-05",
+   "marktkap": 65061928960.0,
+   "stichtag": "2026-12-08",
    "zeilen": [
-    "ET; Großkauf; Marktwert 66,2 Mrd $",
+    "ET; Großkauf; Marktwert 65,1 Mrd $",
     "Größter Einzelkauf 11,4 Mio $ am 27.11.; WARREN KELCY L, Direktor"
    ],
    "kennung": "ET|pfad_a|1"
   },
   {
-   "ticker": "GOLD",
-   "status": "pfad_a",
-   "marktkap": 1202157440.0,
-   "stichtag": "2026-12-05",
-   "zeilen": [
-    "GOLD; Großkauf; Marktwert 1,2 Mrd $",
-    "Größter Einzelkauf 5,7 Mio $ am 23.11.; Tether Global Investments Fund, S.I.C.A.F., S.A., Insider"
-   ],
-   "kennung": "GOLD|pfad_a|1"
-  },
-  {
    "ticker": "HOOD",
    "status": "pfad_a",
-   "marktkap": 62187925504.0,
-   "stichtag": "2026-12-05",
+   "marktkap": 62214938624.0,
+   "stichtag": "2026-12-08",
    "zeilen": [
     "HOOD; Großkauf; Marktwert 62,2 Mrd $",
     "Größter Einzelkauf 14,7 Mio $ am 25.11.; Malka Meyer, Direktor"
@@ -48,10 +37,10 @@
   {
    "ticker": "KYMR",
    "status": "pfad_a",
-   "marktkap": 17019452416.0,
-   "stichtag": "2026-12-05",
+   "marktkap": 16310391808.0,
+   "stichtag": "2026-12-08",
    "zeilen": [
-    "KYMR; Großkauf; Marktwert 17,0 Mrd $",
+    "KYMR; Großkauf; Marktwert 16,3 Mrd $",
     "Größter Einzelkauf 425,6 Mio $ am 25.11.; BAKER BROS. ADVISORS LP, Direktor"
    ],
    "kennung": "KYMR|pfad_a|1"
@@ -59,8 +48,8 @@
   {
    "ticker": "LOMA",
    "status": "pfad_a",
-   "marktkap": 1112118912.0,
-   "stichtag": "2026-12-05",
+   "marktkap": 1113285888.0,
+   "stichtag": "2026-12-08",
    "zeilen": [
     "LOMA; Großkauf; Marktwert 1,1 Mrd $",
     "Größter Einzelkauf 29,0 Mio $ am 03.12.; Mindlin Marcos Marcelo, Direktor"
@@ -70,8 +59,8 @@
   {
    "ticker": "LRN",
    "status": "pfad_a",
-   "marktkap": 3514443008.0,
-   "stichtag": "2026-12-05",
+   "marktkap": 3485008640.0,
+   "stichtag": "2026-12-08",
    "zeilen": [
     "LRN; Großkauf; Marktwert 3,5 Mrd $",
     "Größter Einzelkauf 5,1 Mio $ am 30.11.; Haggart Dylan G., Direktor"
