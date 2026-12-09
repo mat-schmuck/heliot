@@ -1,16 +1,21 @@
 {
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "liste": 213,
  "aktien": [
   {
+   "ticker": "HZO",
+   "firma": "MarineMax, Inc.",
+   "grund": "juengste Kurszeile vom 30.11.2026, also 9 Tage alt"
+  },
+  {
    "ticker": "ITGR",
    "firma": "Integer Holdings Corporation",
-   "grund": "juengste Kurszeile vom 16.11.2026, also 22 Tage alt"
+   "grund": "juengste Kurszeile vom 16.11.2026, also 23 Tage alt"
   },
   {
    "ticker": "PSNL",
    "firma": "Personalis, Inc.",
-   "grund": "4 der letzten 5 Handelstage ohne Umsatz oder ohne Kursspanne"
+   "grund": "5 der letzten 5 Handelstage ohne Umsatz oder ohne Kursspanne"
   },
   {
    "ticker": "TJGC",
