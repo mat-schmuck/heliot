@@ -1,10 +1,9 @@
 {
- "gebaut_am": "2026-12-10 00:10 Wien",
+ "gebaut_am": "2026-12-11 00:10 Wien",
  "ohne_termin": [
   "ANL",
   "BNR",
   "BUUU",
-  "FEIM",
   "GIBO",
   "KRSA",
   "MAAS",
@@ -13,9 +12,7 @@
   "SVRN",
   "TJGC"
  ],
- "nur_nasdaq": [
-  "FEIM"
- ],
+ "nur_nasdaq": [],
  "uneinig": [
   "BB"
  ],
@@ -344,7 +341,7 @@
   },
   "CIEN": {
    "datum": "2026-12-10",
-   "uhrzeit": "08:00",
+   "uhrzeit": "07:00",
    "lage": "vorboerslich",
    "quellen": [
     "yahoo",
@@ -497,11 +494,11 @@
    ]
   },
   "FEIM": {
-   "datum": "2026-12-09",
-   "uhrzeit": "",
+   "datum": "2027-03-10",
+   "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
-    "nasdaq"
+    "yahoo"
    ]
   },
   "FFIV": {

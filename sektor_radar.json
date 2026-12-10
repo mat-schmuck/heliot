@@ -1,7 +1,22 @@
 {
- "gebaut_am": "2026-12-09T23:11:25",
- "handelstag": "2026-12-09",
+ "gebaut_am": "2026-12-10T23:11:30",
+ "handelstag": "2026-12-10",
  "geladen": 36,
  "unfertig": [],
- "treffer": []
+ "treffer": [
+  {
+   "etf": "XLI",
+   "name": "Industrials",
+   "richtung": "runter",
+   "volumen_pct": 64.9,
+   "kurs": 162.46
+  },
+  {
+   "etf": "GDX",
+   "name": "Gold Miners",
+   "richtung": "runter",
+   "volumen_pct": 53.7,
+   "kurs": 78.49
+  }
+ ]
 }
