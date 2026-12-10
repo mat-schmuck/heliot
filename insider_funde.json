@@ -1,11 +1,11 @@
 {
- "stand": "2026-12-09",
+ "stand": "2026-12-10",
  "funde": [
   {
    "ticker": "CBIO",
    "status": "pfad_a",
-   "marktkap": 1168382208.0,
-   "stichtag": "2026-12-09",
+   "marktkap": 1229818240.0,
+   "stichtag": "2026-12-10",
    "zeilen": [
     "CBIO; Großkauf; Marktwert 1,2 Mrd $",
     "Größter Einzelkauf 10,0 Mio $ am 04.12.; Fairmount Funds Management LLC, Direktor"
@@ -15,41 +15,19 @@
   {
    "ticker": "ET",
    "status": "pfad_a",
-   "marktkap": 65613008896.0,
-   "stichtag": "2026-12-09",
+   "marktkap": 65440800768.0,
+   "stichtag": "2026-12-10",
    "zeilen": [
-    "ET; Großkauf; Marktwert 65,6 Mrd $",
+    "ET; Großkauf; Marktwert 65,4 Mrd $",
     "Größter Einzelkauf 11,4 Mio $ am 27.11.; WARREN KELCY L, Direktor"
    ],
    "kennung": "ET|pfad_a|1"
   },
   {
-   "ticker": "HOOD",
-   "status": "pfad_a",
-   "marktkap": 62476083200.0,
-   "stichtag": "2026-12-09",
-   "zeilen": [
-    "HOOD; Großkauf; Marktwert 62,5 Mrd $",
-    "Größter Einzelkauf 14,7 Mio $ am 25.11.; Malka Meyer, Direktor"
-   ],
-   "kennung": "HOOD|pfad_a|1"
-  },
-  {
-   "ticker": "KYMR",
-   "status": "pfad_a",
-   "marktkap": 16219537408.0,
-   "stichtag": "2026-12-09",
-   "zeilen": [
-    "KYMR; Großkauf; Marktwert 16,2 Mrd $",
-    "Größter Einzelkauf 425,6 Mio $ am 25.11.; BAKER BROS. ADVISORS LP, Direktor"
-   ],
-   "kennung": "KYMR|pfad_a|1"
-  },
-  {
    "ticker": "LOMA",
    "status": "pfad_a",
-   "marktkap": 1102783104.0,
-   "stichtag": "2026-12-09",
+   "marktkap": 1119120768.0,
+   "stichtag": "2026-12-10",
    "zeilen": [
     "LOMA; Großkauf; Marktwert 1,1 Mrd $",
     "Größter Einzelkauf 29,0 Mio $ am 03.12.; Mindlin Marcos Marcelo, Direktor"
@@ -59,13 +37,24 @@
   {
    "ticker": "LRN",
    "status": "pfad_a",
-   "marktkap": 3513181696.0,
-   "stichtag": "2026-12-09",
+   "marktkap": 3491316224.0,
+   "stichtag": "2026-12-10",
    "zeilen": [
     "LRN; Großkauf; Marktwert 3,5 Mrd $",
     "Größter Einzelkauf 5,1 Mio $ am 30.11.; Haggart Dylan G., Direktor"
    ],
    "kennung": "LRN|pfad_a|1"
+  },
+  {
+   "ticker": "UWMC",
+   "status": "pfad_a",
+   "marktkap": 2050511872.0,
+   "stichtag": "2026-12-10",
+   "zeilen": [
+    "UWMC; Großkauf; Marktwert 2,1 Mrd $",
+    "Größter Einzelkauf 6,1 Mio $ am 08.12.; OCO Capital GP LLC, Insider"
+   ],
+   "kennung": "UWMC|pfad_a|1"
   }
  ]
 }
