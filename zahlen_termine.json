@@ -1,5 +1,5 @@
 {
- "gebaut_am": "2026-12-11 00:10 Wien",
+ "gebaut_am": "2026-12-12 00:09 Wien",
  "ohne_termin": [
   "ANL",
   "BNR",
@@ -13,9 +13,7 @@
   "TJGC"
  ],
  "nur_nasdaq": [],
- "uneinig": [
-  "BB"
- ],
+ "uneinig": [],
  "aktien": {
   "ABSI": {
    "datum": "2027-03-23",
@@ -248,8 +246,7 @@
    "quellen": [
     "yahoo",
     "nasdaq"
-   ],
-   "uneinig": "Tageszeit uneinig: Nasdaq vorboerslich, Yahoo nachboerslich"
+   ]
   },
   "BDSX": {
    "datum": "2027-02-25",
@@ -340,12 +337,11 @@
    ]
   },
   "CIEN": {
-   "datum": "2026-12-10",
-   "uhrzeit": "07:00",
+   "datum": "2027-03-11",
+   "uhrzeit": "08:00",
    "lage": "vorboerslich",
    "quellen": [
-    "yahoo",
-    "nasdaq"
+    "yahoo"
    ]
   },
   "CLOV": {

@@ -1,22 +1,22 @@
 {
- "gebaut_am": "2026-12-10T23:11:30",
- "handelstag": "2026-12-10",
+ "gebaut_am": "2026-12-11T23:11:39",
+ "handelstag": "2026-12-11",
  "geladen": 36,
  "unfertig": [],
  "treffer": [
   {
-   "etf": "XLI",
-   "name": "Industrials",
+   "etf": "HACK",
+   "name": "Cybersecurity",
    "richtung": "runter",
-   "volumen_pct": 64.9,
-   "kurs": 162.46
+   "volumen_pct": 89.8,
+   "kurs": 135.53
   },
   {
-   "etf": "GDX",
-   "name": "Gold Miners",
-   "richtung": "runter",
-   "volumen_pct": 53.7,
-   "kurs": 78.49
+   "etf": "JETS",
+   "name": "Airlines",
+   "richtung": "hoch",
+   "volumen_pct": 71.8,
+   "kurs": 29.23
   }
  ]
 }
