@@ -1,11 +1,11 @@
 {
- "stand": "2026-12-11",
+ "stand": "2026-12-12",
  "funde": [
   {
    "ticker": "CBIO",
    "status": "pfad_a",
-   "marktkap": 1228721152.0,
-   "stichtag": "2026-12-11",
+   "marktkap": 1238046336.0,
+   "stichtag": "2026-12-12",
    "zeilen": [
     "CBIO; Großkauf; Marktwert 1,2 Mrd $",
     "Größter Einzelkauf 10,0 Mio $ am 04.12.; Fairmount Funds Management LLC, Direktor"
@@ -13,21 +13,10 @@
    "kennung": "CBIO|pfad_a|1"
   },
   {
-   "ticker": "ET",
-   "status": "pfad_a",
-   "marktkap": 65991880704.0,
-   "stichtag": "2026-12-11",
-   "zeilen": [
-    "ET; Großkauf; Marktwert 66,0 Mrd $",
-    "Größter Einzelkauf 11,4 Mio $ am 27.11.; WARREN KELCY L, Direktor"
-   ],
-   "kennung": "ET|pfad_a|1"
-  },
-  {
    "ticker": "LOMA",
    "status": "pfad_a",
-   "marktkap": 1082944768.0,
-   "stichtag": "2026-12-11",
+   "marktkap": 1086445696.0,
+   "stichtag": "2026-12-12",
    "zeilen": [
     "LOMA; Großkauf; Marktwert 1,1 Mrd $",
     "Größter Einzelkauf 29,0 Mio $ am 03.12.; Mindlin Marcos Marcelo, Direktor"
@@ -37,8 +26,8 @@
   {
    "ticker": "LRN",
    "status": "pfad_a",
-   "marktkap": 3432447744.0,
-   "stichtag": "2026-12-11",
+   "marktkap": 3382830080.0,
+   "stichtag": "2026-12-12",
    "zeilen": [
     "LRN; Großkauf; Marktwert 3,4 Mrd $",
     "Größter Einzelkauf 5,1 Mio $ am 30.11.; Haggart Dylan G., Direktor"
@@ -48,10 +37,10 @@
   {
    "ticker": "SKYD",
    "status": "pfad_a",
-   "marktkap": 34956460032.0,
-   "stichtag": "2026-12-11",
+   "marktkap": 35612209152.0,
+   "stichtag": "2026-12-12",
    "zeilen": [
-    "SKYD; Großkauf; Marktwert 35,0 Mrd $",
+    "SKYD; Großkauf; Marktwert 35,6 Mrd $",
     "Größter Einzelkauf 9,8 Mio $ am 08.12.; Cardinale Gerald J., Direktor"
    ],
    "kennung": "SKYD|pfad_a|1"
@@ -59,8 +48,8 @@
   {
    "ticker": "UTI",
    "status": "pfad_a",
-   "marktkap": 1163135744.0,
-   "stichtag": "2026-12-11",
+   "marktkap": 1208867712.0,
+   "stichtag": "2026-12-12",
    "zeilen": [
     "UTI; Großkauf; Marktwert 1,2 Mrd $",
     "Größter Einzelkauf 16,5 Mio $ am 10.12.; Coliseum Capital Management, LLC, Direktor"
@@ -70,8 +59,8 @@
   {
    "ticker": "UWMC",
    "status": "pfad_a",
-   "marktkap": 2011454464.0,
-   "stichtag": "2026-12-11",
+   "marktkap": 2030983168.0,
+   "stichtag": "2026-12-12",
    "zeilen": [
     "UWMC; Großkauf; Marktwert 2,0 Mrd $",
     "Größter Einzelkauf 6,1 Mio $ am 08.12.; OCO Capital GP LLC, Insider"
