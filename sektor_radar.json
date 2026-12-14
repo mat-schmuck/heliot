@@ -1,22 +1,7 @@
 {
- "gebaut_am": "2026-12-13T23:08:37",
- "handelstag": "2026-12-11",
+ "gebaut_am": "2026-12-14T23:09:54",
+ "handelstag": "2026-12-14",
  "geladen": 36,
  "unfertig": [],
- "treffer": [
-  {
-   "etf": "HACK",
-   "name": "Cybersecurity",
-   "richtung": "runter",
-   "volumen_pct": 90.9,
-   "kurs": 135.53
-  },
-  {
-   "etf": "JETS",
-   "name": "Airlines",
-   "richtung": "hoch",
-   "volumen_pct": 72.5,
-   "kurs": 29.23
-  }
- ]
+ "treffer": []
 }
