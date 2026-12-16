@@ -4,7 +4,7 @@
   {
    "ticker": "BHVN",
    "status": "pfad_a",
-   "marktkap": 2016634880.0,
+   "marktkap": 2018145280.0,
    "stichtag": "2026-12-16",
    "zeilen": [
     "BHVN; Großkauf; Marktwert 2,0 Mrd $",
@@ -15,10 +15,10 @@
   {
    "ticker": "CBIO",
    "status": "pfad_a",
-   "marktkap": 1247920000.0,
+   "marktkap": 1253405312.0,
    "stichtag": "2026-12-16",
    "zeilen": [
-    "CBIO; Großkauf; Marktwert 1,2 Mrd $",
+    "CBIO; Großkauf; Marktwert 1,3 Mrd $",
     "Größter Einzelkauf 10,0 Mio $ am 04.12.; Fairmount Funds Management LLC, Direktor"
    ],
    "kennung": "CBIO|pfad_a|1"
@@ -26,7 +26,7 @@
   {
    "ticker": "FLG",
    "status": "pfad_a",
-   "marktkap": 3647751680.0,
+   "marktkap": 3639787264.0,
    "stichtag": "2026-12-16",
    "zeilen": [
     "FLG; Großkauf; Marktwert 3,6 Mrd $",
@@ -37,10 +37,10 @@
   {
    "ticker": "HOOD",
    "status": "pfad_a",
-   "marktkap": 57568407552.0,
+   "marktkap": 58171736064.0,
    "stichtag": "2026-12-16",
    "zeilen": [
-    "HOOD; Großkauf; Marktwert 57,6 Mrd $",
+    "HOOD; Großkauf; Marktwert 58,2 Mrd $",
     "Größter Einzelkauf 14,9 Mio $ am 11.12.; Malka Meyer, Direktor"
    ],
    "kennung": "HOOD|pfad_a|1"
@@ -48,7 +48,7 @@
   {
    "ticker": "LOMA",
    "status": "pfad_a",
-   "marktkap": 1104574464.0,
+   "marktkap": 1082342528.0,
    "stichtag": "2026-12-16",
    "zeilen": [
     "LOMA; Großkauf; Marktwert 1,1 Mrd $",
@@ -59,21 +59,32 @@
   {
    "ticker": "NE",
    "status": "pfad_a",
-   "marktkap": 6190088192.0,
+   "marktkap": 6051182592.0,
    "stichtag": "2026-12-16",
    "zeilen": [
-    "NE; Großkauf; Marktwert 6,2 Mrd $",
+    "NE; Großkauf; Marktwert 6,1 Mrd $",
     "Größter Einzelkauf 19,7 Mio $ am 07.12.; APMH Invest A/S, Insider"
    ],
    "kennung": "NE|pfad_a|1"
   },
   {
-   "ticker": "SKYD",
+   "ticker": "RBCAA",
    "status": "pfad_a",
-   "marktkap": 39143165952.0,
+   "marktkap": 1497933952.0,
    "stichtag": "2026-12-16",
    "zeilen": [
-    "SKYD; Großkauf; Marktwert 39,1 Mrd $",
+    "RBCAA; Großkauf; Marktwert 1,5 Mrd $",
+    "Größter Einzelkauf 46,3 Mio $ am 14.12.; TRAGER STEVE, EXECUTIVE CHAIR & CEO"
+   ],
+   "kennung": "RBCAA|pfad_a|1"
+  },
+  {
+   "ticker": "SKYD",
+   "status": "pfad_a",
+   "marktkap": 38537859072.0,
+   "stichtag": "2026-12-16",
+   "zeilen": [
+    "SKYD; Großkauf; Marktwert 38,5 Mrd $",
     "Größter Einzelkauf 11,0 Mio $ am 09.12.; Cardinale Gerald J., Direktor"
    ],
    "kennung": "SKYD|pfad_a|1"
@@ -81,7 +92,7 @@
   {
    "ticker": "UTI",
    "status": "pfad_a",
-   "marktkap": 1306943488.0,
+   "marktkap": 1339451776.0,
    "stichtag": "2026-12-16",
    "zeilen": [
     "UTI; Großkauf; Marktwert 1,3 Mrd $",
@@ -92,10 +103,10 @@
   {
    "ticker": "UWMC",
    "status": "pfad_a",
-   "marktkap": 2089569408.0,
+   "marktkap": 1933339776.0,
    "stichtag": "2026-12-16",
    "zeilen": [
-    "UWMC; Großkauf; Marktwert 2,1 Mrd $",
+    "UWMC; Großkauf; Marktwert 1,9 Mrd $",
     "Größter Einzelkauf 6,1 Mio $ am 08.12.; OCO Capital GP LLC, Insider"
    ],
    "kennung": "UWMC|pfad_a|1"
