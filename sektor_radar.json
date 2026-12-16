@@ -1,7 +1,15 @@
 {
- "gebaut_am": "2026-12-15T23:08:19",
- "handelstag": "2026-12-15",
+ "gebaut_am": "2026-12-16T23:14:22",
+ "handelstag": "2026-12-16",
  "geladen": 36,
  "unfertig": [],
- "treffer": []
+ "treffer": [
+  {
+   "etf": "HACK",
+   "name": "Cybersecurity",
+   "richtung": "hoch",
+   "volumen_pct": 77.6,
+   "kurs": 139.01
+  }
+ ]
 }

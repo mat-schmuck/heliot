@@ -1,13 +1,4 @@
 {
- "ZETA": {
-  "spring_index": 499,
-  "spring_datum": "2026-11-27",
-  "zone_min": 32.810001373291016,
-  "zone_max": 32.810001373291016,
-  "spring_low": 32.20000076293945,
-  "spring_volumen": 2014086.0,
-  "tage_gewartet": 15
- },
  "MAAS": {
   "spring_index": 500,
   "spring_datum": "2026-12-02",
@@ -15,7 +6,7 @@
   "zone_max": 10.314000129699707,
   "spring_low": 10.095000267028809,
   "spring_volumen": 196215.0,
-  "tage_gewartet": 11
+  "tage_gewartet": 12
  },
  "FROG": {
   "spring_index": 500,
@@ -24,6 +15,42 @@
   "zone_max": 105.76000213623047,
   "spring_low": 101.5999984741211,
   "spring_volumen": 2375767.0,
+  "tage_gewartet": 1
+ },
+ "HUM": {
+  "spring_index": 500,
+  "spring_datum": "2026-12-16",
+  "zone_min": 407.5,
+  "zone_max": 419.9700012207031,
+  "spring_low": 400.0000915527344,
+  "spring_volumen": 1741208.0,
+  "tage_gewartet": 0
+ },
+ "AMD": {
+  "spring_index": 500,
+  "spring_datum": "2026-12-16",
+  "zone_min": 437.2300109863281,
+  "zone_max": 440.5,
+  "spring_low": 429.7300109863281,
+  "spring_volumen": 30016085.0,
+  "tage_gewartet": 0
+ },
+ "SDGR": {
+  "spring_index": 500,
+  "spring_datum": "2026-12-16",
+  "zone_min": 22.75,
+  "zone_max": 23.020000457763672,
+  "spring_low": 22.742799758911133,
+  "spring_volumen": 825425.0,
+  "tage_gewartet": 0
+ },
+ "SILC": {
+  "spring_index": 500,
+  "spring_datum": "2026-12-16",
+  "zone_min": 38.560001373291016,
+  "zone_max": 38.91999816894531,
+  "spring_low": 38.099998474121094,
+  "spring_volumen": 512694.0,
   "tage_gewartet": 0
  }
 }
