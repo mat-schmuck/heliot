@@ -1,7 +1,8 @@
 {
- "gebaut_am": "2026-12-17 00:12 Wien",
+ "gebaut_am": "2026-12-18 00:09 Wien",
  "ohne_termin": [
   "ANL",
+  "BB",
   "BNR",
   "BUUU",
   "GIBO",
@@ -12,7 +13,9 @@
   "SVRN",
   "TJGC"
  ],
- "nur_nasdaq": [],
+ "nur_nasdaq": [
+  "BB"
+ ],
  "uneinig": [],
  "aktien": {
   "ABSI": {
@@ -241,10 +244,9 @@
   },
   "BB": {
    "datum": "2026-12-17",
-   "uhrzeit": "16:00",
+   "uhrzeit": "",
    "lage": "nachboerslich",
    "quellen": [
-    "yahoo",
     "nasdaq"
    ]
   },
@@ -482,7 +484,7 @@
   },
   "FCEL": {
    "datum": "2026-12-17",
-   "uhrzeit": "08:00",
+   "uhrzeit": "07:00",
    "lage": "vorboerslich",
    "quellen": [
     "yahoo",
