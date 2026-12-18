@@ -4,7 +4,7 @@
   {
    "ticker": "BHVN",
    "status": "pfad_a",
-   "marktkap": 2062707712.0,
+   "marktkap": 2066484224.0,
    "stichtag": "2026-12-18",
    "zeilen": [
     "BHVN; Großkauf; Marktwert 2,1 Mrd $",
@@ -15,7 +15,7 @@
   {
    "ticker": "CBIO",
    "status": "pfad_a",
-   "marktkap": 1277266688.0,
+   "marktkap": 1251211136.0,
    "stichtag": "2026-12-18",
    "zeilen": [
     "CBIO; Großkauf; Marktwert 1,3 Mrd $",
@@ -26,7 +26,7 @@
   {
    "ticker": "FLG",
    "status": "pfad_a",
-   "marktkap": 3796887552.0,
+   "marktkap": 3767219712.0,
    "stichtag": "2026-12-18",
    "zeilen": [
     "FLG; Großkauf; Marktwert 3,8 Mrd $",
@@ -37,10 +37,10 @@
   {
    "ticker": "HOOD",
    "status": "pfad_a",
-   "marktkap": 65960984576.0,
+   "marktkap": 65861931008.0,
    "stichtag": "2026-12-18",
    "zeilen": [
-    "HOOD; Großkauf; Marktwert 66,0 Mrd $",
+    "HOOD; Großkauf; Marktwert 65,9 Mrd $",
     "Größter Einzelkauf 14,9 Mio $ am 11.12.; Malka Meyer, Direktor"
    ],
    "kennung": "HOOD|pfad_a|1"
@@ -48,10 +48,10 @@
   {
    "ticker": "NE",
    "status": "pfad_a",
-   "marktkap": 6541344256.0,
+   "marktkap": 6566890496.0,
    "stichtag": "2026-12-18",
    "zeilen": [
-    "NE; Großkauf; Marktwert 6,5 Mrd $",
+    "NE; Großkauf; Marktwert 6,6 Mrd $",
     "Größter Einzelkauf 19,7 Mio $ am 07.12.; APMH Invest A/S, Insider"
    ],
    "kennung": "NE|pfad_a|1"
@@ -59,7 +59,7 @@
   {
    "ticker": "RBCAA",
    "status": "pfad_a",
-   "marktkap": 1480964224.0,
+   "marktkap": 1457802624.0,
    "stichtag": "2026-12-18",
    "zeilen": [
     "RBCAA; Großkauf; Marktwert 1,5 Mrd $",
@@ -70,10 +70,10 @@
   {
    "ticker": "SKYD",
    "status": "pfad_a",
-   "marktkap": 42321027072.0,
+   "marktkap": 42119258112.0,
    "stichtag": "2026-12-18",
    "zeilen": [
-    "SKYD; Großkauf; Marktwert 42,3 Mrd $",
+    "SKYD; Großkauf; Marktwert 42,1 Mrd $",
     "Größter Einzelkauf 11,0 Mio $ am 09.12.; Cardinale Gerald J., Direktor"
    ],
    "kennung": "SKYD|pfad_a|1"
@@ -81,7 +81,7 @@
   {
    "ticker": "UTI",
    "status": "pfad_a",
-   "marktkap": 1481606656.0,
+   "marktkap": 1472239872.0,
    "stichtag": "2026-12-18",
    "zeilen": [
     "UTI; Großkauf; Marktwert 1,5 Mrd $",
@@ -92,10 +92,10 @@
   {
    "ticker": "UWMC",
    "status": "pfad_a",
-   "marktkap": 2040747520.0,
+   "marktkap": 2050511872.0,
    "stichtag": "2026-12-18",
    "zeilen": [
-    "UWMC; Großkauf; Marktwert 2,0 Mrd $",
+    "UWMC; Großkauf; Marktwert 2,1 Mrd $",
     "Größter Einzelkauf 6,1 Mio $ am 08.12.; OCO Capital GP LLC, Insider"
    ],
    "kennung": "UWMC|pfad_a|1"
