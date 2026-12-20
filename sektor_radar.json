@@ -1,5 +1,5 @@
 {
- "gebaut_am": "2026-12-18T23:09:16",
+ "gebaut_am": "2026-12-20T23:09:48",
  "handelstag": "2026-12-18",
  "geladen": 36,
  "unfertig": [],
@@ -8,14 +8,14 @@
    "etf": "FINX",
    "name": "Fintech",
    "richtung": "hoch",
-   "volumen_pct": 151.7,
+   "volumen_pct": 151.8,
    "kurs": 21.87
   },
   {
    "etf": "XME",
    "name": "Metals & Mining",
    "richtung": "hoch",
-   "volumen_pct": 50.0,
+   "volumen_pct": 50.1,
    "kurs": 86.46
   }
  ]

@@ -23394,5 +23394,32 @@
   "zahlen_hinweis_gemeldet": false,
   "sektor_hinweis_gemeldet": false,
   "wedge_drop_gemeldet": false
+ },
+ "NSIT|SPRING-2026-12-20": {
+  "symbol": "NSIT",
+  "firma": "Insight Enterprises, Inc.",
+  "strategie": "Shakeout-Spring",
+  "einstieg": 168.5,
+  "einstieg_datum": "2026-12-20",
+  "einstieg_index": 0,
+  "struktur_stop": 163.07,
+  "aktueller_stop": 163.07,
+  "stop_quelle": "struktur",
+  "hoechstkurs": 173.86000061035156,
+  "teilverkauft": false,
+  "halteregel_aktiv": false,
+  "beobachtung": true,
+  "status": "offen",
+  "verlauf": [],
+  "klasse": "standard",
+  "musterziel": 168.5,
+  "zone": "mittel",
+  "zone_gemeldet": "mittel",
+  "ziel_gemeldet": false,
+  "klimax_gemeldet": [],
+  "weinstein_gemeldet": false,
+  "zahlen_hinweis_gemeldet": false,
+  "sektor_hinweis_gemeldet": false,
+  "wedge_drop_gemeldet": false
  }
 }
