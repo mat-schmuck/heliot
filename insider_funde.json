@@ -1,35 +1,35 @@
 {
- "stand": "2026-12-18",
+ "stand": "2026-12-21",
  "funde": [
   {
    "ticker": "BHVN",
    "status": "pfad_a",
-   "marktkap": 2066484224.0,
-   "stichtag": "2026-12-18",
+   "marktkap": 2021166592.0,
+   "stichtag": "2026-12-21",
    "zeilen": [
-    "BHVN; Großkauf; Marktwert 2,1 Mrd $",
+    "BHVN; Großkauf; Marktwert 2,0 Mrd $",
     "Größter Einzelkauf 11,0 Mio $ am 08.12.; Yetimoglu John, Direktor"
    ],
    "kennung": "BHVN|pfad_a|1"
   },
   {
-   "ticker": "CBIO",
+   "ticker": "DAL",
    "status": "pfad_a",
-   "marktkap": 1251211136.0,
-   "stichtag": "2026-12-18",
+   "marktkap": 54086975488.0,
+   "stichtag": "2026-12-21",
    "zeilen": [
-    "CBIO; Großkauf; Marktwert 1,3 Mrd $",
-    "Größter Einzelkauf 10,0 Mio $ am 04.12.; Fairmount Funds Management LLC, Direktor"
+    "DAL; Großkauf; Marktwert 54,1 Mrd $",
+    "Größter Einzelkauf 160,1 Mio $ am 18.12.; BERKSHIRE HATHAWAY INC, Insider"
    ],
-   "kennung": "CBIO|pfad_a|1"
+   "kennung": "DAL|pfad_a|1"
   },
   {
    "ticker": "FLG",
    "status": "pfad_a",
-   "marktkap": 3767219712.0,
-   "stichtag": "2026-12-18",
+   "marktkap": 3707485952.0,
+   "stichtag": "2026-12-21",
    "zeilen": [
-    "FLG; Großkauf; Marktwert 3,8 Mrd $",
+    "FLG; Großkauf; Marktwert 3,7 Mrd $",
     "Größter Einzelkauf 31,8 Mio $ am 15.12.; Liberty 77 Capital L.P., Direktor"
    ],
    "kennung": "FLG|pfad_a|1"
@@ -37,10 +37,10 @@
   {
    "ticker": "HOOD",
    "status": "pfad_a",
-   "marktkap": 65861931008.0,
-   "stichtag": "2026-12-18",
+   "marktkap": 67581870080.0,
+   "stichtag": "2026-12-21",
    "zeilen": [
-    "HOOD; Großkauf; Marktwert 65,9 Mrd $",
+    "HOOD; Großkauf; Marktwert 67,6 Mrd $",
     "Größter Einzelkauf 14,9 Mio $ am 11.12.; Malka Meyer, Direktor"
    ],
    "kennung": "HOOD|pfad_a|1"
@@ -48,10 +48,10 @@
   {
    "ticker": "NE",
    "status": "pfad_a",
-   "marktkap": 6566890496.0,
-   "stichtag": "2026-12-18",
+   "marktkap": 6675460608.0,
+   "stichtag": "2026-12-21",
    "zeilen": [
-    "NE; Großkauf; Marktwert 6,6 Mrd $",
+    "NE; Großkauf; Marktwert 6,7 Mrd $",
     "Größter Einzelkauf 19,7 Mio $ am 07.12.; APMH Invest A/S, Insider"
    ],
    "kennung": "NE|pfad_a|1"
@@ -59,8 +59,8 @@
   {
    "ticker": "RBCAA",
    "status": "pfad_a",
-   "marktkap": 1457802624.0,
-   "stichtag": "2026-12-18",
+   "marktkap": 1468205824.0,
+   "stichtag": "2026-12-21",
    "zeilen": [
     "RBCAA; Großkauf; Marktwert 1,5 Mrd $",
     "Größter Einzelkauf 46,3 Mio $ am 14.12.; TRAGER STEVE, EXECUTIVE CHAIR & CEO"
@@ -70,10 +70,10 @@
   {
    "ticker": "SKYD",
    "status": "pfad_a",
-   "marktkap": 42119258112.0,
-   "stichtag": "2026-12-18",
+   "marktkap": 42573234176.0,
+   "stichtag": "2026-12-21",
    "zeilen": [
-    "SKYD; Großkauf; Marktwert 42,1 Mrd $",
+    "SKYD; Großkauf; Marktwert 42,6 Mrd $",
     "Größter Einzelkauf 11,0 Mio $ am 09.12.; Cardinale Gerald J., Direktor"
    ],
    "kennung": "SKYD|pfad_a|1"
@@ -81,10 +81,10 @@
   {
    "ticker": "UTI",
    "status": "pfad_a",
-   "marktkap": 1472239872.0,
-   "stichtag": "2026-12-18",
+   "marktkap": 1439731584.0,
+   "stichtag": "2026-12-21",
    "zeilen": [
-    "UTI; Großkauf; Marktwert 1,5 Mrd $",
+    "UTI; Großkauf; Marktwert 1,4 Mrd $",
     "Größter Einzelkauf 16,5 Mio $ am 10.12.; Coliseum Capital Management, LLC, Direktor"
    ],
    "kennung": "UTI|pfad_a|1"
@@ -92,10 +92,10 @@
   {
    "ticker": "UWMC",
    "status": "pfad_a",
-   "marktkap": 2050511872.0,
-   "stichtag": "2026-12-18",
+   "marktkap": 2030983168.0,
+   "stichtag": "2026-12-21",
    "zeilen": [
-    "UWMC; Großkauf; Marktwert 2,1 Mrd $",
+    "UWMC; Großkauf; Marktwert 2,0 Mrd $",
     "Größter Einzelkauf 6,1 Mio $ am 08.12.; OCO Capital GP LLC, Insider"
    ],
    "kennung": "UWMC|pfad_a|1"
