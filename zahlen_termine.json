@@ -1,5 +1,5 @@
 {
- "gebaut_am": "2026-12-22 00:11 Wien",
+ "gebaut_am": "2026-12-23 00:07 Wien",
  "ohne_termin": [
   "ANL",
   "BNR",
@@ -13,7 +13,9 @@
   "TJGC"
  ],
  "nur_nasdaq": [],
- "uneinig": [],
+ "uneinig": [
+  "DJCO"
+ ],
  "aktien": {
   "ABSI": {
    "datum": "2027-03-23",
@@ -436,8 +438,10 @@
    "uhrzeit": "16:00",
    "lage": "nachboerslich",
    "quellen": [
-    "yahoo"
-   ]
+    "yahoo",
+    "nasdaq"
+   ],
+   "uneinig": "Quellen uneinig: 2026-12-29 (Yahoo, hier bevorzugt) gegen 2027-01-04 (Nasdaq)"
   },
   "DK": {
    "datum": "2027-02-26",

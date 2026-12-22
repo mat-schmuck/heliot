@@ -6,7 +6,7 @@
   "zone_max": 105.76000213623047,
   "spring_low": 101.5999984741211,
   "spring_volumen": 2375767.0,
-  "tage_gewartet": 5
+  "tage_gewartet": 6
  },
  "AMD": {
   "spring_index": 500,
@@ -15,7 +15,7 @@
   "zone_max": 440.5,
   "spring_low": 429.7300109863281,
   "spring_volumen": 30016085.0,
-  "tage_gewartet": 4
+  "tage_gewartet": 5
  },
  "SDGR": {
   "spring_index": 500,
@@ -24,7 +24,7 @@
   "zone_max": 23.020000457763672,
   "spring_low": 22.742799758911133,
   "spring_volumen": 825425.0,
-  "tage_gewartet": 4
+  "tage_gewartet": 5
  },
  "SILC": {
   "spring_index": 500,
@@ -33,7 +33,7 @@
   "zone_max": 38.91999816894531,
   "spring_low": 38.099998474121094,
   "spring_volumen": 512694.0,
-  "tage_gewartet": 4
+  "tage_gewartet": 5
  },
  "NIQ": {
   "spring_index": 354,
@@ -42,7 +42,7 @@
   "zone_max": 15.859999656677246,
   "spring_low": 15.699999809265137,
   "spring_volumen": 757175.0,
-  "tage_gewartet": 3
+  "tage_gewartet": 4
  },
  "SVRN": {
   "spring_index": 500,
@@ -51,7 +51,7 @@
   "zone_max": 12.479999542236328,
   "spring_low": 11.979999542236328,
   "spring_volumen": 17643.0,
-  "tage_gewartet": 3
+  "tage_gewartet": 4
  },
  "BLZE": {
   "spring_index": 500,
@@ -60,7 +60,7 @@
   "zone_max": 9.454999923706055,
   "spring_low": 9.300000190734863,
   "spring_volumen": 1140454.0,
-  "tage_gewartet": 3
+  "tage_gewartet": 4
  },
  "LIFE": {
   "spring_index": 224,
@@ -69,7 +69,7 @@
   "zone_max": 42.54999923706055,
   "spring_low": 41.255001068115234,
   "spring_volumen": 3689180.0,
-  "tage_gewartet": 2
+  "tage_gewartet": 3
  },
  "NTAP": {
   "spring_index": 500,
@@ -78,24 +78,6 @@
   "zone_max": 192.8300018310547,
   "spring_low": 190.52000427246094,
   "spring_volumen": 3428852.0,
-  "tage_gewartet": 2
- },
- "TWST": {
-  "spring_index": 500,
-  "spring_datum": "2026-12-18",
-  "zone_min": 123.63999938964844,
-  "zone_max": 125.16000366210938,
-  "spring_low": 122.80999755859375,
-  "spring_volumen": 4252246.0,
-  "tage_gewartet": 2
- },
- "CLOV": {
-  "spring_index": 499,
-  "spring_datum": "2026-12-21",
-  "zone_min": 4.034999847412109,
-  "zone_max": 4.119999885559082,
-  "spring_low": 4.010000228881836,
-  "spring_volumen": 4538035.0,
-  "tage_gewartet": 0
+  "tage_gewartet": 3
  }
 }
