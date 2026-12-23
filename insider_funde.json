@@ -4,10 +4,10 @@
   {
    "ticker": "CRH",
    "status": "pfad_a",
-   "marktkap": 57449324544.0,
+   "marktkap": 58114555904.0,
    "stichtag": "2026-12-23",
    "zeilen": [
-    "CRH; Großkauf; Marktwert 57,4 Mrd $",
+    "CRH; Großkauf; Marktwert 58,1 Mrd $",
     "Größter Einzelkauf 5,3 Mio $ am 17.12.; Buckley Peter J., See Remarks"
    ],
    "kennung": "CRH|pfad_a|1"
@@ -15,18 +15,29 @@
   {
    "ticker": "DAL",
    "status": "pfad_a",
-   "marktkap": 54139609088.0,
+   "marktkap": 54718570496.0,
    "stichtag": "2026-12-23",
    "zeilen": [
-    "DAL; Großkauf; Marktwert 54,1 Mrd $",
+    "DAL; Großkauf; Marktwert 54,7 Mrd $",
     "Größter Einzelkauf 160,1 Mio $ am 18.12.; BERKSHIRE HATHAWAY INC, Insider"
    ],
    "kennung": "DAL|pfad_a|1"
   },
   {
+   "ticker": "DMRA",
+   "status": "pfad_a",
+   "marktkap": 2442032896.0,
+   "stichtag": "2026-12-23",
+   "zeilen": [
+    "DMRA; Großkauf; Marktwert 2,4 Mrd $",
+    "Größter Einzelkauf 10,0 Mio $ am 18.12.; Fairmount Funds Management LLC, Direktor"
+   ],
+   "kennung": "DMRA|pfad_a|1"
+  },
+  {
    "ticker": "FLG",
    "status": "pfad_a",
-   "marktkap": 3683592192.0,
+   "marktkap": 3739383552.0,
    "stichtag": "2026-12-23",
    "zeilen": [
     "FLG; Großkauf; Marktwert 3,7 Mrd $",
@@ -37,18 +48,29 @@
   {
    "ticker": "HOOD",
    "status": "pfad_a",
-   "marktkap": 67815993344.0,
+   "marktkap": 68063719424.0,
    "stichtag": "2026-12-23",
    "zeilen": [
-    "HOOD; Großkauf; Marktwert 67,8 Mrd $",
+    "HOOD; Großkauf; Marktwert 68,1 Mrd $",
     "Größter Einzelkauf 14,9 Mio $ am 11.12.; Malka Meyer, Direktor"
    ],
    "kennung": "HOOD|pfad_a|1"
   },
   {
+   "ticker": "KOD",
+   "status": "pfad_a",
+   "marktkap": 7966609408.0,
+   "stichtag": "2026-12-23",
+   "zeilen": [
+    "KOD; Großkauf; Marktwert 8,0 Mrd $",
+    "Größter Einzelkauf 95,0 Mio $ am 18.12.; BAKER BROS. ADVISORS LP, Direktor"
+   ],
+   "kennung": "KOD|pfad_a|1"
+  },
+  {
    "ticker": "NNI",
    "status": "pfad_a",
-   "marktkap": 4009816064.0,
+   "marktkap": 4014737920.0,
    "stichtag": "2026-12-23",
    "zeilen": [
     "NNI; Großkauf; Marktwert 4,0 Mrd $",
@@ -59,7 +81,7 @@
   {
    "ticker": "RBCAA",
    "status": "pfad_a",
-   "marktkap": 1479394048.0,
+   "marktkap": 1473897984.0,
    "stichtag": "2026-12-23",
    "zeilen": [
     "RBCAA; Großkauf; Marktwert 1,5 Mrd $",
@@ -70,10 +92,10 @@
   {
    "ticker": "SKYD",
    "status": "pfad_a",
-   "marktkap": 43582083072.0,
+   "marktkap": 42346250240.0,
    "stichtag": "2026-12-23",
    "zeilen": [
-    "SKYD; Großkauf; Marktwert 43,6 Mrd $",
+    "SKYD; Großkauf; Marktwert 42,3 Mrd $",
     "Größter Einzelkauf 11,0 Mio $ am 09.12.; Cardinale Gerald J., Direktor"
    ],
    "kennung": "SKYD|pfad_a|1"
@@ -81,10 +103,10 @@
   {
    "ticker": "UTI",
    "status": "pfad_a",
-   "marktkap": 1483810688.0,
+   "marktkap": 1444966016.0,
    "stichtag": "2026-12-23",
    "zeilen": [
-    "UTI; Großkauf; Marktwert 1,5 Mrd $",
+    "UTI; Großkauf; Marktwert 1,4 Mrd $",
     "Größter Einzelkauf 16,5 Mio $ am 10.12.; Coliseum Capital Management, LLC, Direktor"
    ],
    "kennung": "UTI|pfad_a|1"
