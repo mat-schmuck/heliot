@@ -1,17 +1,17 @@
 {
  "farbe": "rot",
- "handelstag": "2026-12-22",
- "gebaut_am": "2026-12-22T23:01:20",
+ "handelstag": "2026-12-23",
+ "gebaut_am": "2026-12-23T23:01:07",
  "indizes": {
   "S&P 500": {
-   "schluss": 7318.07,
-   "ema21": 7237.02,
-   "sma50": 7419.99,
+   "schluss": 7378.44,
+   "ema21": 7242.51,
+   "sma50": 7421.2,
    "ueber_ema21": true,
    "ueber_sma50": false,
    "ema21_ueber_sma50": false,
    "sma50_steigt": false,
-   "handelstag": "2026-12-22",
+   "handelstag": "2026-12-23",
    "distribution_days": [
     {
      "tag": "2026-11-17",
@@ -69,14 +69,14 @@
    }
   },
   "Nasdaq": {
-   "schluss": 24745.98,
-   "ema21": 24271.85,
-   "sma50": 24931.02,
+   "schluss": 25028.96,
+   "ema21": 24297.57,
+   "sma50": 24936.68,
    "ueber_ema21": true,
-   "ueber_sma50": false,
+   "ueber_sma50": true,
    "ema21_ueber_sma50": false,
    "sma50_steigt": false,
-   "handelstag": "2026-12-22",
+   "handelstag": "2026-12-23",
    "distribution_days": [
     {
      "tag": "2026-11-17",
