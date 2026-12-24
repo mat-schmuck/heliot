@@ -6,7 +6,7 @@
   "zone_max": 105.76000213623047,
   "spring_low": 101.5999984741211,
   "spring_volumen": 2375767.0,
-  "tage_gewartet": 7
+  "tage_gewartet": 8
  },
  "AMD": {
   "spring_index": 500,
@@ -15,7 +15,7 @@
   "zone_max": 440.5,
   "spring_low": 429.7300109863281,
   "spring_volumen": 30016085.0,
-  "tage_gewartet": 6
+  "tage_gewartet": 7
  },
  "SDGR": {
   "spring_index": 500,
@@ -24,7 +24,7 @@
   "zone_max": 23.020000457763672,
   "spring_low": 22.742799758911133,
   "spring_volumen": 825425.0,
-  "tage_gewartet": 6
+  "tage_gewartet": 7
  },
  "SILC": {
   "spring_index": 500,
@@ -33,7 +33,7 @@
   "zone_max": 38.91999816894531,
   "spring_low": 38.099998474121094,
   "spring_volumen": 512694.0,
-  "tage_gewartet": 6
+  "tage_gewartet": 7
  },
  "NIQ": {
   "spring_index": 354,
@@ -42,7 +42,7 @@
   "zone_max": 15.859999656677246,
   "spring_low": 15.699999809265137,
   "spring_volumen": 757175.0,
-  "tage_gewartet": 5
+  "tage_gewartet": 6
  },
  "SVRN": {
   "spring_index": 500,
@@ -51,7 +51,7 @@
   "zone_max": 12.479999542236328,
   "spring_low": 11.979999542236328,
   "spring_volumen": 17643.0,
-  "tage_gewartet": 5
+  "tage_gewartet": 6
  },
  "BLZE": {
   "spring_index": 500,
@@ -60,7 +60,7 @@
   "zone_max": 9.454999923706055,
   "spring_low": 9.300000190734863,
   "spring_volumen": 1140454.0,
-  "tage_gewartet": 5
+  "tage_gewartet": 6
  },
  "LIFE": {
   "spring_index": 224,
@@ -69,7 +69,7 @@
   "zone_max": 42.54999923706055,
   "spring_low": 41.255001068115234,
   "spring_volumen": 3689180.0,
-  "tage_gewartet": 4
+  "tage_gewartet": 5
  },
  "NTAP": {
   "spring_index": 500,
@@ -78,7 +78,7 @@
   "zone_max": 192.8300018310547,
   "spring_low": 190.52000427246094,
   "spring_volumen": 3428852.0,
-  "tage_gewartet": 4
+  "tage_gewartet": 5
  },
  "HUM": {
   "spring_index": 499,
@@ -87,16 +87,7 @@
   "zone_max": 428.8800048828125,
   "spring_low": 422.0,
   "spring_volumen": 971401.0,
-  "tage_gewartet": 0
- },
- "AOUT": {
-  "spring_index": 499,
-  "spring_datum": "2026-12-23",
-  "zone_min": 17.68899917602539,
-  "zone_max": 17.908000946044922,
-  "spring_low": 17.350000381469727,
-  "spring_volumen": 159742.0,
-  "tage_gewartet": 0
+  "tage_gewartet": 1
  },
  "HPE": {
   "spring_index": 499,
@@ -105,6 +96,6 @@
   "zone_max": 48.72999954223633,
   "spring_low": 47.959999084472656,
   "spring_volumen": 16445995.0,
-  "tage_gewartet": 0
+  "tage_gewartet": 1
  }
 }
