@@ -4,10 +4,10 @@
   {
    "ticker": "CRH",
    "status": "pfad_a",
-   "marktkap": 58340732928.0,
+   "marktkap": 58872918016.0,
    "stichtag": "2026-12-24",
    "zeilen": [
-    "CRH; Großkauf; Marktwert 58,3 Mrd $",
+    "CRH; Großkauf; Marktwert 58,9 Mrd $",
     "Größter Einzelkauf 5,3 Mio $ am 17.12.; Buckley Peter J., See Remarks"
    ],
    "kennung": "CRH|pfad_a|1"
@@ -15,10 +15,10 @@
   {
    "ticker": "DAL",
    "status": "pfad_a",
-   "marktkap": 55001473024.0,
+   "marktkap": 55429120000.0,
    "stichtag": "2026-12-24",
    "zeilen": [
-    "DAL; Großkauf; Marktwert 55,0 Mrd $",
+    "DAL; Großkauf; Marktwert 55,4 Mrd $",
     "Größter Einzelkauf 160,1 Mio $ am 18.12.; BERKSHIRE HATHAWAY INC, Insider"
    ],
    "kennung": "DAL|pfad_a|1"
@@ -26,7 +26,7 @@
   {
    "ticker": "DMRA",
    "status": "pfad_a",
-   "marktkap": 2460619520.0,
+   "marktkap": 2501368064.0,
    "stichtag": "2026-12-24",
    "zeilen": [
     "DMRA; Großkauf; Marktwert 2,5 Mrd $",
@@ -48,10 +48,10 @@
   {
    "ticker": "HOOD",
    "status": "pfad_a",
-   "marktkap": 68221218816.0,
+   "marktkap": 69013651456.0,
    "stichtag": "2026-12-24",
    "zeilen": [
-    "HOOD; Großkauf; Marktwert 68,2 Mrd $",
+    "HOOD; Großkauf; Marktwert 69,0 Mrd $",
     "Größter Einzelkauf 14,9 Mio $ am 11.12.; Malka Meyer, Direktor"
    ],
    "kennung": "HOOD|pfad_a|1"
@@ -59,7 +59,7 @@
   {
    "ticker": "KOD",
    "status": "pfad_a",
-   "marktkap": 7922890240.0,
+   "marktkap": 7917338112.0,
    "stichtag": "2026-12-24",
    "zeilen": [
     "KOD; Großkauf; Marktwert 7,9 Mrd $",
@@ -70,7 +70,7 @@
   {
    "ticker": "NNI",
    "status": "pfad_a",
-   "marktkap": 4015089408.0,
+   "marktkap": 4021769216.0,
    "stichtag": "2026-12-24",
    "zeilen": [
     "NNI; Großkauf; Marktwert 4,0 Mrd $",
@@ -81,7 +81,7 @@
   {
    "ticker": "RBCAA",
    "status": "pfad_a",
-   "marktkap": 1468990848.0,
+   "marktkap": 1477823744.0,
    "stichtag": "2026-12-24",
    "zeilen": [
     "RBCAA; Großkauf; Marktwert 1,5 Mrd $",
@@ -92,7 +92,7 @@
   {
    "ticker": "UTI",
    "status": "pfad_a",
-   "marktkap": 1455159296.0,
+   "marktkap": 1460118144.0,
    "stichtag": "2026-12-24",
    "zeilen": [
     "UTI; Großkauf; Marktwert 1,5 Mrd $",
