@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-24",
+ "stand": "2026-12-25",
  "gelesen": [
   "0000001750-26-000100",
   "0000001750-26-000102",
@@ -50212,13 +50212,6 @@
   "CTTH": [
    {
     "insider": "CTT PHARMACEUTICAL HOLDINGS, INC.",
-    "wert_dollar": 190.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
-   {
-    "insider": "CTT PHARMACEUTICAL HOLDINGS, INC.",
     "wert_dollar": 212.50000000000003,
     "datum": "2026-12-21",
     "transaktionscode": "P",
@@ -50302,13 +50295,6 @@
   "MXF": [
    {
     "insider": "Saba Capital Management, L.P.",
-    "wert_dollar": 288486.75,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Insider"
-   },
-   {
-    "insider": "Saba Capital Management, L.P.",
     "wert_dollar": 161158.68000000002,
     "datum": "2026-12-14",
     "transaktionscode": "P",
@@ -50360,13 +50346,6 @@
   "UXIN": [
    {
     "insider": "Dai Kun",
-    "wert_dollar": 2577.28,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Chief Executive Officer"
-   },
-   {
-    "insider": "Dai Kun",
     "wert_dollar": 2000.2997999999998,
     "datum": "2026-12-11",
     "transaktionscode": "P",
@@ -50403,30 +50382,7 @@
     "rolle": "Insider"
    }
   ],
-  "ECF": [
-   {
-    "insider": "Saba Capital Management, L.P.",
-    "wert_dollar": 183475.05000000002,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Insider"
-   },
-   {
-    "insider": "Dinsmore James Andrew",
-    "wert_dollar": 10250.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "President"
-   }
-  ],
   "API": [
-   {
-    "insider": "Zhao Bin",
-    "wert_dollar": 128801.58200000001,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Chief Executive Officer"
-   },
    {
     "insider": "Zhao Bin",
     "wert_dollar": 76774.90920000001,
@@ -50498,13 +50454,6 @@
     "datum": "2026-12-11",
     "transaktionscode": "P",
     "rolle": "EVP, Reservoir Engineering"
-   },
-   {
-    "insider": "Foran Joseph Wm",
-    "wert_dollar": 118200.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Chairman and CEO"
    },
    {
     "insider": "Foran Joseph Wm",
@@ -50680,55 +50629,6 @@
    }
   ],
   "TEAM": [
-   {
-    "insider": "Cannon-Brookes Michael",
-    "wert_dollar": 167911.0935,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "CEO, Co-Founder"
-   },
-   {
-    "insider": "Cannon-Brookes Michael",
-    "wert_dollar": 89848.01,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "CEO, Co-Founder"
-   },
-   {
-    "insider": "Cannon-Brookes Michael",
-    "wert_dollar": 216540.05,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "CEO, Co-Founder"
-   },
-   {
-    "insider": "Cannon-Brookes Michael",
-    "wert_dollar": 515708.6193,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "CEO, Co-Founder"
-   },
-   {
-    "insider": "Cannon-Brookes Michael",
-    "wert_dollar": 51796.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "CEO, Co-Founder"
-   },
-   {
-    "insider": "Cannon-Brookes Michael",
-    "wert_dollar": 437765.13,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "CEO, Co-Founder"
-   },
-   {
-    "insider": "Cannon-Brookes Michael",
-    "wert_dollar": 276500.1056,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "CEO, Co-Founder"
-   },
    {
     "insider": "Cannon-Brookes Michael",
     "wert_dollar": 111204.502,
@@ -51029,13 +50929,6 @@
   "LEE": [
    {
     "insider": "Hoffmann David Henry",
-    "wert_dollar": 87096.8,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
-   {
-    "insider": "Hoffmann David Henry",
     "wert_dollar": 85827.84000000001,
     "datum": "2026-12-11",
     "transaktionscode": "P",
@@ -51050,13 +50943,6 @@
    }
   ],
   "GLP": [
-   {
-    "insider": "Global GP LLC",
-    "wert_dollar": 99225.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Insider"
-   },
    {
     "insider": "Global GP LLC",
     "wert_dollar": 111824.99999999999,
@@ -51119,13 +51005,6 @@
   "VANI": [
    {
     "insider": "Williams Gregg",
-    "wert_dollar": 56394.85,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
-   {
-    "insider": "Williams Gregg",
     "wert_dollar": 27157.5,
     "datum": "2026-12-11",
     "transaktionscode": "P",
@@ -51163,13 +51042,6 @@
   "CVSI": [
    {
     "insider": "CHEEVER CHARLIE E III",
-    "wert_dollar": 28339.7778,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Insider"
-   },
-   {
-    "insider": "CHEEVER CHARLIE E III",
     "wert_dollar": 28326.3299,
     "datum": "2026-12-11",
     "transaktionscode": "P",
@@ -51197,23 +51069,7 @@
     "rolle": "Insider"
    }
   ],
-  "SKYD": [
-   {
-    "insider": "Cardinale Gerald J.",
-    "wert_dollar": 4161592.4634999996,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   }
-  ],
   "GF": [
-   {
-    "insider": "Saba Capital Management, L.P.",
-    "wert_dollar": 994.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Insider"
-   },
    {
     "insider": "Saba Capital Management, L.P.",
     "wert_dollar": 3775986.72,
@@ -51258,27 +51114,6 @@
    }
   ],
   "SSII": [
-   {
-    "insider": "Adams Timothy P.",
-    "wert_dollar": 6500.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
-   {
-    "insider": "Adams Timothy P.",
-    "wert_dollar": 6250.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
-   {
-    "insider": "Adams Timothy P.",
-    "wert_dollar": 13.2,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
    {
     "insider": "Adams Timothy P.",
     "wert_dollar": 23144.399999999998,
@@ -51389,13 +51224,6 @@
   "NTB": [
    {
     "insider": "Lynch Mark T",
-    "wert_dollar": 156300.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
-   {
-    "insider": "Lynch Mark T",
     "wert_dollar": 102000.0,
     "datum": "2026-12-14",
     "transaktionscode": "P",
@@ -51442,13 +51270,6 @@
    }
   ],
   "ELTK": [
-   {
-    "insider": "Nissan Yitzhak",
-    "wert_dollar": 1569.99,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
    {
     "insider": "Nissan Yitzhak",
     "wert_dollar": 11627.0,
@@ -51684,22 +51505,6 @@
     "rolle": "Chief Executive Officer"
    }
   ],
-  "AZTR": [
-   {
-    "insider": "Salva Francisco D.",
-    "wert_dollar": 71.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "President and CEO"
-   },
-   {
-    "insider": "Salva Francisco D.",
-    "wert_dollar": 72.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "President and CEO"
-   }
-  ],
   "RVP": [
    {
     "insider": "SHAW THOMAS J",
@@ -51707,29 +51512,6 @@
     "datum": "2026-12-17",
     "transaktionscode": "P",
     "rolle": "PRESIDENT AND CEO"
-   }
-  ],
-  "AMCI": [
-   {
-    "insider": "Da Shengwei (Sean)",
-    "wert_dollar": 5350.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "CEO"
-   },
-   {
-    "insider": "Da Shengwei (Sean)",
-    "wert_dollar": 5350.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "CEO"
-   },
-   {
-    "insider": "Da Shengwei (Sean)",
-    "wert_dollar": 10365.84,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "CEO"
    }
   ],
   "FISI": [
@@ -51781,13 +51563,6 @@
    }
   ],
   "DCM": [
-   {
-    "insider": "AULT MILTON C III",
-    "wert_dollar": 3686.6,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
    {
     "insider": "AULT MILTON C III",
     "wert_dollar": 3294.45,
@@ -51910,13 +51685,6 @@
   "MLP": [
    {
     "insider": "CASE STEPHEN M",
-    "wert_dollar": 27920.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
-   {
-    "insider": "CASE STEPHEN M",
     "wert_dollar": 28640.0,
     "datum": "2026-12-11",
     "transaktionscode": "P",
@@ -51937,23 +51705,7 @@
     "rolle": "Direktor"
    }
   ],
-  "XBIT": [
-   {
-    "insider": "Kuendig Thomas Martin",
-    "wert_dollar": 27944.999999999996,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   }
-  ],
   "BZUN": [
-   {
-    "insider": "Qiu Wenbin",
-    "wert_dollar": 19337.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Chief Executive Officer"
-   },
    {
     "insider": "Qiu Wenbin",
     "wert_dollar": 20312.5,
@@ -52046,13 +51798,6 @@
   "YSG": [
    {
     "insider": "Yang Donghao",
-    "wert_dollar": 76772.802,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Chief Financial Officer"
-   },
-   {
-    "insider": "Yang Donghao",
     "wert_dollar": 78373.518,
     "datum": "2026-12-11",
     "transaktionscode": "P",
@@ -52113,22 +51858,6 @@
     "insider": "Davis Sally Pope",
     "wert_dollar": 51084.96,
     "datum": "2026-12-11",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   }
-  ],
-  "LRN": [
-   {
-    "insider": "Shepherd Brian A.",
-    "wert_dollar": 493200.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
-   {
-    "insider": "Shepherd Brian A.",
-    "wert_dollar": 121350.00000000001,
-    "datum": "2026-12-10",
     "transaktionscode": "P",
     "rolle": "Direktor"
    }
@@ -52212,13 +51941,6 @@
   "WSBK": [
    {
     "insider": "Snow John Ingalls III",
-    "wert_dollar": 13545.4,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
-   {
-    "insider": "Snow John Ingalls III",
     "wert_dollar": 13366.800000000001,
     "datum": "2026-12-11",
     "transaktionscode": "P",
@@ -52240,13 +51962,6 @@
    }
   ],
   "GLXZ": [
-   {
-    "insider": "BOUSHY JOHN M",
-    "wert_dollar": 4865.85,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
    {
     "insider": "BOUSHY JOHN M",
     "wert_dollar": 9050.0,
@@ -52293,13 +52008,6 @@
   "NBBK": [
    {
     "insider": "EVANGELISTA PAUL A",
-    "wert_dollar": 14287.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "EVP, Dir Spec. Bank. Ctr."
-   },
-   {
-    "insider": "EVANGELISTA PAUL A",
     "wert_dollar": 10060.0,
     "datum": "2026-12-11",
     "transaktionscode": "P",
@@ -52336,22 +52044,6 @@
     "rolle": "Chief Executive Officer"
    }
   ],
-  "NTHI": [
-   {
-    "insider": "Heshmatpour Amir F",
-    "wert_dollar": 144560.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "CEO, President"
-   },
-   {
-    "insider": "Heshmatpour Amir F",
-    "wert_dollar": 22430.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "CEO, President"
-   }
-  ],
   "XRN": [
    {
     "insider": "HAWKINS PHILIP L",
@@ -52382,13 +52074,6 @@
   "SAMG": [
    {
     "insider": "Equinox Partners Investment Management LLC",
-    "wert_dollar": 114911.91,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Insider"
-   },
-   {
-    "insider": "Equinox Partners Investment Management LLC",
     "wert_dollar": 696185.4500000001,
     "datum": "2026-12-11",
     "transaktionscode": "P",
@@ -52414,13 +52099,6 @@
   "GYRO": [
    {
     "insider": "TOWERVIEW LLC",
-    "wert_dollar": 3399.8,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Insider"
-   },
-   {
-    "insider": "TOWERVIEW LLC",
     "wert_dollar": 2167.15,
     "datum": "2026-12-11",
     "transaktionscode": "P",
@@ -52434,15 +52112,6 @@
     "rolle": "Insider"
    }
   ],
-  "ETD": [
-   {
-    "insider": "Oblak Steve",
-    "wert_dollar": 70780.5,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   }
-  ],
   "BUSE": [
    {
     "insider": "Jensen Karen M",
@@ -52453,13 +52122,6 @@
    }
   ],
   "LEO": [
-   {
-    "insider": "Saba Capital Management, L.P.",
-    "wert_dollar": 163863.6,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Insider"
-   },
    {
     "insider": "Saba Capital Management, L.P.",
     "wert_dollar": 1795.97,
@@ -52527,13 +52189,6 @@
    }
   ],
   "BPRE": [
-   {
-    "insider": "KAMFAR RAMIN",
-    "wert_dollar": 68968.8,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
    {
     "insider": "KAMFAR RAMIN",
     "wert_dollar": 1940758.3887999998,
@@ -52631,13 +52286,6 @@
   "UTI": [
    {
     "insider": "Coliseum Capital Management, LLC",
-    "wert_dollar": 16487177.955999998,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
-   {
-    "insider": "Coliseum Capital Management, LLC",
     "wert_dollar": 1692003.8775,
     "datum": "2026-12-17",
     "transaktionscode": "P",
@@ -52645,13 +52293,6 @@
    }
   ],
   "TCPC": [
-   {
-    "insider": "Saba Capital Management, L.P.",
-    "wert_dollar": 1463336.75,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Insider"
-   },
    {
     "insider": "Saba Capital Management, L.P.",
     "wert_dollar": 10117.92,
@@ -52689,13 +52330,6 @@
    }
   ],
   "LX": [
-   {
-    "insider": "Xiao Wenjie",
-    "wert_dollar": 70234.065,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Chief Executive Officer"
-   },
    {
     "insider": "Xiao Wenjie",
     "wert_dollar": 127419.235,
@@ -52746,32 +52380,7 @@
     "rolle": "Chief Executive Officer"
    }
   ],
-  "SLRC": [
-   {
-    "insider": "GROSS MICHAEL S",
-    "wert_dollar": 207968.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "See Remarks"
-   }
-  ],
-  "GLPI": [
-   {
-    "insider": "SHANKS EARL C",
-    "wert_dollar": 257109.99999999997,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   }
-  ],
   "JOF": [
-   {
-    "insider": "Saba Capital Management, L.P.",
-    "wert_dollar": 492849.54,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Insider"
-   },
    {
     "insider": "Saba Capital Management, L.P.",
     "wert_dollar": 736166.4,
@@ -52788,13 +52397,6 @@
    }
   ],
   "DSM": [
-   {
-    "insider": "Saba Capital Management, L.P.",
-    "wert_dollar": 18942.24,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Insider"
-   },
    {
     "insider": "Saba Capital Management, L.P.",
     "wert_dollar": 119395.5,
@@ -52840,64 +52442,16 @@
     "rolle": "Direktor"
    }
   ],
-  "LCIOX": [
-   {
-    "insider": "Gross Marina",
-    "wert_dollar": 20000.00004,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Insider"
-   }
-  ],
-  "LARK": [
-   {
-    "insider": "Kohlrus Mark J.",
-    "wert_dollar": 14104.8,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   }
-  ],
   "NKLR": [
-   {
-    "insider": "Petruzzi Alessandro",
-    "wert_dollar": 588637.2032,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Chief Executive Officer"
-   },
    {
     "insider": "NINENG S.R.L.",
     "wert_dollar": 18265.54,
     "datum": "2026-12-14",
     "transaktionscode": "P",
     "rolle": "Direktor"
-   },
-   {
-    "insider": "NINENG S.R.L.",
-    "wert_dollar": 588637.2032,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   }
-  ],
-  "METC": [
-   {
-    "insider": "Jenkins Evan H",
-    "wert_dollar": 49972.853590000006,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Director, CAO, and Secretary"
    }
   ],
   "ONEW": [
-   {
-    "insider": "Singleton Philip Austin Jr.",
-    "wert_dollar": 90144.35999999999,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Executive Chairman"
-   },
    {
     "insider": "Singleton Philip Austin Jr.",
     "wert_dollar": 206598.0,
@@ -52930,13 +52484,6 @@
    }
   ],
   "USCB": [
-   {
-    "insider": "Feinglass Howard",
-    "wert_dollar": 17870.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
    {
     "insider": "ALONSO MARIA C.",
     "wert_dollar": 13960.079999999998,
@@ -53026,26 +52573,10 @@
   "TISI": [
    {
     "insider": "Roeder Clinton William",
-    "wert_dollar": 30395.5,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Chief Financial Officer"
-   },
-   {
-    "insider": "Roeder Clinton William",
     "wert_dollar": 95711.5,
     "datum": "2026-12-11",
     "transaktionscode": "P",
     "rolle": "Chief Financial Officer"
-   }
-  ],
-  "TXO": [
-   {
-    "insider": "SIMPSON BOB R",
-    "wert_dollar": 762617.2671,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
    }
   ],
   "CBAN": [
@@ -53108,20 +52639,6 @@
   ],
   "OPAL": [
    {
-    "insider": "Comora Adam",
-    "wert_dollar": 12177.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Co-Chief Executive Officer"
-   },
-   {
-    "insider": "Comora Mark S",
-    "wert_dollar": 15900.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
-   {
     "insider": "Comora Mark S",
     "wert_dollar": 22750.0,
     "datum": "2026-12-11",
@@ -53180,22 +52697,6 @@
     "datum": "2026-12-11",
     "transaktionscode": "P",
     "rolle": "President & CEO"
-   }
-  ],
-  "CWGL": [
-   {
-    "insider": "STEINBERG JOSEPH S",
-    "wert_dollar": 197834.78,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
-   {
-    "insider": "Cumming John D.",
-    "wert_dollar": 197827.30000000002,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
    }
   ],
   "EQBK": [
@@ -53262,23 +52763,7 @@
     "rolle": "Direktor"
    }
   ],
-  "BFC": [
-   {
-    "insider": "LeMahieu Kevin M.",
-    "wert_dollar": 49896.96,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Chief Financial Officer"
-   }
-  ],
   "BHRB": [
-   {
-    "insider": "McLaughlin Shawn Patrick",
-    "wert_dollar": 67500.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
    {
     "insider": "Riojas Jose David",
     "wert_dollar": 67250.0,
@@ -53287,37 +52772,7 @@
     "rolle": "Direktor"
    }
   ],
-  "CSWC": [
-   {
-    "insider": "Rogers-Windsor Ramona Lynn",
-    "wert_dollar": 9999.999936,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   }
-  ],
   "CLF": [
-   {
-    "insider": "Goncalves Celso L Jr",
-    "wert_dollar": 1104040.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "President and CFO"
-   },
-   {
-    "insider": "GONCALVES LOURENCO",
-    "wert_dollar": 1112870.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Chairman and CEO"
-   },
-   {
-    "insider": "Koci Keith",
-    "wert_dollar": 99591.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "EVP & President, CC Services"
-   },
    {
     "insider": "Goncalves Celso L Jr",
     "wert_dollar": 510874.99999999994,
@@ -53326,23 +52781,7 @@
     "rolle": "President and CFO"
    }
   ],
-  "CLIK": [
-   {
-    "insider": "Chan Chun Sing",
-    "wert_dollar": 5.098000000000001,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Chief Executive Officer"
-   }
-  ],
   "ECX": [
-   {
-    "insider": "Shen Ziyu",
-    "wert_dollar": 517872.08,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Chief Executive Officer"
-   },
    {
     "insider": "Shen Ziyu",
     "wert_dollar": 948560.58,
@@ -53377,13 +52816,6 @@
   "PRTA": [
    {
     "insider": "SCULLY WILLIAM P",
-    "wert_dollar": 403250.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Insider"
-   },
-   {
-    "insider": "SCULLY WILLIAM P",
     "wert_dollar": 1027419.9,
     "datum": "2026-12-16",
     "transaktionscode": "P",
@@ -53391,13 +52823,6 @@
    }
   ],
   "TYGO": [
-   {
-    "insider": "ROESCHLEIN BILL",
-    "wert_dollar": 3100.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Chief Financial Officer"
-   },
    {
     "insider": "ROESCHLEIN BILL",
     "wert_dollar": 34190.0,
@@ -53471,20 +52896,6 @@
   "AGMB": [
    {
     "insider": "Epstein David R",
-    "wert_dollar": 22941.36,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
-   {
-    "insider": "Epstein David R",
-    "wert_dollar": 2703.36,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
-   {
-    "insider": "Epstein David R",
     "wert_dollar": 2941.28,
     "datum": "2026-12-11",
     "transaktionscode": "P",
@@ -53501,13 +52912,6 @@
   "APCX": [
    {
     "insider": "Corrado Felipe Amilcar IV",
-    "wert_dollar": 900.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Interim CEO & CFO"
-   },
-   {
-    "insider": "Corrado Felipe Amilcar IV",
     "wert_dollar": 1800.0,
     "datum": "2026-12-15",
     "transaktionscode": "P",
@@ -53516,69 +52920,11 @@
   ],
   "ASTI": [
    {
-    "insider": "Warley Paul P.",
-    "wert_dollar": 3633.75,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Chief Executive Officer"
-   },
-   {
     "insider": "Peterson David Theodore JR",
     "wert_dollar": 3197.5,
     "datum": "2026-12-16",
     "transaktionscode": "P",
     "rolle": "Direktor"
-   }
-  ],
-  "BMNM": [
-   {
-    "insider": "Haas G Hunter IV",
-    "wert_dollar": 220.00000000000003,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Chief Financial Officer"
-   },
-   {
-    "insider": "Haas G Hunter IV",
-    "wert_dollar": 2230.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Chief Financial Officer"
-   },
-   {
-    "insider": "Haas G Hunter IV",
-    "wert_dollar": 4500.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Chief Financial Officer"
-   },
-   {
-    "insider": "Haas G Hunter IV",
-    "wert_dollar": 7968.000000000001,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Chief Financial Officer"
-   },
-   {
-    "insider": "Haas G Hunter IV",
-    "wert_dollar": 1290.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Chief Financial Officer"
-   },
-   {
-    "insider": "Haas G Hunter IV",
-    "wert_dollar": 5640.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Chief Financial Officer"
-   },
-   {
-    "insider": "Haas G Hunter IV",
-    "wert_dollar": 25092.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Chief Financial Officer"
    }
   ],
   "BORR": [
@@ -53628,13 +52974,6 @@
    }
   ],
   "LND": [
-   {
-    "insider": "Elsztain Alejandro Gustavo",
-    "wert_dollar": 2118.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
    {
     "insider": "Elsztain Alejandro Gustavo",
     "wert_dollar": 50278.72,
@@ -53719,13 +53058,6 @@
    {
     "insider": "Eriksen Howard Timothy",
     "wert_dollar": 3600.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Insider"
-   },
-   {
-    "insider": "Eriksen Howard Timothy",
-    "wert_dollar": 3600.0,
     "datum": "2026-12-11",
     "transaktionscode": "P",
     "rolle": "Insider"
@@ -53739,13 +53071,6 @@
    }
   ],
   "CMCL": [
-   {
-    "insider": "Ndlovu July",
-    "wert_dollar": 104005.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
    {
     "insider": "Gapare Victor",
     "wert_dollar": 249998.3096,
@@ -53763,13 +53088,6 @@
   ],
   "OSTX": [
    {
-    "insider": "Francis Knuettel II",
-    "wert_dollar": 25200.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Chief Financial Officer"
-   },
-   {
     "insider": "McKean-Dieser Avril Suzette",
     "wert_dollar": 50568.24,
     "datum": "2026-12-14",
@@ -53778,13 +53096,6 @@
    }
   ],
   "MIRA": [
-   {
-    "insider": "Del Giudice Matthew Paul",
-    "wert_dollar": 10000.411999999998,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
    {
     "insider": "MacPherson Edward Clouston",
     "wert_dollar": 5200.0,
@@ -53802,53 +53113,7 @@
     "rolle": "Chief Executive Officer"
    }
   ],
-  "VSTS": [
-   {
-    "insider": "Goetz William",
-    "wert_dollar": 24960.492000000002,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   }
-  ],
-  "QCRH": [
-   {
-    "insider": "Griesemer John F",
-    "wert_dollar": 89950.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   }
-  ],
   "GROV": [
-   {
-    "insider": "Karp Jason H.",
-    "wert_dollar": 10374.000000000002,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
-   {
-    "insider": "Karp Jason H.",
-    "wert_dollar": 16200.000000000002,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
-   {
-    "insider": "Karp Jason H.",
-    "wert_dollar": 10998.000000000002,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
-   {
-    "insider": "Karp Jason H.",
-    "wert_dollar": 16500.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
    {
     "insider": "Karp Jason H.",
     "wert_dollar": 9800.0,
@@ -53901,69 +53166,6 @@
     "rolle": "Chief Executive Officer"
    }
   ],
-  "VYLR": [
-   {
-    "insider": "Kalathur Rajesh",
-    "wert_dollar": 502342.7784,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   }
-  ],
-  "SUPA": [
-   {
-    "insider": "Metaplanet Holdings, Inc.",
-    "wert_dollar": 2500000.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Insider"
-   }
-  ],
-  "NCDL": [
-   {
-    "insider": "Miranda Kenneth M.",
-    "wert_dollar": 8504.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   }
-  ],
-  "PESI": [
-   {
-    "insider": "Shelton Larry",
-    "wert_dollar": 11870.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   }
-  ],
-  "ARAY": [
-   {
-    "insider": "WHITTERS JOSEPH E",
-    "wert_dollar": 100574.99999999999,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   }
-  ],
-  "FULC": [
-   {
-    "insider": "ADAR1 Capital Management, LLC",
-    "wert_dollar": 583454.4786,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Insider"
-   }
-  ],
-  "AIM": [
-   {
-    "insider": "Equels Thomas K",
-    "wert_dollar": 7249.999999999999,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "CEO & President"
-   }
-  ],
   "AIRI": [
    {
     "insider": "TAGLICH MICHAEL N",
@@ -53974,13 +53176,6 @@
    }
   ],
   "AMS": [
-   {
-    "insider": "Stachowiak Raymond C",
-    "wert_dollar": 14384.37,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Executive Chairman"
-   },
    {
     "insider": "Stachowiak Raymond C",
     "wert_dollar": 37287.25,
@@ -54043,15 +53238,6 @@
     "datum": "2026-12-22",
     "transaktionscode": "P",
     "rolle": "President and Interim CEO"
-   }
-  ],
-  "AKBA": [
-   {
-    "insider": "FRIESON RON",
-    "wert_dollar": 340.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
    }
   ],
   "BGH": [
@@ -54153,23 +53339,7 @@
     "rolle": "Direktor"
    }
   ],
-  "UPST": [
-   {
-    "insider": "Bernard Peter J",
-    "wert_dollar": 164680.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   }
-  ],
   "BSM": [
-   {
-    "insider": "Carter Thomas L Jr",
-    "wert_dollar": 470659.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Executive Chairman"
-   },
    {
     "insider": "Carter Thomas L Jr",
     "wert_dollar": 275433.9,
@@ -54195,13 +53365,6 @@
    }
   ],
   "CECO": [
-   {
-    "insider": "WALLMAN RICHARD F",
-    "wert_dollar": 546826.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
    {
     "insider": "Mannarino Claudio A",
     "wert_dollar": 53548.8,
@@ -54363,24 +53526,6 @@
     "rolle": "Direktor"
    }
   ],
-  "CELC": [
-   {
-    "insider": "GRYSKA DAVID W",
-    "wert_dollar": 84999.96854485999,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   }
-  ],
-  "LTRX": [
-   {
-    "insider": "Chittipeddi Sailesh",
-    "wert_dollar": 19250.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   }
-  ],
   "LOGC": [
    {
     "insider": "Ward Mark Joseph",
@@ -54388,13 +53533,6 @@
     "datum": "2026-12-11",
     "transaktionscode": "P",
     "rolle": "President"
-   },
-   {
-    "insider": "LEVY PAUL S",
-    "wert_dollar": 137048.59410000002,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
    },
    {
     "insider": "LEVY PAUL S",
@@ -54425,15 +53563,6 @@
     "rolle": "Direktor"
    }
   ],
-  "CSANY": [
-   {
-    "insider": "Cordes Burkhard Otto",
-    "wert_dollar": 502400.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   }
-  ],
   "CMDB": [
    {
     "insider": "Eleftheriou Katerina",
@@ -54448,42 +53577,6 @@
     "datum": "2026-12-15",
     "transaktionscode": "P",
     "rolle": "Direktor"
-   }
-  ],
-  "NCV": [
-   {
-    "insider": "Drummond F Ford",
-    "wert_dollar": 4999.999257400001,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   }
-  ],
-  "NCZ": [
-   {
-    "insider": "Drummond F Ford",
-    "wert_dollar": 4999.99921929,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   }
-  ],
-  "VGI": [
-   {
-    "insider": "Drummond F Ford",
-    "wert_dollar": 4999.99955235,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   }
-  ],
-  "EVLV": [
-   {
-    "insider": "Kutsor George C",
-    "wert_dollar": 20480.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Chief Financial Officer"
    }
   ],
   "LFMD": [
@@ -54577,13 +53670,6 @@
   "NMM": [
    {
     "insider": "Frangou Angeliki",
-    "wert_dollar": 1481286.1284,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "See Remarks"
-   },
-   {
-    "insider": "Frangou Angeliki",
     "wert_dollar": 1454069.3778000001,
     "datum": "2026-12-11",
     "transaktionscode": "P",
@@ -54629,22 +53715,6 @@
     "rolle": "Sr. VP, Ind Coatings & Sp Prod"
    }
   ],
-  "KULR": [
-   {
-    "insider": "Kimel Michael Philip",
-    "wert_dollar": 17015.7,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Chief Financial Officer"
-   },
-   {
-    "insider": "Yamamoto Jay Koichi",
-    "wert_dollar": 19500.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "General Counsel & Secretary"
-   }
-  ],
   "ONCY": [
    {
     "insider": "Kelly Jared",
@@ -54664,13 +53734,6 @@
    }
   ],
   "QSI": [
-   {
-    "insider": "Kummeth Charles R.",
-    "wert_dollar": 36706.74,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
    {
     "insider": "Kummeth Charles R.",
     "wert_dollar": 944839.156,
@@ -54736,15 +53799,6 @@
     "rolle": "Direktor"
    }
   ],
-  "STKS": [
-   {
-    "insider": "Segal Jonathan",
-    "wert_dollar": 9500.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   }
-  ],
   "SYM": [
    {
     "insider": "PAGLIUCA STEPHEN G",
@@ -54759,22 +53813,6 @@
     "datum": "2026-12-11",
     "transaktionscode": "P",
     "rolle": "Direktor"
-   }
-  ],
-  "PKBK": [
-   {
-    "insider": "PANTILIONE VITO S",
-    "wert_dollar": 14450.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "President & CEO"
-   },
-   {
-    "insider": "Pantilione Nicholas J",
-    "wert_dollar": 7262.5,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Chief Lending Officer"
    }
   ],
   "KLTR": [
@@ -54867,13 +53905,6 @@
     "insider": "BURLESON GENE E",
     "wert_dollar": 800.0,
     "datum": "2026-12-11",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
-   {
-    "insider": "BURLESON GENE E",
-    "wert_dollar": 6802.55,
-    "datum": "2026-12-10",
     "transaktionscode": "P",
     "rolle": "Direktor"
    },
@@ -58434,22 +57465,6 @@
     "transaktionscode": "P",
     "rolle": "Chief Executive Officer"
    }
-  ],
-  "RCT": [
-   {
-    "insider": "Kunz Hans Rudolf",
-    "wert_dollar": 47887.0,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   },
-   {
-    "insider": "Senn Nikolaus Beat",
-    "wert_dollar": 398233.5,
-    "datum": "2026-12-10",
-    "transaktionscode": "P",
-    "rolle": "Direktor"
-   }
   ]
  },
  "rollen": {
@@ -58468,7 +57483,6 @@
   "Hoffmann David Henry": "Direktor",
   "Global GP LLC": "Insider",
   "CHEEVER CHARLIE E III": "Insider",
-  "Cardinale Gerald J.": "Direktor",
   "Williams Gregg": "Direktor",
   "Sutherland Paul Howard": "Direktor",
   "Stedham Adam H": "President, Precision Logistics",
@@ -58477,15 +57491,12 @@
   "McGinnis Thomas Lynn": "Chief Financial Officer",
   "Lobach David M Jr": "Chairman, President and CEO",
   "BARTLEIN ROBERT": "Direktor",
-  "Salva Francisco D.": "President and CEO",
   "SHAW THOMAS J": "PRESIDENT AND CEO",
-  "Da Shengwei (Sean)": "CEO",
   "Adams Timothy P.": "Direktor",
   "AULT MILTON C III": "Direktor",
   "LOO SEE YUEN": "Chief Executive Officer",
   "CASE STEPHEN M": "Direktor",
   "GELLER EHUD": "Exec Chairman of the Board",
-  "Kuendig Thomas Martin": "Direktor",
   "DAVIDSON SPENCER": "Insider",
   "Majmudar Anang K.": "Senior Vice-President",
   "Yang Donghao": "Chief Financial Officer",
@@ -58495,7 +57506,6 @@
   "Weichert Margaret M": "Direktor",
   "Snow John Ingalls III": "Direktor",
   "Elkayam Oren": "Chief Executive Officer",
-  "Heshmatpour Amir F": "CEO, President",
   "Stark Eugene S": "Direktor",
   "Reed Scott A.": "Direktor",
   "Estes Ronald E.": "Direktor",
@@ -58507,13 +57517,7 @@
   "Herskovits David Herman": "Direktor",
   "Coliseum Capital Management, LLC": "Direktor",
   "Xiao Wenjie": "Chief Executive Officer",
-  "GROSS MICHAEL S": "See Remarks",
-  "SHANKS EARL C": "Direktor",
   "HAWKINS JAMES B": "Direktor",
-  "Gross Marina": "Insider",
-  "Kohlrus Mark J.": "Direktor",
-  "Petruzzi Alessandro": "Chief Executive Officer",
-  "Jenkins Evan H": "Director, CAO, and Secretary",
   "Singleton Philip Austin Jr.": "Executive Chairman",
   "HAWKINS PHILIP L": "Direktor",
   "Feinglass Howard": "Direktor",
@@ -58521,24 +57525,14 @@
   "WYNNEFIELD PARTNERS SMALL CAP VALUE LP": "Insider",
   "Noone John E": "Direktor",
   "Roeder Clinton William": "Chief Financial Officer",
-  "SIMPSON BOB R": "Direktor",
   "Canup Edward G": "CHIEF BANKING OFFICER",
   "Comora Mark S": "Direktor",
   "Kwasnik John F.": "Direktor",
   "BOUSHY JOHN M": "Direktor",
-  "Comora Adam": "Co-Chief Executive Officer",
-  "Cumming John D.": "Direktor",
-  "STEINBERG JOSEPH S": "Direktor",
   "Phua Yong Tat": "Direktor",
   "Phua Yong Pin": "Direktor",
   "WELCH M SCOTT": "Direktor",
-  "LeMahieu Kevin M.": "Chief Financial Officer",
-  "McLaughlin Shawn Patrick": "Direktor",
-  "Rogers-Windsor Ramona Lynn": "Direktor",
   "Goncalves Celso L Jr": "President and CFO",
-  "GONCALVES LOURENCO": "Chairman and CEO",
-  "Koci Keith": "EVP & President, CC Services",
-  "Chan Chun Sing": "Chief Executive Officer",
   "Shen Ziyu": "Chief Executive Officer",
   "EVANGELISTA PAUL A": "EVP, Dir Cons Lending & Pmts",
   "GEYGAN JAMES": "Direktor",
@@ -58551,54 +57545,30 @@
   "Adnani Amir": "President and CEO",
   "Epstein David R": "Direktor",
   "Corrado Felipe Amilcar IV": "Interim CEO & CFO",
-  "Warley Paul P.": "Chief Executive Officer",
-  "Haas G Hunter IV": "Chief Financial Officer",
   "Bouthillette Max": "See Remarks",
   "Isman Adrian": "Direktor",
   "Riojas Jose David": "Direktor",
   "Eriksen Howard Timothy": "Insider",
-  "Ndlovu July": "Direktor",
-  "Del Giudice Matthew Paul": "Direktor",
-  "Dinsmore James Andrew": "President",
-  "Oblak Steve": "Direktor",
-  "Francis Knuettel II": "Chief Financial Officer",
   "GLADSTONE DAVID": "Chief Executive Officer",
-  "Goetz William": "Direktor",
-  "Griesemer John F": "Direktor",
   "Karp Jason H.": "Direktor",
   "KRUSZEWSKI RONALD J": "Chief Executive Officer",
-  "Kalathur Rajesh": "Direktor",
   "MELBYE SCOTT": "EXECUTIVE VICE PRESIDENT",
   "Man Josephine": "Chief Financial Officer",
-  "Metaplanet Holdings, Inc.": "Insider",
-  "Miranda Kenneth M.": "Direktor",
-  "Shelton Larry": "Direktor",
-  "WHITTERS JOSEPH E": "Direktor",
-  "ADAR1 Capital Management, LLC": "Insider",
-  "Equels Thomas K": "CEO & President",
   "TAGLICH MICHAEL N": "Direktor",
   "Stachowiak Raymond C": "Executive Chairman",
-  "FRIESON RON": "Direktor",
   "Mulhern Mark F": "Direktor",
   "BLUM PETER H": "Direktor",
   "NOWAK BOGDAN": "Direktor",
-  "Bernard Peter J": "Direktor",
   "Carter Thomas L Jr": "Executive Chairman",
   "Burdiek Michael J": "Direktor",
-  "WALLMAN RICHARD F": "Direktor",
   "Mannarino Claudio A": "Direktor",
   "Nesbit Stephen": "Direktor",
   "Caraway Bart": "See Remarks",
   "Carroll Joseph W": "Direktor",
-  "GRYSKA DAVID W": "Direktor",
-  "Chittipeddi Sailesh": "Direktor",
   "Ward Mark Joseph": "President",
   "LEVY PAUL S": "Direktor",
-  "Cordes Burkhard Otto": "Direktor",
   "Eleftheriou Katerina": "Direktor",
-  "Drummond F Ford": "Direktor",
   "Elsener William Thomas": "EVP, Reservoir Engineering",
-  "Kutsor George C": "Chief Financial Officer",
   "FEBBO WILLIAM J": "Direktor",
   "Fox Mary": "President",
   "Frangou Angeliki": "See Remarks",
@@ -58606,8 +57576,6 @@
   "Miller Matthew Reade": "Direktor",
   "Hefel Juliane M.": "Sr. VP, Ind Coatings & Sp Prod",
   "Isaac Paul J": "Direktor",
-  "Kimel Michael Philip": "Chief Financial Officer",
-  "Yamamoto Jay Koichi": "General Counsel & Secretary",
   "Keenan Walter C": "Direktor",
   "Kelly Jared": "Chief Executive Officer",
   "Kranich Charles E.": "Direktor",
@@ -58616,11 +57584,7 @@
   "Lupo Thomas": "Direktor",
   "McGrath Sheila K.": "Direktor",
   "Wolf George J Jr": "Direktor",
-  "Segal Jonathan": "Direktor",
   "PAGLIUCA STEPHEN G": "Direktor",
-  "PANTILIONE VITO S": "President & CEO",
-  "Pantilione Nicholas J": "Chief Lending Officer",
-  "Shepherd Brian A.": "Direktor",
   "Halderman Howard": "Direktor",
   "Dracon Gregory C.": "Direktor",
   "McConnell Gregory A": "Direktor",
@@ -58969,8 +57933,6 @@
   "DONDERO JAMES D": "President",
   "Mikes Suzanne N": "EVP, Chief Credit Officer",
   "Lewis Jon Slade": "Direktor",
-  "Staubo Karl Fredrik": "Chief Executive Officer",
-  "Kunz Hans Rudolf": "Direktor",
-  "Senn Nikolaus Beat": "Direktor"
+  "Staubo Karl Fredrik": "Chief Executive Officer"
  }
 }
