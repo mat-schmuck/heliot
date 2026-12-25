@@ -1,5 +1,5 @@
 {
- "gebaut_am": "2026-12-24T23:12:52+00:00",
+ "gebaut_am": "2026-12-25T23:10:28+00:00",
  "handelstag": "2026-12-24",
  "status": "ok",
  "toleranz": 0.05,
@@ -13,7 +13,7 @@
    "ohne_eintrag": 139
   },
   "rs": {
-   "stand": "2026-12-24T23:09:19",
+   "stand": "2026-12-25T23:07:05",
    "status": "ok"
   },
   "markttiefs": {
@@ -33,7 +33,7 @@
   "termine_vergangen": {
    "status": "ok",
    "tage": 73,
-   "ticker": 4673
+   "ticker": 4674
   },
   "crash_regime": {
    "status": "ok",
@@ -42,16 +42,16 @@
   },
   "eroeffnung": {
    "status": "ok",
-   "kandidaten": 136,
-   "mit_eroeffnung": 135
+   "kandidaten": 135,
+   "mit_eroeffnung": 134
   },
   "kurse": {
    "status": "ok",
    "mit_kursen": 5298,
    "ohne_kurse": 0,
-   "aktuell": 5187,
-   "abdeckung": 0.979,
-   "archiv_zeilen": 3693985
+   "aktuell": 5297,
+   "abdeckung": 0.9998,
+   "archiv_zeilen": 3686648
   },
   "markt": {
    "status": "ok",
@@ -60,18 +60,18 @@
   },
   "eroeffnungsvolumen": {
    "status": "ok",
-   "aktien": 4864,
-   "bloecke": 52,
+   "aktien": 4877,
+   "bloecke": 53,
    "fehler": 0
   },
   "screener": {
    "status": "ok",
-   "anzahl": 7045
+   "anzahl": 6942
   },
   "kalender": {
    "status": "ok",
    "tage": 7,
-   "eintraege": 52,
+   "eintraege": 56,
    "mit_eps_konsens": 10
   },
   "zahlen_rueckblick": {
@@ -102,10 +102,10 @@
   },
   "analysten": {
    "status": "ok",
-   "abgerufen": 757,
-   "fehler": 1,
+   "abgerufen": 777,
+   "fehler": 0,
    "abgebrochen": false,
-   "mit_analysten": 3162,
+   "mit_analysten": 3172,
    "mit_stand": 4569
   },
   "revisionen": {
@@ -146,21 +146,21 @@
    "abdeckung": {
     "0": {
      "tag": "2026-12-24",
-     "basis": 5038,
-     "mit_rohwert": 4953,
-     "anteil": 0.9831
+     "basis": 5034,
+     "mit_rohwert": 5034,
+     "anteil": 1.0
     },
     "15": {
      "tag": "2026-12-03",
-     "basis": 5024,
-     "mit_rohwert": 5022,
+     "basis": 5020,
+     "mit_rohwert": 5018,
      "anteil": 0.9996
     },
     "30": {
      "tag": "2026-11-11",
-     "basis": 5013,
-     "mit_rohwert": 5012,
-     "anteil": 0.9998
+     "basis": 5009,
+     "mit_rohwert": 5007,
+     "anteil": 0.9996
     }
    },
    "hinweise": []
@@ -168,7 +168,7 @@
   "kennzahlen": {
    "status": "ok",
    "technik_handelstag": "2026-12-24",
-   "fundament_stand": "2026-12-24T23:09:22",
+   "fundament_stand": "2026-12-25T23:07:11",
    "mit_technik": 5254,
    "mit_fundament": 4886
   }
@@ -269,7 +269,7 @@
   },
   {
    "gruppe": "Biotechnology",
-   "aktien": 731,
+   "aktien": 732,
    "teile": [
     "Biotechnology: Biological Products (No Diagnostic Substances)",
     "Biotechnology: Commercial Physical & Biological Resarch",
@@ -281,7 +281,7 @@
   },
   {
    "gruppe": "Blank Checks",
-   "aktien": 34,
+   "aktien": 35,
    "teile": [
     "Blank Checks"
    ]
@@ -1209,7 +1209,7 @@
   "darvas": {
    "name": "Darvas Box",
    "toleranz_moeglich": true,
-   "streng": 103,
+   "streng": 112,
    "nur_toleranz": 0,
    "handelbar": 65,
    "handelbar_langweilig": 47
@@ -1217,58 +1217,58 @@
   "trend_template": {
    "name": "Minervini Trend Template",
    "toleranz_moeglich": true,
-   "streng": 539,
-   "nur_toleranz": 32,
+   "streng": 541,
+   "nur_toleranz": 34,
    "handelbar": 430
   },
   "vcp": {
    "name": "VCP",
    "toleranz_moeglich": true,
    "streng": 8,
-   "nur_toleranz": 1,
+   "nur_toleranz": 2,
    "handelbar": 5
   },
   "cup_handle": {
    "name": "Cup & Handle",
    "toleranz_moeglich": true,
    "streng": 540,
-   "nur_toleranz": 95,
+   "nur_toleranz": 97,
    "handelbar": 437
   },
   "cup_woche": {
    "name": "Cup & Handle, Wochenbasis",
    "toleranz_moeglich": true,
    "streng": 538,
-   "nur_toleranz": 95,
+   "nur_toleranz": 97,
    "handelbar": 435
   },
   "rectangle": {
    "name": "Rectangle Top",
    "toleranz_moeglich": true,
-   "streng": 1730,
-   "nur_toleranz": 59,
-   "handelbar": 1003
+   "streng": 1759,
+   "nur_toleranz": 62,
+   "handelbar": 1004
   },
   "htf": {
    "name": "High & Tight Flag",
    "toleranz_moeglich": true,
    "streng": 39,
-   "nur_toleranz": 8,
+   "nur_toleranz": 7,
    "handelbar": 18
   },
   "htf_innen": {
    "name": "HTF Innen-Einstieg",
    "toleranz_moeglich": true,
-   "streng": 33,
-   "nur_toleranz": 7,
+   "streng": 34,
+   "nur_toleranz": 5,
    "handelbar": 12
   },
   "ema_crossback": {
    "name": "EMA Crossback",
    "toleranz_moeglich": false,
-   "streng": 288,
+   "streng": 292,
    "nur_toleranz": 0,
-   "handelbar": 125
+   "handelbar": 128
   },
   "earnings_pullback": {
    "name": "Earnings-Pullback",
@@ -1280,7 +1280,7 @@
   "power_gap": {
    "name": "Power-Gap",
    "toleranz_moeglich": false,
-   "streng": 3,
+   "streng": 5,
    "nur_toleranz": 0,
    "handelbar": 0
   },
@@ -1301,9 +1301,9 @@
   "hoch_52w": {
    "name": "Neues 52-Wochen-Hoch",
    "toleranz_moeglich": false,
-   "streng": 71,
+   "streng": 80,
    "nur_toleranz": 0,
-   "handelbar": 53
+   "handelbar": 54
   },
   "hoch_allzeit": {
    "name": "Neues Allzeithoch",
@@ -1314,5 +1314,5 @@
   }
  },
  "zeilen": 5298,
- "dauer_s": 1438.3
+ "dauer_s": 1330.4
 }
