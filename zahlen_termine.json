@@ -1,5 +1,5 @@
 {
- "gebaut_am": "2026-12-25 00:11 Wien",
+ "gebaut_am": "2026-12-26 00:09 Wien",
  "ohne_termin": [
   "ANL",
   "BNR",
@@ -1447,7 +1447,8 @@
    "uhrzeit": "08:00",
    "lage": "vorboerslich",
    "quellen": [
-    "yahoo"
+    "yahoo",
+    "nasdaq"
    ]
   },
   "SPOT": {
