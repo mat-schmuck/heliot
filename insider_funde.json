@@ -1,11 +1,11 @@
 {
- "stand": "2026-12-25",
+ "stand": "2026-12-26",
  "funde": [
   {
    "ticker": "CRH",
    "status": "pfad_a",
    "marktkap": 58872918016.0,
-   "stichtag": "2026-12-25",
+   "stichtag": "2026-12-26",
    "zeilen": [
     "CRH; Großkauf; Marktwert 58,9 Mrd $",
     "Größter Einzelkauf 5,3 Mio $ am 17.12.; Buckley Peter J., See Remarks"
@@ -16,7 +16,7 @@
    "ticker": "DAL",
    "status": "pfad_a",
    "marktkap": 55429120000.0,
-   "stichtag": "2026-12-25",
+   "stichtag": "2026-12-26",
    "zeilen": [
     "DAL; Großkauf; Marktwert 55,4 Mrd $",
     "Größter Einzelkauf 160,1 Mio $ am 18.12.; BERKSHIRE HATHAWAY INC, Insider"
@@ -27,7 +27,7 @@
    "ticker": "DMRA",
    "status": "pfad_a",
    "marktkap": 2501368064.0,
-   "stichtag": "2026-12-25",
+   "stichtag": "2026-12-26",
    "zeilen": [
     "DMRA; Großkauf; Marktwert 2,5 Mrd $",
     "Größter Einzelkauf 10,0 Mio $ am 18.12.; Fairmount Funds Management LLC, Direktor"
@@ -38,7 +38,7 @@
    "ticker": "FLG",
    "status": "pfad_a",
    "marktkap": 3775183872.0,
-   "stichtag": "2026-12-25",
+   "stichtag": "2026-12-26",
    "zeilen": [
     "FLG; Großkauf; Marktwert 3,8 Mrd $",
     "Größter Einzelkauf 31,8 Mio $ am 15.12.; Liberty 77 Capital L.P., Direktor"
@@ -46,21 +46,10 @@
    "kennung": "FLG|pfad_a|1"
   },
   {
-   "ticker": "HOOD",
-   "status": "pfad_a",
-   "marktkap": 69013651456.0,
-   "stichtag": "2026-12-25",
-   "zeilen": [
-    "HOOD; Großkauf; Marktwert 69,0 Mrd $",
-    "Größter Einzelkauf 14,9 Mio $ am 11.12.; Malka Meyer, Direktor"
-   ],
-   "kennung": "HOOD|pfad_a|1"
-  },
-  {
    "ticker": "KOD",
    "status": "pfad_a",
    "marktkap": 7917338112.0,
-   "stichtag": "2026-12-25",
+   "stichtag": "2026-12-26",
    "zeilen": [
     "KOD; Großkauf; Marktwert 7,9 Mrd $",
     "Größter Einzelkauf 95,0 Mio $ am 18.12.; BAKER BROS. ADVISORS LP, Direktor"
@@ -71,7 +60,7 @@
    "ticker": "NNI",
    "status": "pfad_a",
    "marktkap": 4021769216.0,
-   "stichtag": "2026-12-25",
+   "stichtag": "2026-12-26",
    "zeilen": [
     "NNI; Großkauf; Marktwert 4,0 Mrd $",
     "Größter Einzelkauf 85,8 Mio $ am 17.12.; DUNLAP MICHAEL S, Executive Chairman of Board"
@@ -82,7 +71,7 @@
    "ticker": "RBCAA",
    "status": "pfad_a",
    "marktkap": 1477823744.0,
-   "stichtag": "2026-12-25",
+   "stichtag": "2026-12-26",
    "zeilen": [
     "RBCAA; Großkauf; Marktwert 1,5 Mrd $",
     "Größter Einzelkauf 46,3 Mio $ am 14.12.; TRAGER STEVE, EXECUTIVE CHAIR & CEO"
