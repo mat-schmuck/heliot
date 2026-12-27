@@ -1,5 +1,5 @@
 {
- "gebaut_am": "2026-12-25T23:10:28+00:00",
+ "gebaut_am": "2026-12-27T23:11:20+00:00",
  "handelstag": "2026-12-24",
  "status": "ok",
  "toleranz": 0.05,
@@ -13,7 +13,7 @@
    "ohne_eintrag": 139
   },
   "rs": {
-   "stand": "2026-12-25T23:07:05",
+   "stand": "2026-12-27T23:07:59",
    "status": "ok"
   },
   "markttiefs": {
@@ -32,7 +32,7 @@
   },
   "termine_vergangen": {
    "status": "ok",
-   "tage": 73,
+   "tage": 71,
    "ticker": 4674
   },
   "crash_regime": {
@@ -51,7 +51,7 @@
    "ohne_kurse": 0,
    "aktuell": 5297,
    "abdeckung": 0.9998,
-   "archiv_zeilen": 3686648
+   "archiv_zeilen": 3683380
   },
   "markt": {
    "status": "ok",
@@ -70,9 +70,9 @@
   },
   "kalender": {
    "status": "ok",
-   "tage": 7,
-   "eintraege": 56,
-   "mit_eps_konsens": 10
+   "tage": 8,
+   "eintraege": 73,
+   "mit_eps_konsens": 30
   },
   "zahlen_rueckblick": {
    "status": "ok",
@@ -81,8 +81,8 @@
   },
   "fundament": {
    "status": "ok",
-   "firmen": 4871,
-   "zuordnung": 5008
+   "firmen": 4862,
+   "zuordnung": 4999
   },
   "konsens": {
    "dateien": [
@@ -103,10 +103,10 @@
   "analysten": {
    "status": "ok",
    "abgerufen": 777,
-   "fehler": 0,
+   "fehler": 2,
    "abgebrochen": false,
-   "mit_analysten": 3172,
-   "mit_stand": 4569
+   "mit_analysten": 3174,
+   "mit_stand": 4570
   },
   "revisionen": {
    "status": "ok",
@@ -146,20 +146,20 @@
    "abdeckung": {
     "0": {
      "tag": "2026-12-24",
-     "basis": 5034,
-     "mit_rohwert": 5034,
+     "basis": 5029,
+     "mit_rohwert": 5029,
      "anteil": 1.0
     },
     "15": {
      "tag": "2026-12-03",
-     "basis": 5020,
-     "mit_rohwert": 5018,
+     "basis": 5015,
+     "mit_rohwert": 5013,
      "anteil": 0.9996
     },
     "30": {
      "tag": "2026-11-11",
-     "basis": 5009,
-     "mit_rohwert": 5007,
+     "basis": 5004,
+     "mit_rohwert": 5002,
      "anteil": 0.9996
     }
    },
@@ -168,9 +168,9 @@
   "kennzahlen": {
    "status": "ok",
    "technik_handelstag": "2026-12-24",
-   "fundament_stand": "2026-12-25T23:07:11",
-   "mit_technik": 5254,
-   "mit_fundament": 4886
+   "fundament_stand": "2026-12-27T23:08:03",
+   "mit_technik": 5245,
+   "mit_fundament": 4877
   }
  },
  "hinweise": [],
@@ -1245,7 +1245,7 @@
   "rectangle": {
    "name": "Rectangle Top",
    "toleranz_moeglich": true,
-   "streng": 1759,
+   "streng": 1756,
    "nur_toleranz": 62,
    "handelbar": 1004
   },
@@ -1314,5 +1314,5 @@
   }
  },
  "zeilen": 5298,
- "dauer_s": 1330.4
+ "dauer_s": 1159.4
 }
