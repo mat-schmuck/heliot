@@ -1,11 +1,11 @@
 {
- "stand": "2026-12-28",
+ "stand": "2026-12-29",
  "funde": [
   {
    "ticker": "CRH",
    "status": "pfad_a",
    "marktkap": 59039227904.0,
-   "stichtag": "2026-12-28",
+   "stichtag": "2026-12-29",
    "zeilen": [
     "CRH; Großkauf; Marktwert 59,0 Mrd $",
     "Größter Einzelkauf 5,3 Mio $ am 17.12.; Buckley Peter J., See Remarks"
@@ -16,7 +16,7 @@
    "ticker": "DAL",
    "status": "pfad_a",
    "marktkap": 54988316672.0,
-   "stichtag": "2026-12-28",
+   "stichtag": "2026-12-29",
    "zeilen": [
     "DAL; Großkauf; Marktwert 55,0 Mrd $",
     "Größter Einzelkauf 160,1 Mio $ am 18.12.; BERKSHIRE HATHAWAY INC, Insider"
@@ -27,7 +27,7 @@
    "ticker": "DMRA",
    "status": "pfad_a",
    "marktkap": 2454900736.0,
-   "stichtag": "2026-12-28",
+   "stichtag": "2026-12-29",
    "zeilen": [
     "DMRA; Großkauf; Marktwert 2,5 Mrd $",
     "Größter Einzelkauf 10,0 Mio $ am 18.12.; Fairmount Funds Management LLC, Direktor"
@@ -38,7 +38,7 @@
    "ticker": "FLG",
    "status": "pfad_a",
    "marktkap": 3807042304.0,
-   "stichtag": "2026-12-28",
+   "stichtag": "2026-12-29",
    "zeilen": [
     "FLG; Großkauf; Marktwert 3,8 Mrd $",
     "Größter Einzelkauf 31,8 Mio $ am 15.12.; Liberty 77 Capital L.P., Direktor"
@@ -49,7 +49,7 @@
    "ticker": "KOD",
    "status": "pfad_a",
    "marktkap": 7819490816.0,
-   "stichtag": "2026-12-28",
+   "stichtag": "2026-12-29",
    "zeilen": [
     "KOD; Großkauf; Marktwert 7,8 Mrd $",
     "Größter Einzelkauf 95,0 Mio $ am 18.12.; BAKER BROS. ADVISORS LP, Direktor"
@@ -60,7 +60,7 @@
    "ticker": "NNI",
    "status": "pfad_a",
    "marktkap": 4024229888.0,
-   "stichtag": "2026-12-28",
+   "stichtag": "2026-12-29",
    "zeilen": [
     "NNI; Großkauf; Marktwert 4,0 Mrd $",
     "Größter Einzelkauf 85,8 Mio $ am 17.12.; DUNLAP MICHAEL S, Executive Chairman of Board"
@@ -68,26 +68,26 @@
    "kennung": "NNI|pfad_a|1"
   },
   {
-   "ticker": "RBCAA",
-   "status": "pfad_a",
-   "marktkap": 1470365056.0,
-   "stichtag": "2026-12-28",
-   "zeilen": [
-    "RBCAA; Großkauf; Marktwert 1,5 Mrd $",
-    "Größter Einzelkauf 46,3 Mio $ am 14.12.; TRAGER STEVE, EXECUTIVE CHAIR & CEO"
-   ],
-   "kennung": "RBCAA|pfad_a|1"
-  },
-  {
    "ticker": "UA",
    "status": "pfad_a",
    "marktkap": 1739659520.0,
-   "stichtag": "2026-12-28",
+   "stichtag": "2026-12-29",
    "zeilen": [
     "UA; Großkauf; Marktwert 1,7 Mrd $",
     "Größter Einzelkauf 17,0 Mio $ am 23.12.; WATSA V PREM ET AL, Insider"
    ],
    "kennung": "UA|pfad_a|1"
+  },
+  {
+   "ticker": "UTI",
+   "status": "pfad_a",
+   "marktkap": 1487667584.0,
+   "stichtag": "2026-12-29",
+   "zeilen": [
+    "UTI; Großkauf; Marktwert 1,5 Mrd $",
+    "Größter Einzelkauf 13,7 Mio $ am 28.12.; Coliseum Capital Management, LLC, Direktor"
+   ],
+   "kennung": "UTI|pfad_a|1"
   }
  ]
 }
