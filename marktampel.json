@@ -1,17 +1,17 @@
 {
  "farbe": "rot",
- "handelstag": "2026-12-29",
- "gebaut_am": "2026-12-29T23:01:22",
+ "handelstag": "2026-12-30",
+ "gebaut_am": "2026-12-30T23:01:23",
  "indizes": {
   "S&P 500": {
-   "schluss": 7393.4,
-   "ema21": 7290.5,
-   "sma50": 7393.87,
+   "schluss": 7331.44,
+   "ema21": 7294.22,
+   "sma50": 7386.68,
    "ueber_ema21": true,
    "ueber_sma50": false,
    "ema21_ueber_sma50": false,
    "sma50_steigt": false,
-   "handelstag": "2026-12-29",
+   "handelstag": "2026-12-30",
    "distribution_days": [
     {
      "tag": "2026-11-25",
@@ -37,6 +37,11 @@
      "tag": "2026-12-28",
      "pct": -0.16,
      "art": "stalling"
+    },
+    {
+     "tag": "2026-12-29",
+     "pct": -0.34,
+     "art": "distribution"
     }
    ],
    "dd_fenster": 25,
@@ -54,14 +59,14 @@
    }
   },
   "Nasdaq": {
-   "schluss": 24936.33,
-   "ema21": 24520.4,
-   "sma50": 24800.88,
+   "schluss": 24729.82,
+   "ema21": 24539.44,
+   "sma50": 24766.86,
    "ueber_ema21": true,
-   "ueber_sma50": true,
+   "ueber_sma50": false,
    "ema21_ueber_sma50": false,
    "sma50_steigt": false,
-   "handelstag": "2026-12-29",
+   "handelstag": "2026-12-30",
    "distribution_days": [
     {
      "tag": "2026-12-09",
@@ -81,7 +86,7 @@
     "korrektur_tag": "2026-12-16",
     "versuch_grund": "ftd_gescheitert",
     "tag1": "2026-12-17",
-    "versuch_tag": 8,
+    "versuch_tag": 9,
     "ftd_tag": "2026-11-30",
     "ftd_pct": 1.45,
     "ftd_gescheitert": true,
