@@ -1,11 +1,11 @@
 {
- "stand": "2026-12-31",
+ "stand": "2027-01-01",
  "funde": [
   {
    "ticker": "BORR",
    "status": "pfad_a",
-   "marktkap": 1474536320.0,
-   "stichtag": "2026-12-31",
+   "marktkap": 1454294528.0,
+   "stichtag": "2027-01-01",
    "zeilen": [
     "BORR; Großkauf; Marktwert 1,5 Mrd $",
     "Größter Einzelkauf 18,2 Mio $ am 30.12.; Troim Tor Olav, Direktor"
@@ -13,23 +13,12 @@
    "kennung": "BORR|pfad_a|1"
   },
   {
-   "ticker": "CRH",
-   "status": "pfad_a",
-   "marktkap": 56624439296.0,
-   "stichtag": "2026-12-31",
-   "zeilen": [
-    "CRH; Großkauf; Marktwert 56,6 Mrd $",
-    "Größter Einzelkauf 5,3 Mio $ am 17.12.; Buckley Peter J., See Remarks"
-   ],
-   "kennung": "CRH|pfad_a|1"
-  },
-  {
    "ticker": "DAL",
    "status": "pfad_a",
-   "marktkap": 53590253568.0,
-   "stichtag": "2026-12-31",
+   "marktkap": 53758021632.0,
+   "stichtag": "2027-01-01",
    "zeilen": [
-    "DAL; Großkauf; Marktwert 53,6 Mrd $",
+    "DAL; Großkauf; Marktwert 53,8 Mrd $",
     "Größter Einzelkauf 160,1 Mio $ am 18.12.; BERKSHIRE HATHAWAY INC, Insider"
    ],
    "kennung": "DAL|pfad_a|1"
@@ -37,8 +26,8 @@
   {
    "ticker": "DMRA",
    "status": "pfad_a",
-   "marktkap": 2316214016.0,
-   "stichtag": "2026-12-31",
+   "marktkap": 2326222080.0,
+   "stichtag": "2027-01-01",
    "zeilen": [
     "DMRA; Großkauf; Marktwert 2,3 Mrd $",
     "Größter Einzelkauf 10,0 Mio $ am 18.12.; Fairmount Funds Management LLC, Direktor"
@@ -48,8 +37,8 @@
   {
    "ticker": "KOD",
    "status": "pfad_a",
-   "marktkap": 7584066048.0,
-   "stichtag": "2026-12-31",
+   "marktkap": 7611998208.0,
+   "stichtag": "2027-01-01",
    "zeilen": [
     "KOD; Großkauf; Marktwert 7,6 Mrd $",
     "Größter Einzelkauf 95,0 Mio $ am 18.12.; BAKER BROS. ADVISORS LP, Direktor"
@@ -59,32 +48,32 @@
   {
    "ticker": "KYMR",
    "status": "pfad_a",
-   "marktkap": 14924363776.0,
-   "stichtag": "2026-12-31",
+   "marktkap": 14975222784.0,
+   "stichtag": "2027-01-01",
    "zeilen": [
-    "KYMR; Großkauf; Marktwert 14,9 Mrd $",
+    "KYMR; Großkauf; Marktwert 15,0 Mrd $",
     "Größter Einzelkauf 7,8 Mio $ am 28.12.; BAKER BROS. ADVISORS LP, Direktor"
    ],
    "kennung": "KYMR|pfad_a|1"
   },
   {
-   "ticker": "NNI",
+   "ticker": "NESR",
    "status": "pfad_a",
-   "marktkap": 3965520640.0,
-   "stichtag": "2026-12-31",
+   "marktkap": 2166032384.0,
+   "stichtag": "2027-01-01",
    "zeilen": [
-    "NNI; Großkauf; Marktwert 4,0 Mrd $",
-    "Größter Einzelkauf 85,8 Mio $ am 17.12.; DUNLAP MICHAEL S, Executive Chairman of Board"
+    "NESR; Großkauf; Marktwert 2,2 Mrd $",
+    "Größter Einzelkauf 5,1 Mio $ am 30.12.; Al-Nowais Yousif Mohammed Ali Nasser, Direktor"
    ],
-   "kennung": "NNI|pfad_a|1"
+   "kennung": "NESR|pfad_a|1"
   },
   {
    "ticker": "UA",
    "status": "pfad_a",
-   "marktkap": 1720329984.0,
-   "stichtag": "2026-12-31",
+   "marktkap": 1756841344.0,
+   "stichtag": "2027-01-01",
    "zeilen": [
-    "UA; Großkauf; Marktwert 1,7 Mrd $",
+    "UA; Großkauf; Marktwert 1,8 Mrd $",
     "Größter Einzelkauf 17,0 Mio $ am 23.12.; WATSA V PREM ET AL, Insider"
    ],
    "kennung": "UA|pfad_a|1"
@@ -92,8 +81,8 @@
   {
    "ticker": "UTI",
    "status": "pfad_a",
-   "marktkap": 1528440704.0,
-   "stichtag": "2026-12-31",
+   "marktkap": 1526236800.0,
+   "stichtag": "2027-01-01",
    "zeilen": [
     "UTI; Großkauf; Marktwert 1,5 Mrd $",
     "Größter Einzelkauf 13,7 Mio $ am 28.12.; Coliseum Capital Management, LLC, Direktor"
