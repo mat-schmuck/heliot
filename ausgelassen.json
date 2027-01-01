@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-31",
+ "stand": "2027-01-01",
  "liste": 213,
  "aktien": [
   {
@@ -15,7 +15,7 @@
   {
    "ticker": "SMTI",
    "firma": "Sanara MedTech Inc.",
-   "grund": "2 der letzten 5 Handelstage ohne Umsatz oder ohne Kursspanne"
+   "grund": "3 der letzten 5 Handelstage ohne Umsatz oder ohne Kursspanne"
   },
   {
    "ticker": "TJGC",
@@ -25,7 +25,7 @@
   {
    "ticker": "VRNS",
    "firma": "Varonis Systems, Inc.",
-   "grund": "2 der letzten 5 Handelstage ohne Umsatz oder ohne Kursspanne"
+   "grund": "3 der letzten 5 Handelstage ohne Umsatz oder ohne Kursspanne"
   }
  ]
 }

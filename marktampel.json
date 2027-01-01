@@ -1,7 +1,7 @@
 {
  "farbe": "rot",
  "handelstag": "2026-12-31",
- "gebaut_am": "2026-12-31T23:01:10",
+ "gebaut_am": "2027-01-01T23:01:10",
  "indizes": {
   "S&P 500": {
    "schluss": 7265.61,
@@ -47,6 +47,11 @@
      "tag": "2026-12-30",
      "pct": -0.84,
      "art": "distribution"
+    },
+    {
+     "tag": "2026-12-31",
+     "pct": -0.9,
+     "art": "distribution"
     }
    ],
    "dd_fenster": 25,
@@ -65,8 +70,8 @@
   },
   "Nasdaq": {
    "schluss": 24493.17,
-   "ema21": 24535.23,
-   "sma50": 24728.22,
+   "ema21": 24535.24,
+   "sma50": 24728.23,
    "ueber_ema21": false,
    "ueber_sma50": false,
    "ema21_ueber_sma50": false,
